@@ -1,0 +1,36 @@
+                Sector : 889                   
+            Block Type : File Header           
+             Full Path : c/Echo                
+            Header Key : 00 00 03 79 (889)     
+         High Sequence : 00 00 00 03 (3)       
+            First Data : 00 00 03 7a (890)     
+              Checksum : 8c ba 35 88           
+       Checksum (calc) : 8c ba 35 88           
+           Data Blocks : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,892,891,890]
+            Protection : ----RWED              
+             File Size : 00 00 05 78 (1400)    
+               Comment :                       
+                  Date : 22.10.2026 11:44:22.36
+             File Name : Echo                  
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 72 (882)     
+       First Extension : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+       Data Blocks (3) : [890,891,892]
+  Extension Blocks (0) : []
+                 CRC32 : 80 4a fe 43           
+               Entropy : 7.87                  
+               Version : n/a                   
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+        File Extension : OK                    
+           Data Blocks : OK                    
+                   BAM : OK                    
+              Problems : none                  
+--- 
+ERRORLEVEL 0 

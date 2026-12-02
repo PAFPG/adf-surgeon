@@ -1,0 +1,13 @@
+Usage:
+  as fs normalize-dates <adf>
+
+Description:
+  Fix wrong dates (set to future or unset) setting them to the date of last disk modification (taken from rootblock)
+
+Params:
+  adf = path to the ADF file
+
+Examples:
+  fs normalize-dates disk.adf - fix dates on disk.adf
+--- 
+ERRORLEVEL 9000 

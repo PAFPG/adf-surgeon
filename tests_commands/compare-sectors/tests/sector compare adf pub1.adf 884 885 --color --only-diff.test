@@ -1,0 +1,42 @@
+                Sector : 884                    : 885                   
+            Block Type : OFS Data               : OFS Data              
+              Sequence : 00 00 00 01 (1)        : 00 00 00 02 (2)       
+             Next Data : 00 00 03 75 (885)      : 00 00 03 76 (886)     
+              Checksum : e4 34 d2 c0            : a5 d5 27 d8           
+                  Data : 
+6e818: 00 24 56 45 52 3a 20 44 69 72 20 32 2e 30 20 28 | .$VER: Dir 2.0 ( : 6ea18: a4 41 ca f2 7f 65 90 7b 6e 22 2e 40 7a e7 83 b4 | .A...e.{n".@z...
+6e828: 30 35 2e 30 36 2e 31 39 39 33 29 00 01 0c f1 78 | 05.06.1993)....x : 6ea28: 71 05 be a8 6a 2a 9f 55 c0 0f a3 81 6a 49 ca 88 | q...j*.U....jI..
+6e838: d5 35 d2 f3 c7 a8 76 91 a1 6b ed 80 ce 08 3b 6a | .5....v..k....;j : 6ea38: fa 0e 41 a5 c6 43 3c ee 1a de 40 83 ce 2d 37 fd | ..A..C<...@..-7.
+6e848: 45 02 5e ed 6b 27 61 ce bc 1e 4d e0 01 0f 7e 36 | E.^.k'a...M...~6 : 6ea48: f2 47 17 a7 5a 6c 07 20 b2 95 f0 d2 3c f9 1a 3b | .G..Zl. ....<..;
+6e858: 03 1d 65 7b 61 2d db 3a fb dc 6e 5b c2 0d 91 f7 | ..e{a-.:..n[.... : 6ea58: 96 9f f3 8d 01 49 9d 8b 84 8d ce d2 8b c2 e1 d8 | .....I..........
+6e868: 20 0f 30 13 e2 7a 1b 6d 90 4d f8 19 02 6d 39 73 |  .0..z.m.M...m9s : 6ea68: f0 fe dc 19 05 f6 87 fe a6 23 68 bd 3e 97 91 0a | .........#h.>...
+6e878: fd b5 32 df 33 53 93 d5 38 61 7a 51 90 cf 99 9f | ..2.3S..8azQ.... : 6ea78: 12 b8 4e d0 39 03 29 a3 48 67 a5 5d b8 31 0d 11 | ..N.9.).Hg.].1..
+6e888: 50 37 f2 0a a4 09 19 20 13 4f 6c cc 35 86 d0 f3 | P7..... .Ol.5... : 6ea88: 74 4b 79 36 6a 89 72 db d1 19 19 42 fd 18 44 ac | tKy6j.r....B..D.
+6e898: 2d 16 97 8b 71 e8 54 e8 94 94 a6 96 e3 3b 6f 6d | -...q.T......;om : 6ea98: 20 68 3a c8 78 d0 3e 71 ee 87 71 1d ea 72 a7 ac |  h:.x.>q..q..r..
+6e8a8: 11 33 d7 c2 f8 ba 83 39 4c 8f c0 16 27 a7 28 1f | .3.....9L...'.(. : 6eaa8: 18 ff fc 0c 65 d1 83 55 b7 09 68 d7 31 91 6d 4e | ....e..U..h.1.mN
+6e8b8: 80 bc d1 a0 91 e4 6f 53 2f a1 fa bb e0 8b 4b e5 | ......oS/.....K. : 6eab8: 47 ad 4f e0 cb d6 c3 cc b6 8d 15 71 5a 76 bb d8 | G.O........qZv..
+6e8c8: fa dc 34 48 01 3c cc 9f 3c dc 85 1d 3d ad 8f 27 | ..4H.<..<...=..' : 6eac8: ae 88 49 6f 5e 54 f5 ab c1 7b e1 66 cb 7a 0c a9 | ..Io^T...{.f.z..
+6e8d8: 73 10 1e 81 40 19 06 d5 7e 6a af 50 16 61 fb 80 | s...@...~j.P.a.. : 6ead8: 07 a5 2b 58 d2 5d fd e5 45 fc 14 3b d2 f7 c5 33 | ..+X.]..E..;...3
+6e8e8: 79 30 57 8b ed a2 03 71 cb 46 62 d7 06 d9 9f 3b | y0W....q.Fb....; : 6eae8: 14 83 3a 5c fc 5e 70 5c 32 36 00 bd ca 92 65 30 | ..:\.^p\26....e0
+6e8f8: 1e fb 89 5c 5a e9 a4 c7 8d a5 e7 83 12 9f 43 6c | ...\Z.........Cl : 6eaf8: c1 ad 7f fc 5b 22 9a 40 61 6b ab 32 9a a6 6a 8e | ....[".@ak.2..j.
+6e908: 83 36 77 a7 44 b5 24 15 8b fa a9 1a b6 6a 3b 86 | .6w.D.$......j;. : 6eb08: 6b 01 85 60 81 57 f3 0d f8 ff a5 18 0c b4 c4 d2 | k..`.W..........
+6e918: b5 e1 46 1d ab 60 70 eb 44 a0 68 77 6d 52 71 86 | ..F..`p.D.hwmRq. : 6eb18: f2 c7 fe b8 3b 90 14 87 d2 4c 0b f2 26 c7 0f 94 | ....;....L..&...
+6e928: f6 ad c7 22 53 5f bd a3 ff 59 f7 11 18 88 8c a7 | ..."S_...Y...... : 6eb28: c6 c4 40 75 a4 64 99 95 5b 53 30 4b d7 9b 40 0d | ..@u.d..[S0K..@.
+6e938: 10 73 5a 1f 0a 0f db 82 2f 8a d8 9f b5 76 dc c2 | .sZ...../....v.. : 6eb38: 18 69 c6 c2 47 e6 3a 69 62 4a 39 da da d0 8d 5c | .i..G.:ibJ9....\
+6e948: 98 f4 f8 35 fd 35 ac 66 40 c9 95 c5 60 73 41 d9 | ...5.5.f@...`sA. : 6eb48: 32 5e fe a6 17 de 59 0e c2 43 20 79 e5 75 51 ff | 2^....Y..C y.uQ.
+6e958: 4d 0f 11 db af 6a 3e 6b d7 2a c4 c7 30 73 03 85 | M....j>k.*..0s.. : 6eb58: 27 73 fb 8b 7e e8 73 a1 2c 54 bd f4 54 9e b7 5a | 's..~.s.,T..T..Z
+6e968: 3c f8 77 f7 38 d0 7c 54 98 14 07 8b 7d 2f 1d 6f | <.w.8.|T....}/.o : 6eb68: 3f 9d db 70 21 c7 5b 0c d5 68 00 d5 a9 55 fc 7d | ?..p!.[..h...U.}
+6e978: 3c 0e ac a1 74 cc d1 ee c8 8e 3e ac be 35 f1 39 | <...t.....>..5.9 : 6eb78: ce e0 9d 6c 0e 6e 66 5c d0 b6 35 27 40 11 4a c3 | ...l.nf\..5'@.J.
+6e988: 57 97 80 4a 88 ba 68 b3 8c bd 6a b0 d8 4e 85 88 | W..J..h...j..N.. : 6eb88: 88 6a 60 34 36 a0 6c 9a 89 25 22 06 d8 d2 c8 30 | .j`46.l..%"....0
+6e998: 46 43 fc 3e 03 54 ea 34 1c 32 66 9d e9 69 11 17 | FC.>.T.4.2f..i.. : 6eb98: e0 d1 20 61 72 36 cc 31 ae 8f 84 19 e5 16 bc cd | .. ar6.1........
+6e9a8: a7 6e b6 e5 4b 6f 90 da 1c de 85 04 0c d2 30 ee | .n..Ko........0. : 6eba8: 9d a7 ab 5f 66 cb 1e 43 4f 9f 43 1e 9a 47 d6 af | ..._f..CO.C..G..
+6e9b8: 02 8d ee d7 50 97 af ec 41 3b b5 b8 c9 25 ca a9 | ....P...A;...%.. : 6ebb8: 37 bb b3 f4 36 22 1b 83 4a 0e b1 03 a8 ef 9e cc | 7...6"..J.......
+6e9c8: a9 0c 70 ea 82 85 16 78 5e 4a bf e8 5c 1d 23 22 | ..p....x^J..\.#" : 6ebc8: 22 41 b0 f7 9f 3b 39 1a 90 78 3e 2c e0 01 64 61 | "A...;9..x>,..da
+6e9d8: f6 9a e6 4b 9a 79 d8 79 12 7c bd 4e 12 b8 52 e5 | ...K.y.y.|.N..R. : 6ebd8: 34 70 a8 72 4a b9 91 a6 83 50 86 c6 78 78 3c 46 | 4p.rJ....P..xx<F
+6e9e8: 3b 32 66 ff fc b6 8f b0 58 91 3e 1b a8 f7 1b c0 | ;2f.....X.>..... : 6ebe8: ea cc ca 39 ba 64 2f 71 23 cc 67 2f ca 0d c3 49 | ...9.d/q#.g/...I
+6e9f8: 12 8b ab 60 eb 2c bf 39                         | ...`.,.9         : 6ebf8: df b6 7e eb 80 81 e5 88                         | ..~.....        
+
+
+Given sectors are not identical
+--- 
+ERRORLEVEL 1 

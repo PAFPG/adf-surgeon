@@ -1,0 +1,38 @@
+            Disk Label : PUB1                          
+             Disk Type : AmigaDOS, OFS         
+                BAM at : 881                   
+
+name                   | size   | flags    | date             | crc32   
+-----------------------+--------+----------+------------------+---------
+c                      |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  Dir                  |   2300 | ----RWED | 22.10.2026 11:44 | 126a837f
+  Echo                 |   1400 | ----RWED | 22.10.2026 11:44 | 43fe4a80
+  Wait                 |    700 | ----RWED | 22.10.2026 11:44 | 4e2ed3a1
+devs                   |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  system-configuration |    232 | ----RWED | 22.10.2026 11:44 | 220c75f8
+docs                   |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  changes.txt          |   2010 | ----RWED | 22.10.2026 11:44 | 24df6bd1
+  latin2.txt           |     19 | ----RWED | 22.10.2026 11:44 | b96dfb4f
+  loader.txt           |     47 | ----RWED | 22.10.2026 11:44 | f8f1c20e
+  readme.txt           |     67 | ----RWED | 22.10.2026 11:44 | d8c0035e
+  utf8.txt             |     18 | ----RWED | 22.10.2026 11:44 | 4884d75d
+  VirEx_notes          |     55 | ----RWED | 22.10.2026 11:44 | a4efa48b
+fonts                  |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  readme.font          |     40 | ----RWED | 22.10.2026 11:44 | d1ce803a
+l                      |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  Disk-Validator       |   1850 | ----RWED | 22.10.2026 11:44 | db6337cc
+libs                   |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  other.library        |    900 | ----RWED | 22.10.2026 11:44 | d2f3e0fa
+  test.library         |   5200 | ----RWED | 22.10.2026 11:44 | 4f1f9db2
+s                      |  <DIR> | ----RWED | 22.10.2026 11:44 | --------
+  startup-sequence     |     69 | ----RWED | 22.10.2026 11:44 | 68507c47
+hidden_script          |     21 | ----RWED | 22.10.2026 11:44 | 4f278e06
+INTRO                  |   1100 | ----RWED | 22.10.2026 11:44 | 74e721c3
+IRAK                   |    632 | ----RWED | 22.10.2026 11:44 | cc6f3534
+PARADOX_intro          |    919 | ----RWED | 22.10.2026 11:44 | f3974127
+Poems.txt              |     31 | ----RWED | 22.10.2026 11:44 | 38a845a8
+Portrait.txt           |     32 | ----RWED | 22.10.2026 11:44 | 328d60f2
+sample_game            |   6100 | ----RWED | 22.10.2026 11:44 | a90c08d2
+xxx                    |    300 | ----RWED | 22.10.2026 11:44 | e5b5a0e7
+--- 
+ERRORLEVEL 0 

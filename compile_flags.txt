@@ -1,0 +1,12 @@
+-x
+c
+-std=c17
+-I.
+-Iutils
+-Iarchives
+-include
+stdint.h
+-include
+utils/platform_compat.h
+-D_CRT_SECURE_NO_WARNINGS
+-Wno-everything

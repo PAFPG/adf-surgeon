@@ -1,0 +1,5 @@
+void test_suite__utils__get_file_name_without_extension(void);
+void test_suite__utils__search_patterns(void);
+void test_suite__utils__amiga_dates(void);
+void test_suite__utils__local_file_metadata(void);
+void test_suite__utils_sanitize_amiga_filename(void);

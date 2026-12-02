@@ -1,0 +1,49 @@
+Usage:
+  as search <hex|string> <adf_pattern> <hex|string>
+            token <adf_pattern> <token_query|token_query_file>
+            file <adf_pattern> [--file-name=<pattern>|--file-name-regex=<regex>] [--file-size=<number>|<min>-<max>] [--disk-name=<pattern>|--disk-name-regex=<regex>] [--file-content=<string>|--file-content-regex=<regex>|--file-content-hex=<hex_data>] [--file-content-offset=<start>|--file-content-range=<start>-<end>] [--file-crc32=<hex_crc32>] [--case-insensitive|-i] [--collect-adfs=<dir>] [--collect-files=<dir>]
+
+Description:
+  Search for sectors which contains given string/hex or files matching given parameters (name, size, content)
+
+Params:
+  hex|string = type of input parameter
+  file = search for file (filename, length, content switches)
+  adf_pattern = path to ADF file or directory (*? wildcard allowed), e.g. game-disk*.adf or c:\amiga\games or work\utils-10?.adf
+  hex|string = input as string or hex values, e.g. "test string" or "DE AD"
+  token_query = search for tokens in ADF file (<block>:<offset><operator><value_type><value>, see manual for more info)
+  fn:r:<regex> = match file names; fc:<offset>:r<regex> = match file contents
+  token_query_file = path to file with token(s)
+  --file-name=<string_wildcard> = find for file which contains <string> in file/dir name
+  --file-name-regex=<regex> = find for file whose name matches <regex>
+  --file-size=<number>|<min>-<max> = find for file whose size equals <number> or is within the inclusive range
+  --disk-name=<string_wildcard> = find for ADFs with given Disk Name
+  --disk-name-regex=<regex> = find for ADFs whose Disk Name matches <regex>
+  --file-content=<string> = find string <query> in file contents, e.g. mathtrans 31.64
+  --file-content-regex=<regex> = find a regular expression in file contents
+  --file-content-hex=<hex_data> = find hex data in file contents. e.g. 00 FF
+  --file-content-offset=<start> = search file contents from byte offset <start>
+  --file-content-range=<start>-<end> = search file contents in byte range [start, end)
+  --case-insensitive, -i = search case insensitive
+  --file-crc32=<hex_crc32> = search for file with given CRC32 value
+  --collect-adfs=<dir> = collect matching ADFs in given directory
+  --collect-files=<dir> = collect all matching files in given directory
+  --recursive = search inside subdirectories
+  --archive-debug = show 7-Zip/plugin loading diagnostics
+  --no-archive-plugins = disable external 7-Zip format plugins
+  --archive-exts=<list> = add container extensions to automatic probing (comma/semicolon separated)
+  --no-archive-exts=<list> = do not probe matching extensions as containers; takes precedence
+  --scan-all-files = probe every file as a potential container
+  --search-debug = show debug informations for search command (processed files, etc)
+
+Examples:
+  search string disk.adf PARADOX = find sectors containing PARADOX string
+  search hex disk.adf "4B 52 5A 59" = find sectors with given hex value
+  search token disk.adf "0:3=$01" = find disks with value $01 at offset $03 in bootblock (sector 0)
+  search token disk.adf valid_bitmap.token = find disks with tokens defined in file valid_bitmap.token
+  search file disk.adf --file-name=icon.library --file-size=5688 --file-content="(22 Jun 1988)" = find file with name icon.library, size 5688 and content containing "(22 Jun 1988)"
+  search file disk.adf --file-size=1000-6000 = find files whose size is between 1000 and 6000 bytes
+  search file disk.adf --file-name="s/startup-sequence" --file-content="Cracked by)" = find file with name startup-sequence and content containing "Cracked by)"
+
+--- 
+ERRORLEVEL 9000 

@@ -1,0 +1,7 @@
+Sector  882: [Directory] hash table ht[39] points to sector 889
+Sector  889: [File Header] field header_key points to sector 889
+Sector  890: [OFS Data] field header_key points to sector 889
+Sector  891: [OFS Data] field header_key points to sector 889
+Sector  892: [OFS Data] field header_key points to sector 889
+--- 
+ERRORLEVEL 0 

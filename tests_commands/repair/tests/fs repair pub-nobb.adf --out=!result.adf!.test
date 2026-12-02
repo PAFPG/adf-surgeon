@@ -1,0 +1,36 @@
+    Repaired : Sector 0 - Bootblock: checksum, metadata
+    Repaired : Sector 880 - Rootblock: date, checksum
+    Repaired : Sector 881 - Block Allocation Map: checksum, metadata
+    Repaired : Sector 882 - Directory: date, checksum (directory c)
+    Repaired : Sector 883 - File Header: date, checksum (file c/Dir)
+    Repaired : Sector 889 - File Header: date, checksum (file c/Echo)
+    Repaired : Sector 893 - File Header: date, checksum (file c/Wait)
+    Repaired : Sector 896 - Directory: date, checksum (directory devs)
+    Repaired : Sector 897 - File Header: date, checksum (file devs/system-configuration)
+    Repaired : Sector 899 - Directory: date, checksum (directory docs)
+    Repaired : Sector 900 - File Header: date, checksum (file docs/changes.txt)
+    Repaired : Sector 906 - File Header: date, checksum (file docs/latin2.txt)
+    Repaired : Sector 908 - File Header: date, checksum (file docs/loader.txt)
+    Repaired : Sector 910 - File Header: date, checksum (file docs/readme.txt)
+    Repaired : Sector 912 - File Header: date, checksum (file docs/utf8.txt)
+    Repaired : Sector 914 - File Header: date, checksum (file docs/VirEx_notes)
+    Repaired : Sector 916 - Directory: date, checksum (directory fonts)
+    Repaired : Sector 917 - File Header: date, checksum (file fonts/readme.font)
+    Repaired : Sector 919 - File Header: date, checksum (file hidden_script)
+    Repaired : Sector 921 - File Header: date, checksum (file INTRO)
+    Repaired : Sector 925 - File Header: date, checksum (file IRAK)
+    Repaired : Sector 928 - Directory: date, checksum (directory l)
+    Repaired : Sector 929 - File Header: date, checksum (file l/Disk-Validator)
+    Repaired : Sector 934 - Directory: date, checksum (directory libs)
+    Repaired : Sector 935 - File Header: date, checksum (file libs/other.library)
+    Repaired : Sector 938 - File Header: date, checksum (file libs/test.library)
+    Repaired : Sector 950 - File Header: date, checksum (file PARADOX_intro)
+    Repaired : Sector 953 - File Header: date, checksum (file Poems.txt)
+    Repaired : Sector 955 - File Header: date, checksum (file Portrait.txt)
+    Repaired : Sector 957 - Directory: date, checksum (directory s)
+    Repaired : Sector 958 - File Header: date, checksum (file s/startup-sequence)
+    Repaired : Sector 960 - File Header: date, checksum (file sample_game)
+    Repaired : Sector 974 - File Header: date, checksum (file xxx)
+Repair complete: bootblock=repaired, rootblock=preserved, BAM=repaired, entries=30, allocated=96
+--- 
+ERRORLEVEL 0 

@@ -1,0 +1,15 @@
+Usage:
+  as sector duplicates <subcommand> <adf> [--skip-empty]
+
+Description:
+  Find duplicated sectors or tracks in ADF
+
+Params:
+  subcommand = tracks | sectors
+  adf = path to the ADF file
+  --skip-empty = do not check "empty" sectors/tracks
+Examples:
+  sector duplicates tracks disk.adf - list duplicated tracks in disk.adf
+  sector duplicates sectors disk.adf --skip-empty - list duplicated sectors in disk.adf, but skip empty sectors
+--- 
+ERRORLEVEL 9000 

@@ -1,0 +1,9 @@
+880 [RootBlock][46] -> 947 [File: PARADOX]
+880 [RootBlock][54] -> 882 [Dir: data]
+880 [RootBlock][54] -> 882 [Dir: data][8] -> 883 [File: copy_a.bin]
+880 [RootBlock][54] -> 882 [Dir: data][16] -> 933 [File: unique.bin]
+880 [RootBlock][54] -> 882 [Dir: data][41] -> 908 [File: copy_b.bin]
+880 [RootBlock][59] -> 944 [File: IRAK]
+880 [RootBlock][62] -> 950 [File: readme.txt]
+--- 
+ERRORLEVEL 0 

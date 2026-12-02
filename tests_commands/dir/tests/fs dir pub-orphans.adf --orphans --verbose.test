@@ -1,0 +1,66 @@
+            Disk Label : PUB1                          
+             Disk Type : AmigaDOS, OFS         
+                BAM at : 881                   
+
+name                   | size  
+-----------------------+-------
+c                      |  <DIR>
+  Dir                  |   2300
+  Echo                 |   1400
+  Wait                 |    700
+devs                   |  <DIR>
+  system-configuration |    232
+fonts                  |  <DIR>
+  readme.font          |     40
+l                      |  <DIR>
+  Disk-Validator       |   1850
+libs                   |  <DIR>
+  other.library        |    900
+  test.library         |   5200
+s                      |  <DIR>
+  startup-sequence     |     69
+hidden_script          |     21
+INTRO                  |   1100
+IRAK                   |    632
+PARADOX_intro          |    919
+Poems.txt              |     31
+Portrait.txt           |     32
+sample_game            |   6100
+xxx                    |    300
+
+================================== > Orphans < ==================================
+
+------------------------------- > File Orphans < --------------------------------
+
+FILE: Lost File Header @ 900 ($384), orphaned blocks 5 (of 5), estimated file size 2010
+  - Sector  901, sequence   1, data size 488, next data sector  902, USED in BAM
+  - Sector  902, sequence   2, data size 488, next data sector  903, USED in BAM
+  - Sector  903, sequence   3, data size 488, next data sector  904, USED in BAM
+  - Sector  904, sequence   4, data size 488, next data sector  905, USED in BAM
+  - Sector  905, sequence   5, data size  58, next data sector    0, USED in BAM
+
+FILE: Lost File Header @ 906 ($38a), orphaned blocks 1 (of 1), estimated file size 19
+  - Sector  907, sequence   1, data size  19, next data sector    0, USED in BAM
+
+FILE: Lost File Header @ 908 ($38c), orphaned blocks 1 (of 1), estimated file size 47
+  - Sector  909, sequence   1, data size  47, next data sector    0, USED in BAM
+
+FILE: Lost File Header @ 910 ($38e), orphaned blocks 1 (of 1), estimated file size 67
+  - Sector  911, sequence   1, data size  67, next data sector    0, USED in BAM
+
+FILE: Lost File Header @ 912 ($390), orphaned blocks 1 (of 1), estimated file size 18
+  - Sector  913, sequence   1, data size  18, next data sector    0, USED in BAM
+
+FILE: Lost File Header @ 914 ($392), orphaned blocks 1 (of 1), estimated file size 55
+  - Sector  915, sequence   1, data size  55, next data sector    0, USED in BAM
+
+------------------------------ > Sector Orphans < -------------------------------
+Orphaned non-empty non-OFS-data sectors:
+  - Sector  900, File Header, USED in BAM
+  - Sector  906, File Header, USED in BAM
+  - Sector  908, File Header, USED in BAM
+  - Sector  910, File Header, USED in BAM
+  - Sector  912, File Header, USED in BAM
+  - Sector  914, File Header, USED in BAM
+--- 
+ERRORLEVEL 0 

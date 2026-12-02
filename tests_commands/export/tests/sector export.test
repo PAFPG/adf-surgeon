@@ -1,0 +1,15 @@
+Usage:
+  as sector export <adf> <output_file_path> <sectors>
+
+Description:
+  Save specified sectors to local file
+
+Params:
+  adf = path to the ADF file
+  output_file_path = local file path (directory tree will be created if needed)
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+
+Examples:
+  sector export disk.adf sector_20.dat 20 - save sector 20 to file sector_20.dat
+--- 
+ERRORLEVEL 9000 

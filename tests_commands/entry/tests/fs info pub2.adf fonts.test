@@ -1,0 +1,25 @@
+                Sector : 916                   
+            Block Type : Directory             
+              Checksum : 9b 59 f0 70           
+       Checksum (calc) : 9b 59 f0 70           
+            Hash Table : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,917,0,0,0,0,0]
+            Protection : ----RWED              
+               Comment : Font files            
+      Last Access Time : 22.10.2026 11:44:22.00
+              Dir Name : fonts                 
+             Full Path : fonts                 
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 70 (880)     
+      Extension (DirC) : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+                   BAM : OK                    
+              Problems : none                  
+--- 
+ERRORLEVEL 0 

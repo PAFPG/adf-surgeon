@@ -1,0 +1,18 @@
+Usage:
+  as sector patch <hex|string|byte|word|long> <adf> <sector> <offset> <string|hex|byte|word|long>
+
+Description:
+  Patch bytes at given offset in sector, specify byte|word|long in decimal
+
+Params:
+  hex|string = type of input parameter
+  adf = path to the ADF file
+  sector = sector number in ADF [0..1759]
+  offset = offset (in bytes) in sector
+  hex|string = input as string or hex values, e.g. "test string" or "DE AD"
+
+Examples:
+  sector patch hex disk.adf 1000 20 "DE AD" = patch hex bytes "DE AD" at offset 20 in sector 1000
+
+--- 
+ERRORLEVEL 9000 

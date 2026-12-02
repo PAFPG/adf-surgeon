@@ -1,0 +1,14 @@
+Usage:
+  as sector restore-bad <source_adf> <dest_adf>
+
+Description:
+  Copy good sectors from source ADF to destination ADF (if it contains bad sector marker in corresponding sector)
+
+Params:
+  source_adf = path to the source ADF file
+  dest_adf = path to the destination (modified) ADF file
+
+Examples:
+  sector restore-bad disk1.adf disk2.adf - fix bad sectors in disk2.adf using good sectors from disk1.adf
+--- 
+ERRORLEVEL 9000 

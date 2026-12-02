@@ -1,0 +1,7 @@
+Sector 889: [File Header Block] header key match -> wiping, marking free in BAM
+Sector 890: [OFS Data Block] header key match -> wiping, marking free in BAM
+Sector 891: [OFS Data Block] header key match -> wiping, marking free in BAM
+Sector 892: [OFS Data Block] header key match -> wiping, marking free in BAM
+Sectors for header key 889 wiped.
+--- 
+ERRORLEVEL 0 

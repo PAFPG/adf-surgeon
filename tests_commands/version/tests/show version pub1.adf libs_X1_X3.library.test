@@ -1,0 +1,8 @@
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~ > libs/other.library < ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+$VER: other.library | version 40.7 | date 23.09.1998
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ > libs/test.library < ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+$VER: test.library | version 1.2 | date 01.01.1992
+--- 
+ERRORLEVEL 0 

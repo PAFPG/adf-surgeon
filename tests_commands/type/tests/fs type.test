@@ -1,0 +1,18 @@
+Usage:
+  as fs type <adf> <amiga_file_pattern> [--text] [--hex]
+
+Description:
+  Print given file in terminal
+
+Params:
+  adf = path to the ADF file
+  amiga_file_pattern = full path to file (*? wildcard allowed) in ADF, e.g. s/startup* or file0??.iff
+  --text = assume file is text (override automatic file type detection)
+  --hex = assume file is binary (override automatic file type detection)
+Examples:
+  fs type disk.adf c/Assign = print executable file as hex (auto)
+  fs type disk.adf s/startup-sequence = print startup-sequence file as text (auto)
+  fs type disk.adf dict --hex = print dict file as hex (override)
+
+--- 
+ERRORLEVEL 9000 

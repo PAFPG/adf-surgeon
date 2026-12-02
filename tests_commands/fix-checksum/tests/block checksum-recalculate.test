@@ -1,0 +1,16 @@
+Usage:
+  as block checksum-recalculate <adf> <sectors>
+
+Description:
+  Recalculate checksum of given block (if it contains checksum)
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+
+Examples:
+  block checksum-recalculate disk.adf 1200 - fix checksum in sector 1200
+  block checksum-recalculate disk.adf 0 - fix checksum of bootblock
+  block checksum-recalculate disk.adf 880 - fix checksum of rootblock
+--- 
+ERRORLEVEL 9000 

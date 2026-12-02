@@ -1,0 +1,4 @@
+Sector  883: [File Header] field first_data points to sector 884
+Sector  883: [File Header] hash table data_blocks[71] points to sector 884
+--- 
+ERRORLEVEL 0 

@@ -1,0 +1,15 @@
+Usage:
+  as fs mkdir <adf> <amiga_dir_path> [--parents] [--dir-header=XXX]
+
+Description:
+  Create new directory at given path
+
+Params:
+  adf = path to the ADF file
+  amiga_dir_path = full path to directory in ADF, e.g. devs or fonts/topaz
+  --parents = create missing parent directories
+  --dir-header = use given sector for DirectoryHeaderBlock instead of first free
+Examples:
+  fs mkdir disk.adf fonts    - create fonts directory in disk root directory
+--- 
+ERRORLEVEL 9000 

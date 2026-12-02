@@ -1,0 +1,105 @@
+ ___  _   ___ ___  ___
+| _ \/_\ | __| _ \/ __|
+|  _/ _ \| _||  _/ (_ |
+|_|/_/ \_\_| |_|  \___|.pl proudly presents
+
+ADF Surgeon v1.0 build 6590 (16.09.2026), debug compilation [TCC; x64; default], MIT License
+Vibe-coded by ZeeWolf (zeewolf16@gmail.com) of Polish Amiga Floppy Preservation Group
+
+Inspect, repair, and preserve Amiga disk images.
+
+Usage: as <command> <arguments> [switches]
+
+Available commands (run 'as <command>' to see help for each command):
+
+  show 8svx                  - Inspect and play Amiga IFF 8SVX audio files directly or from an ADF image
+  show font                  - Display an Amiga bitmap font from a .font file, TextFont descriptor, or ADF image
+  show icon                  - Display an Amiga icon from a .info file or an ADF image
+  show keymap                - Display key mappings from an Amiga keymap file or an ADF image
+  show system-configuration  - Show details of system configuration file (directly or from ADF image)
+  show version               - Display Amiga version strings from a file or an ADF image
+
+  fs bam                     - Show, get, mark sectors used or free in BAM, or rebuild BAM
+  fs comment                 - Set comment of file or directory in ADF
+  fs compare                 - Compare directories of adf1 and adf2
+  fs copy-dates              - Clone dates of same files/dirs from source ADF to dest ADF
+  fs date                    - Get/set date of file/directory in ADF
+  fs delete                  - Delete file/dir in ADF
+  fs dir, dir                - List directory of ADF file
+  fs extract                 - Extract file from ADF to local file
+  fs extract-all             - Extract the full ADF directory tree
+  fs hash-chain              - List the hash chain tree starting from the rootblock
+  fs import                  - Import a local file into an ADF
+  fs info                    - Show complete details and integrity of an Amiga file or directory entry
+  fs mkdir                   - Create new directory at given path
+  fs normalize-dates         - Fix wrong dates (set to future or unset) setting them to the date of last disk modification (taken from rootblock)
+  fs protect                 - Change protection attributes of file or directory in ADF
+  fs rename                  - Rename file or directory in ADF
+  fs repair                  - Repair damaged ADF filesystem metadata while preserving recoverable sectors
+  fs repair-saddam           - Repair Saddam virus damages. Decrypt encrypted sectors and correct BAM entries in rootblock
+  fs replace                 - Replace file in ADF with input file. Input file does not need to be exact size as file in ADF.
+  fs type                    - Print given file in terminal
+  fs undelete                - Undelete file/dir in ADF, if possible
+
+  sector compare             - Compare source ADF with dest ADF on sector/block level (or just given sectors)
+  sector convert-position    - Convert between units: cylinder/head/sector, sector or dec/hex offset in file
+  sector copy                - Copy given sectors from source ADF to destination ADF
+  sector dump                - Print sector(s) as hex view
+  sector duplicates          - Find duplicated sectors or tracks in ADF
+  sector export              - Save specified sectors to local file
+  sector fill                - Fill given sectors with string or hex values
+  sector import              - Import sector(s) from file
+  sector list-bad            - List bad sectors on disk (Greaseweazle bad sector marker)
+  sector patch               - Patch bytes at given offset in sector, specify byte|word|long in decimal
+  sector restore-bad         - Copy good sectors from source ADF to destination ADF (if it contains bad sector marker in corresponding sector)
+  sector wipe                - Wipe sectors (with zeroes)
+  sector wipe-matching       - Wipe sectors which contains given string/hex
+
+  image create               - Create ADF image
+  image date                 - Change a date stored in the ADF rootblock
+  image format               - Format disk (wipe all sectors, create minimal Bootblock, Rootblock and BAM)
+  image label                - Get or set DOS disk label
+
+  dev db-add                 - Add files from an ADF to the CRC32 identification database
+  dev name-hash              - Calculate hash for directory entry (Rootblock, FileHeader and DirHeader hash tables)
+  dev wipe-by-header-key     - Wipe sectors having reference to this header (file/dir)
+
+  recover files              - Recover files from an ADF without relying on filesystem anchors
+  recover orphans            - Extract orphaned files (files without headers and/or incomplete blocks) from ADF
+
+  block checksum-recalculate - Recalculate checksum of given block (if it contains checksum)
+  block install-bb           - Install standard bootblock (useful for removing bootblock viruses)
+  block list                 - List all blocks on disk and their types
+  block references           - Find references to given sector number(s) in blocks
+  block show                 - Show detailed AmigaDOS blocks fields description
+
+  clean deleted              - Wipe sectors of deleted files
+  clean orphans              - Wipe sectors which belongs to orphaned files
+  archive                    - Show, list, or extract supported archive contents
+  fingerprint                - Calculate ADF fingerprints (checksums)
+  identify                   - Try to identify disk (.adf, .dms, .ipf) using TOSEC or ADF-W databases
+  report                     - Display ADF information and report issues
+  search                     - Search for sectors which contains given string/hex or files matching given parameters (name, size, content)
+
+Switches:
+
+  --help, -h,        - show description of commands
+  --help2, -h2       - show params of commands
+  --test-run, --dry-run, -t - do not save anything to disk - all changes are done in memory only
+  --color=[auto|no|force] - colorize output (default: auto)
+  --quiet, -q        - quiet mode, do not output anything to stdout
+  --verbose, -v      - display more informations on some commands
+  --debug            - show debug informations (examined sector details, etc)
+  --list-libs        - list optional external DLLs and 7-Zip formats
+  --list-db          - list available ABR, TOSEC, and ADF-W database entries
+  --raw, -r          - output just raw values in separate lines (sector numbers, etc), useful for further processing
+  --raw2, -r2        - output just raw values, comma separated (sector numbers, etc), useful for further processing
+  --stats, -s        - display statistics summary (processed files, time, etc.)
+  --no-backup, -nb   - do not create modified file backup (WARNING: ADF will be overwritten with changes!)
+  --out=<adf>, -o=   - save output to given file instead of creating backup
+  --bam=<sector>     - assume Block Allocation Map at given sector
+  --pl=[amigapl|xjp|mazovia|latin2|biw] - convert Polish characters for displaying/exporting files using given encoding
+  --save-log         - save output to log files (as.log for info messages, and as.err for warnings, errors and debug)
+  --utf8=[auto|no|force] - use UTF-8 output and icons (default: auto)
+--- 
+ERRORLEVEL 9004 

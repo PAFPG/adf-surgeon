@@ -1,0 +1,16 @@
+Usage:
+  as dev name-hash <hex|string> <name to hash as hex|string> [--intl]
+
+Description:
+  Calculate hash for directory entry (Rootblock, FileHeader and DirHeader hash tables)
+
+Params:
+  hex|string = type of input parameter
+  hex|string = input as string or hex values, e.g. "test string" or "DE AD"
+  --intl = use International Mode when calculating hash
+
+Examples:
+  dev name-hash string asl.library = show hash value for name "asl.library"
+  dev name-hash hex "4B 52 5A 59 DE D3 57 4B 49" --intl = show hash value for name "KRZYŻÓWKI" (written as hex values) in International Mode
+--- 
+ERRORLEVEL 0 

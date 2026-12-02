@@ -1,0 +1,16 @@
+Replacement file size: 700, data blocks needed: 2, extension blocks needed: 0
+Existing FileHeader block: 960
+Existing data blocks: [961,962,963,964,965,966,967,968,969,970,971,972,973]
+Existing File Extension blocks: []
+New data blocks: [961,962]
+Clearing existing data & file ext. blocks... done.
+Updating BAM... done.
+Updating FileHeader...Fixing data sector checksum.
+ done.
+Sector 961: seq: 1
+Sector 962: seq: 2
+File/dir successfully overwritten.
+ADF content was changed.
+Changes have been successfully written to the result.adf file.
+--- 
+ERRORLEVEL 0 

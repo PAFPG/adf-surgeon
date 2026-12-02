@@ -1,0 +1,39 @@
+            Disk Label : PUB1                   : PUB2                  
+             Disk Type : AmigaDOS, OFS          : AmigaDOS, OFS         
+                BAM at : 881                    : 881                   
+
+path                      | pub1.adf | pub2.adf
+--------------------------+----------+---------
+c                         |  <DIR>   |  <DIR>  
+c/Dir                     |   2300   |   2300  
+c/Echo                    |   1400   |   1400  
+c/Wait                    |    700   | --------
+devs                      |  <DIR>   |  <DIR>  
+devs/system-configuration |    232   |    232  
+docs                      |  <DIR>   |  <DIR>  
+docs/changes.txt          |   2010   | --------
+docs/latin2.txt           |     19   |     19  
+docs/loader.txt           |     47   |     47  
+docs/readme.txt           |     67   |     67  
+docs/utf8.txt             |     18   |     18  
+docs/VirEx_notes          |     55   |     55  
+fonts                     |  <DIR>   |  <DIR>  
+fonts/readme.font         |     40   |     40  
+l                         |  <DIR>   |  <DIR>  
+l/Disk-Validator          |   1850   |   1850  
+libs                      |  <DIR>   |  <DIR>  
+libs/other.library        |    900   |    900  
+libs/test.library         |   5200   |   5200  
+s                         |  <DIR>   |  <DIR>  
+s/startup-sequence        |     69   |     69  
+hidden_script             |     21   |     21  
+INTRO                     |   1100   |   1100  
+IRAK                      |    632   |    632  
+PARADOX_intro             |    919   |    919  
+Poems.txt                 |     31   |     31  
+Portrait.txt              |     32   |     32  
+sample_game               |   6100   |   6100  
+xxx                       |    300   |    300  
+docs/newfile.txt          | -------- |     32  
+--- 
+ERRORLEVEL 0 

@@ -1,0 +1,16 @@
+Usage:
+  as fingerprint <item> <adf> [--crc32] [--md5] [--sha1]
+
+Description:
+  Calculate ADF fingerprints (checksums)
+
+Params:
+  item = disk | tracks | sectors
+  adf = path to the ADF file
+
+Examples:
+  fingerprint disk disk.adf - show checksums for ADF (crc32, md5, sha1)
+  fingerprint tracks disk.adf - show checksums for each track
+  fingerprint sectors disk.adf - show checksums for each sector
+--- 
+ERRORLEVEL 9000 

@@ -1,0 +1,15 @@
+Usage:
+  as sector dump <adf> <sectors>
+
+Description:
+  Print sector(s) as hex view
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+
+Examples:
+  sector dump disk.adf 10 = print sector 10
+  sector dump disk.adf 0,1 = print sectors 0 and 1 (bootblock)
+--- 
+ERRORLEVEL 9000 

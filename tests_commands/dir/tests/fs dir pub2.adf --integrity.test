@@ -1,0 +1,37 @@
+            Disk Label : PUB2                          
+             Disk Type : AmigaDOS, OFS         
+                BAM at : 881                   
+
+name                   | size   | integrity      
+-----------------------+--------+----------------
+c                      |  <DIR> | OK             
+  Dir                  |   2300 | OK             
+  Echo                 |   1400 | OK             
+devs                   |  <DIR> | OK             
+  system-configuration |    232 | OK             
+docs                   |  <DIR> | OK             
+  latin2.txt           |     19 | OK             
+  loader.txt           |     47 | OK             
+  newfile.txt          |     32 | OK             
+  readme.txt           |     67 | OK             
+  utf8.txt             |     18 | OK             
+  VirEx_notes          |     55 | OK             
+fonts                  |  <DIR> | OK             
+  readme.font          |     40 | OK             
+l                      |  <DIR> | OK             
+  Disk-Validator       |   1850 | OK             
+libs                   |  <DIR> | OK             
+  other.library        |    900 | OK             
+  test.library         |   5200 | OK             
+s                      |  <DIR> | OK             
+  startup-sequence     |     69 | OK             
+hidden_script          |     21 | OK             
+INTRO                  |   1100 | OK             
+IRAK                   |    632 | OK             
+PARADOX_intro          |    919 | OK             
+Poems.txt              |     31 | OK             
+Portrait.txt           |     32 | OK             
+sample_game            |   6100 | OK             
+xxx                    |    300 | OK             
+--- 
+ERRORLEVEL 0 

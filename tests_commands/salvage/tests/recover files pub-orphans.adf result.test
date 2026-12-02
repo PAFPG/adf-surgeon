@@ -1,0 +1,26 @@
+Recovered file "Dir" to "result\c\Dir" (2300 bytes).
+Recovered file "Echo" to "result\c\Echo" (1400 bytes).
+Recovered file "Wait" to "result\c\Wait" (700 bytes).
+Recovered file "system-configuration" to "result\devs\system-configuration" (232 bytes).
+Recovered file "changes.txt" to "result\_directory_in_block_899\changes.txt" (2010 bytes).
+Recovered file "latin2.txt" to "result\_directory_in_block_899\latin2.txt" (19 bytes).
+Recovered file "loader.txt" to "result\_directory_in_block_899\loader.txt" (47 bytes).
+Recovered file "readme.txt" to "result\_directory_in_block_899\readme.txt" (67 bytes).
+Recovered file "utf8.txt" to "result\_directory_in_block_899\utf8.txt" (18 bytes).
+Recovered file "VirEx_notes" to "result\_directory_in_block_899\VirEx_notes" (55 bytes).
+Recovered file "readme.font" to "result\fonts\readme.font" (40 bytes).
+Recovered file "hidden_script" to "result\hidden_script" (21 bytes).
+Recovered file "INTRO" to "result\INTRO" (1100 bytes).
+Recovered file "IRAK" to "result\IRAK" (632 bytes).
+Recovered file "Disk-Validator" to "result\l\Disk-Validator" (1850 bytes).
+Recovered file "other.library" to "result\libs\other.library" (900 bytes).
+Recovered file "test.library" to "result\libs\test.library" (5200 bytes).
+Recovered file "PARADOX_intro" to "result\PARADOX_intro" (919 bytes).
+Recovered file "Poems.txt" to "result\Poems.txt" (31 bytes).
+Recovered file "Portrait.txt" to "result\Portrait.txt" (32 bytes).
+Recovered file "startup-sequence" to "result\s\startup-sequence" (69 bytes).
+Recovered file "sample_game" to "result\sample_game" (6100 bytes).
+Recovered file "xxx" to "result\xxx" (300 bytes).
+Salvaged 23 file(s).
+--- 
+ERRORLEVEL 0 

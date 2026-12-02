@@ -1,0 +1,18 @@
+Usage:
+  as fs compare <adf1> <adf2> [--crc32] [--date] [--protection] [--comment] [--only-diff]
+
+Description:
+  Compare directories of adf1 and adf2
+
+Params:
+  adf1 = path to the ADF file
+  adf2 = path to the ADF file
+  --crc32 = compare crc32 checksum of files
+  --date = compare dates
+  --protection = compare protection bits
+  --comment = compare comments
+  --only-diff = show only differences
+Examples:
+  fs compare disk1.adf disk2.adf --date --crc32 = compare filenames and sizes + dates + crc32 of directory entires between disk1.adf and disk2.adf
+--- 
+ERRORLEVEL 9000 

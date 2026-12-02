@@ -1,0 +1,11 @@
+Duplicated sectors (FFS Data): [890,898,906,915,923,931]
+Duplicated sectors (FFS Data): [888,896,904,913,921,929]
+Duplicated sectors (FFS Data): [884,892,900,909,917,925]
+Duplicated sectors (FFS Data): [886,894,902,911,919,927]
+Duplicated sectors (FFS Data): [891,899,907,916,924,932]
+Duplicated sectors (FFS Data): [889,897,905,914,922,930]
+Duplicated sectors (FFS Data): [885,893,901,910,918,926]
+Duplicated sectors (FFS Data): [887,895,903,912,920,928]
+Found 48 duplicated sectors.
+--- 
+ERRORLEVEL 48 

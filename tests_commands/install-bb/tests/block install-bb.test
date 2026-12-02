@@ -1,0 +1,16 @@
+Usage:
+  as block install-bb <adf> [--fs=ofs1|ofs2|ffs]
+
+Description:
+  Install standard bootblock (useful for removing bootblock viruses)
+
+Params:
+  adf = path to the ADF file
+  --fs        = bootblock filesystem: ofs1, ofs2, or ffs
+              defaults to detected filesystem; OFS selects ofs1
+
+Examples:
+  block install-bb disk.adf --fs=ofs1 = install Old File System bootblock
+  block install-bb disk.adf = detect filesystem and install matching bootblock
+--- 
+ERRORLEVEL 9000 

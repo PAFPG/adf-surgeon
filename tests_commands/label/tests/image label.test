@@ -1,0 +1,15 @@
+Usage:
+  as image label <adf> [new_label [--out=<new.adf>]]
+
+Description:
+  Get or set DOS disk label
+
+Params:
+  adf = path to the ADF file
+  new_label = new disk label to set
+Examples:
+  image label disk.adf = show current disk label
+  image label disk.adf MyNewLabel = change disk.adf label to "MyNewLabel"
+  image label disk.adf MyNewLabel --out=relabeled.adf = save a relabeled copy
+--- 
+ERRORLEVEL 9000 

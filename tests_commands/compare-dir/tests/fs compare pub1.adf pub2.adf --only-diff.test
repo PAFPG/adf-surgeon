@@ -1,0 +1,10 @@
+            Disk Label : PUB1                   : PUB2                  
+
+path                      | pub1.adf | pub2.adf
+--------------------------+----------+---------
+c/Wait                    |    700   | --------
+docs/changes.txt          |   2010   | --------
+fonts                     |  <DIR>   |  <DIR>  
+docs/newfile.txt          | -------- |     32  
+--- 
+ERRORLEVEL 0 

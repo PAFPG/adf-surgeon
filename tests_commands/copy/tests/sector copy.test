@@ -1,0 +1,16 @@
+Usage:
+  as sector copy <source_adf> <dest_adf> <sectors>
+
+Description:
+  Copy given sectors from source ADF to destination ADF
+
+Params:
+  source_adf = path to the source ADF file
+  dest_adf = path to the destination (modified) ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+
+Examples:
+  sector copy disk1.adf disk2.adf 0,1         - copy sectors 0,1 (bootblock) from disk1.adf to disk2.adf
+  sector copy disk1.adf disk2.adf T41.0-T49.1 - copy tracks 40-49 from disk1.adf to disk2.adf
+--- 
+ERRORLEVEL 9000 

@@ -1,0 +1,107 @@
+ ___  _   ___ ___  ___
+| _ \/_\ | __| _ \/ __|
+|  _/ _ \| _||  _/ (_ |
+|_|/_/ \_\_| |_|  \___|.pl proudly presents
+
+ADF Surgeon v1.0 build 6590 (16.09.2026), debug compilation [TCC; x64; default], MIT License
+Vibe-coded by ZeeWolf (zeewolf16@gmail.com) of Polish Amiga Floppy Preservation Group
+
+Inspect, repair, and preserve Amiga disk images.
+
+Usage: as <command> <arguments> [switches]
+
+Available commands (run 'as <command>' to see help for each command):
+
+  show 8svx                  <8svx-file|adf> [8svx-path] [--devices] [--no-play] [--amp] [--winmm|--wasapi] [--device=<id>] [--playback-rate=<hz>] [--verbose]
+  show font                  <font-file-pattern> [text] | <image-pattern> <amiga_file_pattern> [text] [--verbose] [--hi-res] [--inverse] [--save-as-pbm]
+  show icon                  <info-file-pattern|image-pattern> [amiga_file_pattern] [--verbose] [--hi-res] [--save-as-ppm] [--wb13|--wb20|--mwb]
+  show keymap                <keymap-file|adf> [keymap-path]
+  show system-configuration  <system-configuration-file|adf> [--verbose] [--hi-res] [--save-as-ppm] [--wb13|--wb20]
+  show version               <file|adf> [amiga_file_pattern]
+
+  fs bam                     <subcommand> <adf> [sectors] [--verbose]
+  fs comment                 <adf> <amiga_path> <comment>
+  fs compare                 <adf1> <adf2> [--crc32] [--date] [--protection] [--comment] [--only-diff]
+  fs copy-dates              <source_adf> <dest_adf>
+  fs date                    <adf> <amiga_path> [new_date]
+  fs delete                  <adf> <amiga_path> [--header=XXXX] [--wipe]
+  fs dir, dir                <adf_pattern> [amiga_path_pattern] [--sectors] [--crc32] [--id] [--entropy] [--date] [--protection] [--version] [--comment] [--integrity] [--header] [--parent] [--first-data] [--chain] [--deleted] [--orphans] [--ranges] [--path] [--all] [--from-rootblock] [--amiga-path-regex=<regex>]
+  fs extract                 <adf> <amiga_file_path> [output_file_path] [--file-header=XXXX] [--use-seq [--start-data-block=XXX]]
+  fs extract-all             <adf> [output_dir]
+  fs hash-chain              <adf>
+  fs import                  <adf> <input_file> [amiga_file_path] [--update-rootblock]
+  fs info                    <adf_pattern> <amiga_path_pattern>
+  fs mkdir                   <adf> <amiga_dir_path> [--parents] [--dir-header=XXX]
+  fs normalize-dates         <adf>
+  fs protect                 <adf> <amiga_path> <[+-]hsparwed>
+  fs rename                  <adf> <amiga_path> <amiga_name> [--header=XXXX]
+  fs repair                  <adf> [--verbose]
+  fs repair-saddam           <adf_pattern>
+  fs replace                 <adf> <amiga_file_path> <input_file> [--file-header=XXXX] [--parent=XXX] [--exclude-sectors=XXX] [--prefer-sectors=XXX] [--force-sectors=XXX] [--update-rootblock]
+  fs type                    <adf> <amiga_file_pattern> [--text] [--hex]
+  fs undelete                <adf> [amiga_path_pattern] [--header=XXX] [--dir-name=NAME] [--dir-header=XXX]
+
+  sector compare             <mode> <source_adf> [dest_adf] [sectors1] [sectors2] [--brief] [--only-diff] [--type=X]
+  sector convert-position    <from_format> <from> <to>
+  sector copy                <source_adf> <dest_adf> <sectors>
+  sector dump                <adf> <sectors>
+  sector duplicates          <subcommand> <adf> [--skip-empty]
+  sector export              <adf> <output_file_path> <sectors>
+  sector fill                <string|hex> <adf> <sectors> <fill_string|fill_hex>
+  sector import              <adf> <input_file> <starting_sector>
+  sector list-bad            <adf> [--tracks]
+  sector patch               <hex|string|byte|word|long> <adf> <sector> <offset> <string|hex|byte|word|long>
+  sector restore-bad         <source_adf> <dest_adf>
+  sector wipe                <adf> <sectors> [--update-bam]
+  sector wipe-matching       <hex|string> <adf> <hex|string> [--starts-with]
+
+  image create               <adf> [--blank|--hd] [--from-dir=<directory>] [--from-file=<file>] [--ss[=<content>]] [--fs=ofs|ffs] [--bootable]
+  image date                 <adf> <created|modified|root-modified> <new_date>
+  image format               <adf> [--fs=ofs|ffs] [--bootable]
+  image label                <adf> [new_label [--out=<new.adf>]]
+
+  dev db-add                 <adf> <amiga_file_pattern>
+  dev name-hash              <hex|string> <name to hash as hex|string> [--intl]
+  dev wipe-by-header-key     <adf> <header>
+
+  recover files              <adf> [output_dir]
+  recover orphans            <adf> [output_dir]
+
+  block checksum-recalculate <adf> <sectors>
+  block install-bb           <adf> [--fs=ofs1|ofs2|ffs]
+  block list                 <adf> [sectors] [--only-bad] [--only-unrecognized] [--skip-unrecognized] [--skip-ok] [--skip-checksumless] [--skip-empty] [--skip-used] [--only-free] [--skip-free] [--only-used] [--skip-zero] [--type=X] [--tracks]
+  block references           <adf> <sectors>
+  block show                 <adf> <sector> [--type=X]
+
+  clean deleted              <adf>
+  clean orphans              <adf>
+  archive                    <show|list|extract> <archive>
+  fingerprint                <item> <adf> [--crc32] [--md5] [--sha1]
+  identify                   <adf_pattern> [--tosec] [--adfw] [--crc32|--md5|--sha1] [--rename] [--rebuild-cache]
+  report                     <adf> [--brief] [--verbose]
+  search                     <hex|string> <adf_pattern> <hex|string>
+            token <adf_pattern> <token_query|token_query_file>
+            file <adf_pattern> [--file-name=<pattern>|--file-name-regex=<regex>] [--file-size=<number>|<min>-<max>] [--disk-name=<pattern>|--disk-name-regex=<regex>] [--file-content=<string>|--file-content-regex=<regex>|--file-content-hex=<hex_data>] [--file-content-offset=<start>|--file-content-range=<start>-<end>] [--file-crc32=<hex_crc32>] [--case-insensitive|-i] [--collect-adfs=<dir>] [--collect-files=<dir>]
+
+Switches:
+
+  --help, -h,        - show description of commands
+  --help2, -h2       - show params of commands
+  --test-run, --dry-run, -t - do not save anything to disk - all changes are done in memory only
+  --color=[auto|no|force] - colorize output (default: auto)
+  --quiet, -q        - quiet mode, do not output anything to stdout
+  --verbose, -v      - display more informations on some commands
+  --debug            - show debug informations (examined sector details, etc)
+  --list-libs        - list optional external DLLs and 7-Zip formats
+  --list-db          - list available ABR, TOSEC, and ADF-W database entries
+  --raw, -r          - output just raw values in separate lines (sector numbers, etc), useful for further processing
+  --raw2, -r2        - output just raw values, comma separated (sector numbers, etc), useful for further processing
+  --stats, -s        - display statistics summary (processed files, time, etc.)
+  --no-backup, -nb   - do not create modified file backup (WARNING: ADF will be overwritten with changes!)
+  --out=<adf>, -o=   - save output to given file instead of creating backup
+  --bam=<sector>     - assume Block Allocation Map at given sector
+  --pl=[amigapl|xjp|mazovia|latin2|biw] - convert Polish characters for displaying/exporting files using given encoding
+  --save-log         - save output to log files (as.log for info messages, and as.err for warnings, errors and debug)
+  --utf8=[auto|no|force] - use UTF-8 output and icons (default: auto)
+--- 
+ERRORLEVEL 9004 

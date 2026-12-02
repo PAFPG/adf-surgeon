@@ -1,0 +1,20 @@
+Usage:
+  as fs bam <subcommand> <adf> [sectors] [--verbose]
+
+Description:
+  Show, get, mark sectors used or free in BAM, or rebuild BAM
+
+Params:
+  subcommand = show, get, mark-used, mark-free, rebuild
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+  --verbose - show additional ruler/guide with numbers
+Examples:
+  fs bam show disk.adf           - show BAM in graphical form
+  fs bam show disk.adf --verbose - show BAM with block types
+  fs bam get disk.adf 20         - show status of sector 20 (used/free)
+  fs bam mark-used disk.adf 20   - mark sector 20 as used
+  fs bam mark-free disk.adf 20   - mark sector 20 as free
+  fs bam rebuild disk.adf        - rebuild Block Allocation Map (validate disk)
+--- 
+ERRORLEVEL 9000 

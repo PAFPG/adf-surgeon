@@ -1,0 +1,110 @@
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ > c/Dir < ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                Sector : 883                   
+            Block Type : File Header           
+             Full Path : c/Dir                 
+            Header Key : 00 00 03 73 (883)     
+         High Sequence : 00 00 00 05 (5)       
+            First Data : 00 00 03 74 (884)     
+              Checksum : fc bb 25 27           
+       Checksum (calc) : fc bb 25 27           
+           Data Blocks : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,888,887,886,885,884]
+            Protection : ----RWED              
+             File Size : 00 00 08 fc (2300)    
+               Comment :                       
+                  Date : 22.10.2026 11:44:22.36
+             File Name : Dir                   
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 72 (882)     
+       First Extension : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+       Data Blocks (5) : [884,885,886,887,888]
+  Extension Blocks (0) : []
+                 CRC32 : 7f 83 6a 12           
+               Entropy : 7.90                  
+               Version : n/a                   
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+        File Extension : OK                    
+           Data Blocks : OK                    
+                   BAM : OK                    
+              Problems : none                  
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ > c/Echo < ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                Sector : 889                   
+            Block Type : File Header           
+             Full Path : c/Echo                
+            Header Key : 00 00 03 79 (889)     
+         High Sequence : 00 00 00 03 (3)       
+            First Data : 00 00 03 7a (890)     
+              Checksum : 8c ba 35 88           
+       Checksum (calc) : 8c ba 35 88           
+           Data Blocks : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,892,891,890]
+            Protection : ----RWED              
+             File Size : 00 00 05 78 (1400)    
+               Comment :                       
+                  Date : 22.10.2026 11:44:22.36
+             File Name : Echo                  
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 72 (882)     
+       First Extension : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+       Data Blocks (3) : [890,891,892]
+  Extension Blocks (0) : []
+                 CRC32 : 80 4a fe 43           
+               Entropy : 7.87                  
+               Version : n/a                   
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+        File Extension : OK                    
+           Data Blocks : OK                    
+                   BAM : OK                    
+              Problems : none                  
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ > c/Wait < ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                Sector : 893                   
+            Block Type : File Header           
+             Full Path : c/Wait                
+            Header Key : 00 00 03 7d (893)     
+         High Sequence : 00 00 00 02 (2)       
+            First Data : 00 00 03 7e (894)     
+              Checksum : 87 a8 3d b0           
+       Checksum (calc) : 87 a8 3d b0           
+           Data Blocks : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,895,894]
+            Protection : ----RWED              
+             File Size : 00 00 02 bc (700)     
+               Comment :                       
+                  Date : 22.10.2026 11:44:22.36
+             File Name : Wait                  
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 72 (882)     
+       First Extension : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+       Data Blocks (2) : [894,895]
+  Extension Blocks (0) : []
+                 CRC32 : a1 d3 2e 4e           
+               Entropy : 7.69                  
+               Version : n/a                   
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+        File Extension : OK                    
+           Data Blocks : OK                    
+                   BAM : OK                    
+              Problems : none                  
+--- 
+ERRORLEVEL 0 

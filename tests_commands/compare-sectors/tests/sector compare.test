@@ -1,0 +1,36 @@
+Usage:
+  as sector compare <mode> <source_adf> [dest_adf] [sectors1] [sectors2] [--brief] [--only-diff] [--type=X]
+
+Description:
+  Compare source ADF with dest ADF on sector/block level (or just given sectors)
+
+Params:
+  mode = adf | adf-to-adf = adf - compare sectors within single ADF, adf-to-adf - compare sectors between two ADFs
+  source_adf = path to the source ADF file
+  dest_adf = path to the destination (modified) ADF file
+  sectors1 = sector(s) number in source ADF [0..1759], e.g. 5,10-20
+  sectors2 = sector(s) number in dest ADF [0..1759], e.g. 5,10-20
+  --brief          = show list of sectors which differ (without any details)
+  --only-diff      = show only fields with differences
+  --type=X = override block type :
+    (b) Boot Block
+    (R) Root Block
+    (B) Block Allocation Map
+    (G) Block Allocation Map Extension
+    (d) Data Block
+    (F) File Header
+    (E) File Extension
+    (D) Directory Header
+    (C) Directory Cache
+    (H) Hard Link (dir)
+    (h) Hard Link (file)
+    (S) Soft Link
+
+Examples:
+  sector compare adf file1.adf 5 10 = compare sectors 5 and 10 in file1.adf
+  sector compare adf file1.adf 5 10 --only-diff = compare sectors 5 and 10 in file1.adf, show detailed diff with just differences displayed
+  sector compare adf-to-adf file1.adf file2.adf = compare all sectors of file1.adf with same sectors in file2.adf
+  sector compare adf-to-adf file1.adf file2.adf 5 = compare sector 5 between file1.adf and file2.adf
+  sector compare adf-to-adf file1.adf file2.adf 5 10 --color=force = compare sector 5 of file1.adf with sector 10 of file2.adf, show detailed view in color
+--- 
+ERRORLEVEL 9000 

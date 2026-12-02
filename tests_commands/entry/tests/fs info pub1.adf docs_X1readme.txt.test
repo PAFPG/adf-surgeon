@@ -1,0 +1,36 @@
+                Sector : 910                   
+            Block Type : File Header           
+             Full Path : docs/readme.txt       
+            Header Key : 00 00 03 8e (910)     
+         High Sequence : 00 00 00 01 (1)       
+            First Data : 00 00 03 8f (911)     
+              Checksum : 1c a7 66 3f           
+       Checksum (calc) : 1c a7 66 3f           
+           Data Blocks : [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,911]
+            Protection : ----RWED              
+             File Size : 00 00 00 43 (67)      
+               Comment :                       
+                  Date : 22.10.2026 11:44:22.36
+             File Name : readme.txt            
+        Next Hard Link : 00 00 00 00 (0)       
+            Hash Chain : 00 00 00 00 (0)       
+                Parent : 00 00 03 83 (899)     
+       First Extension : 00 00 00 00 (0)       
+
+============================== > Entry Metadata < ===============================
+               Deleted : NO                    
+       Data Blocks (1) : [911]
+  Extension Blocks (0) : []
+                 CRC32 : 5e 03 c0 d8           
+               Entropy : 4.05                  
+               Version : n/a                   
+
+================================= > Integrity < =================================
+                Header : OK                    
+                  Date : OK                    
+        File Extension : OK                    
+           Data Blocks : OK                    
+                   BAM : OK                    
+              Problems : none                  
+--- 
+ERRORLEVEL 0 

@@ -1,0 +1,3 @@
+tests_commands/**/tests/*.dat -text
+Makefile text eol=lf
+scripts/test-native-*.sh text eol=lf

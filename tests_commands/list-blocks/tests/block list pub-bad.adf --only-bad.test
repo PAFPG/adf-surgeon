@@ -1,0 +1,7 @@
+Sector  900 | Bad Sector Marker | docs/<FileHeader LOST> | Used
+Sector 1296 | Bad Sector Marker | Free
+Sector 1297 | Bad Sector Marker | Free
+
+Displayed 3 sector(s)
+--- 
+ERRORLEVEL 3 

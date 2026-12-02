@@ -1,0 +1,1206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<KnownFiles description-source="https://wiki.amigaos.net/wiki/AmigaOS_Manual%3A_AmigaDOS_Command_Reference" library-description-source="https://developer.amigaos3.net/autodocs/">
+  <Sources>
+    <Disk id="1" name="Workbench v1.0 (1985)(Commodore).adf" />
+    <Disk id="2" name="Workbench v1.1 rev 31.334 (1986)(Commodore)(DE)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="3" name="Workbench v1.1 rev 31.334 (1986)(Commodore)(Disk 1 of 2)(Workbench)[b errdms].adf" />
+    <Disk id="4" name="Workbench v1.1 rev 31.334 (1986)(Commodore)(Disk 1 of 2)(Workbench)[m icon positions][u].adf" />
+    <Disk id="5" name="Workbench v1.2 rev 33.43 (1986)(Commodore)(A1000)(DE)(Disk 1 of 2)(Workbench)[m].adf" />
+    <Disk id="6" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(A2000)(DE)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="7" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(A2000)(DE)(Disk 2 of 2)(Extras).adf" />
+    <Disk id="8" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(A500)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="9" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(A500)(GB)(Disk 2 of 2)(Extras).adf" />
+    <Disk id="10" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(A500-A2000)(Disk 1 of 2)(Workbench)[m].adf" />
+    <Disk id="11" name="Workbench v1.2 rev 33.56 (1987)(Commodore)(Disk 1 of 2)(Workbench)[m].adf" />
+    <Disk id="12" name="Workbench v1.3 rev 34.20 (1988)(Commodore)(A500-A2000)(DK)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="13" name="Workbench v1.3 rev 34.21 (1988)(Commodore)(A500-A2000)(NO)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="14" name="Workbench v1.3.2 rev 34.28 (1989)(Commodore)(A500-A2000)(IT)(Disk 1 of 2)(Workbench)[m].adf" />
+    <Disk id="15" name="Workbench v1.3.3 rev 34.34 (1990)(Commodore)(A500-A2000)(DE)(Disk 1 of 2)(Workbench).adf" />
+    <Disk id="16" name="Workbench v1.3.3 rev 34.34 (1990)(Commodore)(A500-A2000)(DE)(Disk 2 of 2)(Extras).adf" />
+    <Disk id="17" name="Workbench v1.3.3 rev 34.34 (1990)(Commodore)(Disk 1 of 2)(Workbench)[m2].adf" />
+    <Disk id="18" name="Workbench v1.3.3 rev 34.34 (1990)(Commodore)(Disk 1 of 2)(Workbench)[m].adf" />
+    <Disk id="19" name="Workbench v1.4a15 rev 36.1 (1989)(Commodore)(alpha)[m].adf" />
+    <Disk id="20" name="Workbench v1.4b1 rev 36.8 (1989)(Commodore)(beta)(Disk 1 of 4)(Workbench).adf" />
+    <Disk id="21" name="Workbench v1.4b1 rev 36.8 (1989)(Commodore)(beta)(Disk 1 of 4)(Workbench)[m].adf" />
+    <Disk id="22" name="Workbench v2.0 rev 36.102 (1990)(Commodore)(A3000)(Disk 3 of 3)(Install)[m].adf" />
+    <Disk id="23" name="Workbench v2.0 rev 36.68 (1990)(Commodore)(A3000)(Disk 1 of 3)(Workbench)[Cloanto Amiga Forever Edition].adf" />
+    <Disk id="24" name="Workbench v2.04 rev 37.67 (1991)(Commodore)(A3000)(Disk 4 of 4)(Install).adf" />
+    <Disk id="25" name="Workbench v2.04 rev 37.67 (1991)(Commodore)(Disk 1 of 4)(Workbench).adf" />
+    <Disk id="26" name="Workbench v2.04 rev 37.67 (1991)(Commodore)(Disk 2 of 4)(Extras).adf" />
+    <Disk id="27" name="Workbench v2.04 rev 37.67 (1991)(Commodore)(Disk 3 of 4)(Fonts).adf" />
+    <Disk id="28" name="Workbench v2.05 rev 37.71 (1992)(Commodore)(Disk 1 of 4)(Workbench).adf" />
+    <Disk id="29" name="Workbench v2.05 rev 37.71 (1992)(Commodore)(Disk 1 of 4)(Workbench)[m5][o].adf" />
+    <Disk id="30" name="Workbench v2.05 rev 37.71 (1992)(Commodore)(Disk 2 of 4)(Extras)[!].adf" />
+    <Disk id="31" name="Workbench v2.05 rev 37.71 (1992)(Commodore)(Disk 4 of 4)(Install).adf" />
+    <Disk id="32" name="Workbench v2.05 rev 37.71 (1992)(Commodore)(Disk 4 of 4)(Install)[h].adf" />
+    <Disk id="33" name="Workbench v2.1 rev 38.30 (1992)(Commodore)(M10)(Disk 1 of 5)(Install).adf" />
+    <Disk id="34" name="Workbench v2.1 rev 38.30 (1992)(Commodore)(M10)(Disk 2 of 5)(Workbench)[m].adf" />
+    <Disk id="35" name="Workbench v2.1 rev 38.30 (1992)(Commodore)(M10)(Disk 3 of 5)(Extras).adf" />
+    <Disk id="36" name="Workbench v2.1 rev 38.35 (1992)(Commodore)(M10)(Disk 1 of 5)(Install).adf" />
+    <Disk id="37" name="Workbench v2.1 rev 38.35 (1992)(Commodore)(M10)(Disk 2 of 5)(Workbench)[Cloanto Amiga Forever Edition].adf" />
+    <Disk id="38" name="Workbench v2.1 rev 38.35 (1992)(Commodore)(M10)(Disk 2 of 5)(Workbench)[m files added].adf" />
+    <Disk id="39" name="Workbench v2.1 rev 38.35 (1992)(Commodore)(M10)(Disk 2 of 5)(Workbench)[m keymaps].adf" />
+    <Disk id="40" name="Workbench v2.1 rev 38.35 (1992)(Commodore)(M10)(Disk 3 of 5)(Extras).adf" />
+    <Disk id="41" name="Workbench v2.1 rev 38.36 (1992)(Commodore)(M10)(Disk 1 of 5)(Install).adf" />
+    <Disk id="42" name="Workbench v3.0 rev 39.07 (1992)(Commodore)(beta)(Disk 2 of 6)(Workbench)[m startup-sequence].adf" />
+    <Disk id="43" name="Workbench v3.0 rev 39.29 (1992)(Commodore)(A1200-A4000)(M10)(Disk 1 of 6)(Install).adf" />
+    <Disk id="44" name="Workbench v3.0 rev 39.29 (1992)(Commodore)(A1200-A4000)(M10)(Disk 2 of 6)(Workbench)[!].adf" />
+    <Disk id="45" name="Workbench v3.0 rev 39.29 (1992)(Commodore)(A1200-A4000)(M10)(Disk 2 of 6)(Workbench)[m3].adf" />
+    <Disk id="46" name="Workbench v3.0 rev 39.29 (1992)(Commodore)(A1200-A4000)(M10)(Disk 2 of 6)(Workbench)[m4].adf" />
+    <Disk id="47" name="Workbench v3.0 rev 39.29 (1992)(Commodore)(A1200-A4000)(M10)(Disk 3 of 6)(Extras)[!].adf" />
+    <Disk id="48" name="Workbench v3.1 rev 40.29 (1993)(Commodore)(beta)(Disk 1 of 6)(Install)[m].adf" />
+    <Disk id="49" name="Workbench v3.1 rev 40.29 (1993)(Commodore)(beta)(Disk 2 of 6)(Workbench)[m][b not bootable].adf" />
+    <Disk id="50" name="Workbench v3.1 rev 40.29 (1993)(Commodore)(beta)(Disk 3 of 6)(Extras).adf" />
+    <Disk id="51" name="Workbench v3.1 rev 40.42 (1994)(Commodore)(beta)(Disk 1 of 6)(Install).adf" />
+    <Disk id="52" name="Workbench v3.1 rev 40.42 (1994)(Commodore)(M10)(Disk 2 of 6)(Workbench)[!].adf" />
+    <Disk id="53" name="Workbench v3.1 rev 40.42 (1994)(Commodore)(M10)(Disk 3 of 6)(Extras)[!].adf" />
+    <Disk id="54" name="Workbench v3.1 rev 40.42 (1994)(Commodore)(M10)(Disk 3 of 6)(Extras)[a2].adf" />
+    <Disk id="55" name="ZZZ-UNK-Workbench v1.3 (198x)(Commodore)(Disk 2 of 2)(Extras)[m].adf" />
+  </Sources>
+  <Descriptions>
+    <Text id="1" value="Activates the window under the mouse pointer." />
+    <Text id="2" value="Adds cache buffers to a filesystem device." />
+    <Text id="3" value="Adds display monitor drivers to the system display database." />
+    <Text id="4" value="Adds file, list, string, and system utility functions to ARexx." />
+    <Text id="5" value="Advances a printer to the next page." />
+    <Text id="6" value="Applies ROM updates and initializes system components." />
+    <Text id="7" value="Applies system compatibility patches required by CDTV hardware and software." />
+    <Text id="8" value="Applies the early Workbench input-preferences settings during startup." />
+    <Text id="9" value="Applies Workbench 1.3 compatibility fixes to trackdisk.device behavior." />
+    <Text id="10" value="Applies Workbench preference settings during startup." />
+    <Text id="11" value="Assigns commands to function keys." />
+    <Text id="12" value="Attempts to diagnose and repair damaged filesystems." />
+    <Text id="13" value="Backs up and restores hard-disk data." />
+    <Text id="14" value="Binds expansion-device drivers to detected hardware." />
+    <Text id="15" value="Binds monitor driver modes and their names into the system display database." />
+    <Text id="16" value="Blanks the display after a period of inactivity." />
+    <Text id="17" value="Brings a window to front after double-clicking it." />
+    <Text id="18" value="Builds Amiga 3000 soft-kick files from a SuperKickstart disk image." />
+    <Text id="19" value="Builds the system list of available datatypes." />
+    <Text id="20" value="Changes a filesystem volume name." />
+    <Text id="21" value="Changes or displays the current directory." />
+    <Text id="22" value="Changes the date of files or directories." />
+    <Text id="23" value="Changes the default console font." />
+    <Text id="24" value="Changes the priority of the current process." />
+    <Text id="25" value="Changes the Shell prompt string." />
+    <Text id="26" value="Changes the stored Workbench position of an icon." />
+    <Text id="27" value="Closes the current CLI process." />
+    <Text id="28" value="Combines imagery and metadata from Workbench icons." />
+    <Text id="29" value="Concatenates files into one output file." />
+    <Text id="30" value="Configures access to PC-formatted disks." />
+    <Text id="31" value="Configures display overscan boundaries." />
+    <Text id="32" value="Configures graphics printing options." />
+    <Text id="33" value="Configures keyboard and mouse input." />
+    <Text id="34" value="Configures language, country, and regional settings." />
+    <Text id="35" value="Configures PostScript printing options." />
+    <Text id="36" value="Configures processor caches, MMU options, and compatibility settings." />
+    <Text id="37" value="Configures system alert sounds." />
+    <Text id="38" value="Configures the printer driver and port." />
+    <Text id="39" value="Configures the serial port." />
+    <Text id="40" value="Configures the Workbench mouse pointer." />
+    <Text id="41" value="Configures Workbench backdrop patterns." />
+    <Text id="42" value="Configures Workbench display and interaction options." />
+    <Text id="43" value="Configures Workbench fonts." />
+    <Text id="44" value="Configures Workbench interaction and display behavior." />
+    <Text id="45" value="Configures Workbench screen colors." />
+    <Text id="46" value="Configures Workbench system preferences." />
+    <Text id="47" value="Contains the current Workbench software version and revision information." />
+    <Text id="48" value="Contains the loadable AmigaDOS Shell code shared by Shell processes." />
+    <Text id="49" value="Controls running Commodities programs." />
+    <Text id="50" value="Controls write protection of a filesystem volume." />
+    <Text id="51" value="Converts English text into phonemes for the speech synthesizer." />
+    <Text id="52" value="Converts phonemes into synthesized Amiga speech audio." />
+    <Text id="53" value="Copies an entire floppy disk." />
+    <Text id="54" value="Copies DEVS:system-configuration to the Workbench boot disk in DF0:." />
+    <Text id="55" value="Copies files and directories." />
+    <Text id="56" value="Copies the required Workbench files from installation media to a hard disk." />
+    <Text id="57" value="Creates a hard or soft filesystem link." />
+    <Text id="58" value="Creates and edits Amiga bitmap fonts and their character glyphs." />
+    <Text id="59" value="Creates and manages outline fonts." />
+    <Text id="60" value="Creates one or more directories." />
+    <Text id="61" value="Creates or removes environment variables." />
+    <Text id="62" value="Creates, removes, or lists logical device assignments." />
+    <Text id="63" value="Creates, verifies, and restores full or incremental filesystem backups." />
+    <Text id="64" value="Decompresses files packed with PowerPacker for applications such as PPMore." />
+    <Text id="65" value="Defines a label used by Skip in a script." />
+    <Text id="66" value="Deletes files and directories." />
+    <Text id="67" value="Detects illegal memory accesses during debugging." />
+    <Text id="68" value="Detects whether a Commodore A2090 hard-disk controller is installed." />
+    <Text id="69" value="Determines the current boot device for the Workbench installation scripts." />
+    <Text id="70" value="Disables Caps Lock behavior." />
+    <Text id="71" value="Disables SCSI target disconnect and reselection on supported controllers." />
+    <Text id="72" value="Disables use of fast memory for compatibility." />
+    <Text id="73" value="Displays a graphical clock." />
+    <Text id="74" value="Displays a graphical map of free and allocated chip memory." />
+    <Text id="75" value="Displays a requester with user-defined choices." />
+    <Text id="76" value="Displays an ASL file requester for scripts." />
+    <Text id="77" value="Displays and changes the color registers of an Intuition screen." />
+    <Text id="78" value="Displays and controls AmigaGuide hypertext and context-sensitive help." />
+    <Text id="79" value="Displays keyboard input and key mappings." />
+    <Text id="80" value="Displays keyboard key positions and the key codes they generate." />
+    <Text id="81" value="Displays or changes filesystem protection flags." />
+    <Text id="82" value="Displays or changes the Shell command search path." />
+    <Text id="83" value="Displays or changes the Shell stack size." />
+    <Text id="84" value="Displays or sets the system date and time." />
+    <Text id="85" value="Displays plain or PowerPacker-compressed text files in a scrollable viewer." />
+    <Text id="86" value="Displays supported picture files." />
+    <Text id="87" value="Displays system performance information." />
+    <Text id="88" value="Displays text files in a scrollable screen-oriented viewer." />
+    <Text id="89" value="Displays text files one screen at a time." />
+    <Text id="90" value="Displays the Amiga 2000 keyboard layout and generated key codes." />
+    <Text id="91" value="Displays the contents of a file." />
+    <Text id="92" value="Edits plain text files." />
+    <Text id="93" value="Edits text files with the line-oriented editor." />
+    <Text id="94" value="Edits text files with the standard screen editor." />
+    <Text id="95" value="Edits text using the MicroEMACS editor." />
+    <Text id="96" value="Edits Workbench icons." />
+    <Text id="97" value="Enables SCSI target disconnect and reselection on supported controllers." />
+    <Text id="98" value="Evaluates an integer arithmetic expression." />
+    <Text id="99" value="Executes an AmigaDOS script file." />
+    <Text id="100" value="Exits a script with an optional return code." />
+    <Text id="101" value="Explains one or more AmigaDOS error codes." />
+    <Text id="102" value="Explains why the preceding command failed." />
+    <Text id="103" value="Extracts a Kickstart ROM image for use as an Amiga 3000 soft-kick file." />
+    <Text id="104" value="Finds and loads bitmap and outline fonts from disk." />
+    <Text id="105" value="Formats an Amiga partition hosted on an A1060 Sidecar or Bridgeboard hard disk." />
+    <Text id="106" value="Gets a yes-or-no answer during script execution." />
+    <Text id="107" value="Graphs processor activity and memory use as a real-time performance monitor." />
+    <Text id="108" value="Guides installation of a Workbench 2.x update onto a hard disk." />
+    <Text id="109" value="Hides the mouse pointer while it is idle." />
+    <Text id="110" value="Implements NEWCON: Shell windows with command-line editing and history." />
+    <Text id="111" value="Implements remote filesystem access over a ParNet parallel-port link." />
+    <Text id="112" value="Implements SPEAK: output that reads text through the speech synthesizer." />
+    <Text id="113" value="Implements the Amiga Fast File System used by mounted disk volumes." />
+    <Text id="114" value="Implements the AUX: serial console used to run a Shell through a serial terminal." />
+    <Text id="115" value="Implements the buffered streams used by AmigaDOS Shell pipelines." />
+    <Text id="116" value="Implements the core ARexx interpreter and message interface." />
+    <Text id="117" value="Implements the recoverable RAD: RAM disk that can survive a warm reset." />
+    <Text id="118" value="Implements the SER:, PAR:, and PRT: AmigaDOS stream interfaces." />
+    <Text id="119" value="Implements the volatile RAM: filesystem whose contents are lost on reset." />
+    <Text id="120" value="Initializes a disk volume." />
+    <Text id="121" value="Initializes and names a filesystem volume." />
+    <Text id="122" value="Initializes the configured printer driver." />
+    <Text id="123" value="Installs a printer driver." />
+    <Text id="124" value="Installs and configures outline fonts." />
+    <Text id="125" value="Installs operating-system support and patches for Motorola 68040 CPUs." />
+    <Text id="126" value="Installs or removes a boot block on a floppy." />
+    <Text id="127" value="Installs or updates the Amiga 3000 Workbench 1.3 compatibility environment." />
+    <Text id="128" value="Jumps to a Lab label in an AmigaDOS script." />
+    <Text id="129" value="Lists detailed information about files and directories." />
+    <Text id="130" value="Lists directory contents." />
+    <Text id="131" value="Lists Shell processes or changes their status." />
+    <Text id="132" value="Loads a named system resource into memory." />
+    <Text id="133" value="Loads, removes, or lists resident commands." />
+    <Text id="134" value="Loads, saves, creates, and manipulates Workbench icon DiskObjects." />
+    <Text id="135" value="Locates a resident module by name." />
+    <Text id="136" value="Locates the command that the Shell would execute." />
+    <Text id="137" value="Manages application data stored in nonvolatile memory." />
+    <Text id="138" value="Manages IFF clipboard data used for cut-and-paste operations." />
+    <Text id="139" value="Merges adjacent compatible memory regions." />
+    <Text id="140" value="Mounts a device using a DOSDriver description." />
+    <Text id="141" value="Mounts Amiga hard-disk partitions hosted by an A1060 Sidecar or Bridgeboard." />
+    <Text id="142" value="Moves slow expansion memory later in the allocation list." />
+    <Text id="143" value="Notifies the system that removable media has changed." />
+    <Text id="144" value="Opens a new command-line window." />
+    <Text id="145" value="Opens a new Shell window." />
+    <Text id="146" value="Opens an AmigaDOS command-line interface." />
+    <Text id="147" value="Parses and writes generic IFF chunk structures." />
+    <Text id="148" value="Partitions and configures hard disks." />
+    <Text id="149" value="Partitions, formats, verifies, and prepares hard disks non-interactively from a script." />
+    <Text id="150" value="Places fast memory before chip memory in the allocation list." />
+    <Text id="151" value="Prepares a PCMCIA memory card for use." />
+    <Text id="152" value="Prepares and configures a hard disk for an Amiga 3000 installation." />
+    <Text id="153" value="Prints one or more files." />
+    <Text id="154" value="Prints the current screen as a graphics dump." />
+    <Text id="155" value="Provides a fixed memory-backed block device for persistent in-session storage." />
+    <Text id="156" value="Provides a graphical calculator." />
+    <Text id="157" value="Provides a serial terminal emulator for communicating with remote systems." />
+    <Text id="158" value="Provides access to ISO 9660 filesystems on CD-ROM media." />
+    <Text id="159" value="Provides Amiga access to hard-disk partitions managed by Janus Bridgeboard software." />
+    <Text id="160" value="Provides AmigaDOS access to FAT-formatted MS-DOS disks." />
+    <Text id="161" value="Provides AmigaDOS access to FAT-formatted PC disks through CrossDOS." />
+    <Text id="162" value="Provides AmigaDOS Replacement Project path, requester, and command-line support routines." />
+    <Text id="163" value="Provides asynchronous input and output through the Amiga serial port." />
+    <Text id="164" value="Provides basic double-precision IEEE arithmetic operations." />
+    <Text id="165" value="Provides broker, message, and filter functions for Commodities Exchange programs." />
+    <Text id="166" value="Provides buffered PIPE: streams for transferring data between programs." />
+    <Text id="167" value="Provides clipboard support for console windows." />
+    <Text id="168" value="Provides configurable file, font, screen-mode, and message requesters." />
+    <Text id="169" value="Provides double-precision IEEE transcendental math functions." />
+    <Text id="170" value="Provides filesystem-style access to Workbench preference data." />
+    <Text id="171" value="Provides input and output through the Amiga parallel port." />
+    <Text id="172" value="Provides keyboard shortcuts for operating Intuition windows and gadgets." />
+    <Text id="173" value="Provides locale-aware formatting, catalogs, and language support." />
+    <Text id="174" value="Provides low-level game-oriented input, timer, and system-control functions." />
+    <Text id="175" value="Provides low-level MFM disk access used by CrossDOS for PC-formatted media." />
+    <Text id="176" value="Provides object-oriented access to files through installed DataTypes." />
+    <Text id="177" value="Provides shared decompression routines for crunched files and executables." />
+    <Text id="178" value="Provides single-precision IEEE transcendental math functions." />
+    <Text id="179" value="Provides standard file, font, and screen-mode requesters." />
+    <Text id="180" value="Provides support routines used by the Workbench Info tool." />
+    <Text id="181" value="Provides the CompuGraphic Intellifont outline-font engine." />
+    <Text id="182" value="Provides the Explode data-decompression algorithm to applications." />
+    <Text id="183" value="Provides the third-party Req file and message requester interface." />
+    <Text id="184" value="Provides the Workbench API for icons, AppWindows, AppIcons, and AppMenus." />
+    <Text id="185" value="Provides transcendental math functions for Fast Floating Point values." />
+    <Text id="186" value="Reads a local or global environment variable." />
+    <Text id="187" value="Reads, writes, and controls magnetic-tape units through an Amiga device driver." />
+    <Text id="188" value="Redirects printer output to a file or command." />
+    <Text id="189" value="Removes the recoverable RAM disk device." />
+    <Text id="190" value="Renames or moves a file or directory." />
+    <Text id="191" value="Repairs font directory metadata." />
+    <Text id="192" value="Reports detected hardware configuration." />
+    <Text id="193" value="Reports installed and available system memory." />
+    <Text id="194" value="Reports mounted volumes and their free space." />
+    <Text id="195" value="Reports or changes processor cache and compatibility settings." />
+    <Text id="196" value="Reports versions of system components or files." />
+    <Text id="197" value="Restarts the computer." />
+    <Text id="198" value="Runs a script from its Workbench project icon." />
+    <Text id="199" value="Searches files for matching text." />
+    <Text id="200" value="Selects a keyboard map." />
+    <Text id="201" value="Selects the alternative branch of a script IF block." />
+    <Text id="202" value="Selects the keyboard layout." />
+    <Text id="203" value="Selects the Workbench display mode." />
+    <Text id="204" value="Sends Ctrl-C through Ctrl-F attention signals to a process." />
+    <Text id="205" value="Serves local AmigaDOS devices to another Amiga over ParNet." />
+    <Text id="206" value="Sets or clears a filesystem comment." />
+    <Text id="207" value="Sets the script return-code failure threshold." />
+    <Text id="208" value="Sets the system date and time." />
+    <Text id="209" value="Sorts lines from a text file." />
+    <Text id="210" value="Speaks text using the speech synthesizer." />
+    <Text id="211" value="Starts a command as a background process." />
+    <Text id="212" value="Starts a command as a detached background process." />
+    <Text id="213" value="Starts a conditional block in an AmigaDOS script." />
+    <Text id="214" value="Starts or mounts the NET: filesystem used for a ParNet connection." />
+    <Text id="215" value="Starts the ARexx message broker." />
+    <Text id="216" value="Starts the Workbench graphical desktop." />
+    <Text id="217" value="Stores hard-disk geometry definitions used by the installation tools." />
+    <Text id="218" value="Suppresses the periodic clicking of empty Amiga floppy drives." />
+    <Text id="219" value="Synchronizes real-time multimedia events such as music and animation." />
+    <Text id="220" value="Toggles interlaced display behavior." />
+    <Text id="221" value="Transfers ParNet network packets through the Amiga parallel port." />
+    <Text id="222" value="Transfers time between the system and hardware clock." />
+    <Text id="223" value="Translates device-independent printer commands through the selected printer driver." />
+    <Text id="224" value="Turns the Workbench pointer into a digital clock, timer, or date display." />
+    <Text id="225" value="Validates a writable Amiga filesystem and repairs its free-block bitmap." />
+    <Text id="226" value="Views files through the AmigaOS datatype system." />
+    <Text id="227" value="Waits for a duration or until a specified time." />
+    <Text id="228" value="Writes text or script variables to the output." />
+  </Descriptions>
+  <Entries>
+    <File crc32="6597c37c" path="Libs/68040.library" source="43" description="125" />
+    <File crc32="d8538263" path="Libs/68040.library" source="48" description="125" />
+    <File crc32="831fcb7d" path="C/AddBuffers" source="23" description="2" />
+    <File crc32="8d13c8f8" path="C/AddBuffers" source="22" description="2" />
+    <File crc32="d1eecc83" path="C/AddBuffers" source="24" description="2" />
+    <File crc32="c519d7fc" path="c/AddBuffers" source="5" description="2" />
+    <File crc32="f0123e77" path="c/AddBuffers" source="12" description="2" />
+    <File crc32="84b43f54" path="c/addbuffers" source="20" description="2" />
+    <File crc32="d6c71a52" path="C/AddDataTypes" source="42" description="19" />
+    <File crc32="fc1e03a3" path="c/AddMonitor" source="19" description="3" />
+    <File crc32="522a013a" path="System/AddMonitor" source="24" description="3" />
+    <File crc32="8d22c35b" path="System/AddMonitor" source="23" description="3" />
+    <File crc32="c2efd349" path="Libs/amigaguide.library" source="49" description="78" />
+    <File crc32="ceb5d366" path="Libs/amigaguide.library" source="44" description="78" />
+    <File crc32="fbb2d457" path="Libs/amigaguide.library" source="42" description="78" />
+    <File crc32="75dd481d" path="C/AntiClick" source="32" description="218" />
+    <File crc32="6e6926e3" path="Libs/arp.library" source="34" description="162" />
+    <File crc32="347244b9" path="c/Ask" source="12" description="106" />
+    <File crc32="c862530a" path="c/Ask" source="6" description="106" />
+    <File crc32="13108954" path="Libs/asl.library" source="49" description="179" />
+    <File crc32="6202e3ec" path="Libs/asl.library" source="44" description="179" />
+    <File crc32="66f109e8" path="Libs/asl.library" source="42" description="179" />
+    <File crc32="8c1b4fa0" path="Libs/asl.library" source="39" description="179" />
+    <File crc32="950ebe25" path="Libs/asl.library" source="37" description="179" />
+    <File crc32="9c5deee4" path="Libs/asl.library" source="24" description="179" />
+    <File crc32="ad059f71" path="Libs/asl.library" source="22" description="179" />
+    <File crc32="e69521f6" path="Libs/asl.library" source="23" description="179" />
+    <File crc32="ebaff70d" path="Libs/asl.library" source="34" description="179" />
+    <File crc32="ef741c4b" path="libs/asl.library" source="20" description="179" />
+    <File crc32="2fca5af7" path="C/Assign" source="24" description="62" />
+    <File crc32="5d95fa3d" path="C/Assign" source="22" description="62" />
+    <File crc32="faf5e565" path="C/Assign" source="23" description="62" />
+    <File crc32="12416523" path="c/Assign" source="5" description="62" />
+    <File crc32="1aa59b87" path="c/Assign" source="1" description="62" />
+    <File crc32="daede154" path="c/Assign" source="12" description="62" />
+    <File crc32="8d9ba3e2" path="Tools/Commodities/AutoPoint" source="35" description="1" />
+    <File crc32="9072264a" path="Tools/Commodities/AutoPoint" source="26" description="1" />
+    <File crc32="42f69471" path="Utilities/AutoPoint" source="23" description="1" />
+    <File crc32="c124ca3e" path="utilities/autopoint" source="20" description="1" />
+    <File crc32="44233e25" path="l/Aux-Handler" source="14" description="114" />
+    <File crc32="7cc3247d" path="l/Aux-Handler" source="12" description="114" />
+    <File crc32="b2cacd0c" path="L/aux-handler" source="23" description="114" />
+    <File crc32="0d6627c2" path="l/aux-handler" source="20" description="114" />
+    <File crc32="0c501d12" path="C/Avail" source="23" description="193" />
+    <File crc32="65133517" path="C/Avail" source="22" description="193" />
+    <File crc32="6f625a2a" path="C/Avail" source="24" description="193" />
+    <File crc32="8a2df3c3" path="C/Avail" source="49" description="193" />
+    <File crc32="baefa183" path="c/Avail" source="12" description="193" />
+    <File crc32="9b19137f" path="c/avail" source="20" description="193" />
+    <File crc32="01b098da" path="C/BindDrivers" source="23" description="14" />
+    <File crc32="95326d94" path="C/BindDrivers" source="33" description="14" />
+    <File crc32="cdde5da3" path="C/BindDrivers" source="24" description="14" />
+    <File crc32="d5bcded7" path="C/BindDrivers" source="22" description="14" />
+    <File crc32="7c8241b1" path="c/BindDrivers" source="5" description="14" />
+    <File crc32="d8458b0c" path="c/Binddrivers" source="12" description="14" />
+    <File crc32="56842668" path="c/binddrivers" source="20" description="14" />
+    <File crc32="2ca8c69b" path="System/BindMonitor" source="23" description="15" />
+    <File crc32="3fd07d9f" path="System/BindMonitor" source="24" description="15" />
+    <File crc32="020706ab" path="Tools/Commodities/Blanker" source="53" description="16" />
+    <File crc32="5775d497" path="Tools/Commodities/Blanker" source="35" description="16" />
+    <File crc32="a090d55c" path="Tools/Commodities/Blanker" source="50" description="16" />
+    <File crc32="f80811da" path="Tools/Commodities/Blanker" source="26" description="16" />
+    <File crc32="c32b8a5e" path="Utilities/Blanker" source="23" description="16" />
+    <File crc32="5498e38a" path="C/Break" source="23" description="204" />
+    <File crc32="bf8dac3a" path="C/Break" source="22" description="204" />
+    <File crc32="e409dbd4" path="C/Break" source="24" description="204" />
+    <File crc32="9d46c2da" path="c/Break" source="12" description="204" />
+    <File crc32="b32356d5" path="c/Break" source="5" description="204" />
+    <File crc32="fd3342b8" path="c/Break" source="1" description="204" />
+    <File crc32="40b8560a" path="c/break" source="20" description="204" />
+    <File crc32="197559db" path="Tools/BRU" source="26" description="63" />
+    <File crc32="0c9727a2" path="Libs/bullet.library" source="38" description="181" />
+    <File crc32="602e650c" path="Libs/bullet.library" source="39" description="181" />
+    <File crc32="c0aecbaa" path="Libs/bullet.library" source="44" description="181" />
+    <File crc32="c9189f0e" path="Libs/bullet.library" source="34" description="181" />
+    <File crc32="15af9cf7" path="Tools/Calculator" source="26" description="156" />
+    <File crc32="72527cca" path="Tools/Calculator" source="50" description="156" />
+    <File crc32="7873d964" path="Tools/Calculator" source="35" description="156" />
+    <File crc32="5c2c4890" path="Utilities/Calculator" source="4" description="156" />
+    <File crc32="6fac9543" path="Utilities/Calculator" source="12" description="156" />
+    <File crc32="9e2117ce" path="Utilities/Calculator" source="2" description="156" />
+    <File crc32="a2231192" path="Utilities/Calculator" source="5" description="156" />
+    <File crc32="0f915856" path="c/CD" source="12" description="21" />
+    <File crc32="48b88604" path="c/CD" source="1" description="21" />
+    <File crc32="f9358f18" path="c/CD" source="5" description="21" />
+    <File crc32="8b88b2e5" path="L/CDFileSystem" source="53" description="158" />
+    <File crc32="e527f7f5" path="L/CDFileSystem" source="50" description="158" />
+    <File crc32="5dc87749" path="c/CDTVpatch" source="10" description="7" />
+    <File crc32="3188ebc1" path="C/ChangeTaskPri" source="24" description="24" />
+    <File crc32="a8c12499" path="C/ChangeTaskPri" source="23" description="24" />
+    <File crc32="df689f61" path="C/ChangeTaskPri" source="22" description="24" />
+    <File crc32="277df5a6" path="c/ChangeTaskPri" source="5" description="24" />
+    <File crc32="efaae114" path="c/ChangeTaskPri" source="12" description="24" />
+    <File crc32="1e203123" path="c/changetaskpri" source="20" description="24" />
+    <File crc32="251cebad" path="C/Check2090" source="43" description="68" />
+    <File crc32="d474531e" path="C/Check2090" source="48" description="68" />
+    <File crc32="098fffa9" path="System/CLI" source="34" description="146" />
+    <File crc32="7f7b73e2" path="System/CLI" source="24" description="146" />
+    <File crc32="8d04b30a" path="System/CLI" source="22" description="146" />
+    <File crc32="af0e91b4" path="System/CLI" source="1" description="146" />
+    <File crc32="db30739a" path="System/CLI" source="5" description="146" />
+    <File crc32="dbeea6a3" path="System/CLI" source="23" description="146" />
+    <File crc32="fab8d640" path="System/CLI" source="12" description="146" />
+    <File crc32="2ad4c373" path="system/cli" source="20" description="146" />
+    <File crc32="1bc9451c" path="Tools/Commodities/ClickToFront" source="50" description="17" />
+    <File crc32="34c4d2c7" path="Tools/Commodities/ClickToFront" source="35" description="17" />
+    <File crc32="a2df3820" path="Tools/Commodities/ClickToFront" source="26" description="17" />
+    <File crc32="c36da555" path="Devs/clipboard.device" source="24" description="138" />
+    <File crc32="d507453d" path="Devs/clipboard.device" source="34" description="138" />
+    <File crc32="ecba99bc" path="Devs/clipboard.device" source="23" description="138" />
+    <File crc32="0e2ccc47" path="devs/clipboard.device" source="2" description="138" />
+    <File crc32="14457340" path="devs/clipboard.device" source="12" description="138" />
+    <File crc32="52c92fce" path="devs/clipboard.device" source="5" description="138" />
+    <File crc32="8d1994b2" path="devs/clipboard.device" source="1" description="138" />
+    <File crc32="8f154cba" path="devs/clipboard.device" source="21" description="138" />
+    <File crc32="26758f85" path="Utilities/Clock" source="23" description="73" />
+    <File crc32="617db6dd" path="Utilities/Clock" source="11" description="73" />
+    <File crc32="84d7cfc2" path="Utilities/Clock" source="12" description="73" />
+    <File crc32="8b55bf7d" path="Utilities/Clock" source="34" description="73" />
+    <File crc32="9334c94d" path="Utilities/Clock" source="52" description="73" />
+    <File crc32="bfc5603c" path="Utilities/Clock" source="25" description="73" />
+    <File crc32="1e595ca9" path="Utilities/ClockPtr" source="12" description="224" />
+    <File crc32="3a3f23ef" path="Tools/CMD" source="35" description="188" />
+    <File crc32="e5ccb6a7" path="Tools/CMD" source="26" description="188" />
+    <File crc32="55713da6" path="Utilities/CMD" source="14" description="188" />
+    <File crc32="ceba5274" path="Utilities/CMD" source="12" description="188" />
+    <File crc32="aabcc7f7" path="Tools/Colors" source="26" description="77" />
+    <File crc32="0e195d7c" path="Libs/commodities.library" source="37" description="165" />
+    <File crc32="35e9b8f3" path="Libs/commodities.library" source="49" description="165" />
+    <File crc32="539e8cc5" path="Libs/commodities.library" source="25" description="165" />
+    <File crc32="742c2ce8" path="Libs/commodities.library" source="44" description="165" />
+    <File crc32="b753f612" path="Libs/commodities.library" source="34" description="165" />
+    <File crc32="cb25aefd" path="Libs/commodities.library" source="23" description="165" />
+    <File crc32="5169a0f0" path="C/ConClip" source="42" description="167" />
+    <File crc32="5f3b32ed" path="C/ConClip" source="49" description="167" />
+    <File crc32="ecc0b1e4" path="C/ConClip" source="25" description="167" />
+    <File crc32="1c2ade42" path="C/Copy" source="48" description="55" />
+    <File crc32="44ee4764" path="C/Copy" source="24" description="55" />
+    <File crc32="87f81be3" path="C/Copy" source="23" description="55" />
+    <File crc32="d066d954" path="C/Copy" source="34" description="55" />
+    <File crc32="fa466929" path="C/Copy" source="22" description="55" />
+    <File crc32="0288e982" path="c/Copy" source="1" description="55" />
+    <File crc32="4b630aec" path="c/Copy" source="12" description="55" />
+    <File crc32="51561442" path="c/Copy" source="5" description="55" />
+    <File crc32="8606a31e" path="Prefs/CopyPrefs" source="12" description="54" />
+    <File crc32="0178a18c" path="C/CPU" source="34" description="195" />
+    <File crc32="0e236571" path="C/CPU" source="24" description="195" />
+    <File crc32="1090b1ee" path="C/CPU" source="22" description="195" />
+    <File crc32="d0522b42" path="C/CPU" source="23" description="195" />
+    <File crc32="4a4c0415" path="Tools/Commodities/CrossDOS" source="35" description="30" />
+    <File crc32="db354a77" path="Tools/Commodities/CrossDOS" source="50" description="30" />
+    <File crc32="26d61c0c" path="L/CrossDOSFileSystem" source="50" description="161" />
+    <File crc32="e667cf19" path="L/CrossDOSFileSystem" source="34" description="161" />
+    <File crc32="0d0bb60d" path="Libs/datatypes.library" source="44" description="176" />
+    <File crc32="1651375b" path="Libs/datatypes.library" source="52" description="176" />
+    <File crc32="8c6a5fa5" path="Libs/datatypes.library" source="49" description="176" />
+    <File crc32="ed59466f" path="Libs/datatypes.library" source="42" description="176" />
+    <File crc32="26af6678" path="C/Date" source="23" description="84" />
+    <File crc32="721317e6" path="C/Date" source="22" description="84" />
+    <File crc32="8874837e" path="C/Date" source="24" description="84" />
+    <File crc32="3119edb3" path="c/Date" source="12" description="84" />
+    <File crc32="86a35176" path="c/Date" source="5" description="84" />
+    <File crc32="d2e6833a" path="c/Date" source="1" description="84" />
+    <File crc32="e5aa43d4" path="c/Date" source="2" description="84" />
+    <File crc32="822109c5" path="c/date" source="20" description="84" />
+    <File crc32="fcf966dc" path="Libs/decrunch.library" source="34" description="177" />
+    <File crc32="4cb94c30" path="C/Delete" source="24" description="66" />
+    <File crc32="76ab7b66" path="C/Delete" source="23" description="66" />
+    <File crc32="bffba39b" path="C/Delete" source="22" description="66" />
+    <File crc32="92a7afb6" path="c/Delete" source="12" description="66" />
+    <File crc32="af8f13f5" path="c/Delete" source="5" description="66" />
+    <File crc32="c105598b" path="c/Delete" source="1" description="66" />
+    <File crc32="11b627fe" path="c/delete" source="20" description="66" />
+    <File crc32="259727a6" path="C/Dir" source="23" description="130" />
+    <File crc32="b0e16dc3" path="C/Dir" source="24" description="130" />
+    <File crc32="f731d1c4" path="C/Dir" source="22" description="130" />
+    <File crc32="8ee46569" path="c/Dir" source="5" description="130" />
+    <File crc32="93c33b52" path="c/Dir" source="1" description="130" />
+    <File crc32="bc3ed685" path="c/Dir" source="12" description="130" />
+    <File crc32="6fe94e8c" path="l/Disk-Validator" source="5" description="225" />
+    <File crc32="ab9ae7ce" path="l/Disk-Validator" source="1" description="225" />
+    <File crc32="668f1886" path="C/DiskChange" source="24" description="143" />
+    <File crc32="e08efa4b" path="C/DiskChange" source="22" description="143" />
+    <File crc32="ef36f7f1" path="C/DiskChange" source="23" description="143" />
+    <File crc32="252aa523" path="c/DiskChange" source="5" description="143" />
+    <File crc32="b6f0bb42" path="c/DiskChange" source="12" description="143" />
+    <File crc32="0fa22ee7" path="c/diskchange" source="20" description="143" />
+    <File crc32="8bfec508" path="c/DiskCopy" source="1" description="53" />
+    <File crc32="187d7961" path="System/DiskCopy" source="14" description="53" />
+    <File crc32="2f507b50" path="System/DiskCopy" source="49" description="53" />
+    <File crc32="31d57f7d" path="System/DiskCopy" source="13" description="53" />
+    <File crc32="37aa9541" path="System/DiskCopy" source="42" description="53" />
+    <File crc32="5233bb1d" path="System/DiskCopy" source="5" description="53" />
+    <File crc32="6edc8d63" path="System/DiskCopy" source="37" description="53" />
+    <File crc32="93fc4367" path="System/DiskCopy" source="24" description="53" />
+    <File crc32="955c27e0" path="System/DiskCopy" source="2" description="53" />
+    <File crc32="b855adc8" path="System/DiskCopy" source="28" description="53" />
+    <File crc32="e34fd4c7" path="System/DiskCopy" source="22" description="53" />
+    <File crc32="fcf17507" path="System/DiskCopy" source="34" description="53" />
+    <File crc32="619bd91d" path="System/Diskcopy" source="15" description="53" />
+    <File crc32="b1e285c6" path="System/Diskcopy" source="1" description="53" />
+    <File crc32="d663feae" path="System/Diskcopy" source="12" description="53" />
+    <File crc32="db4bf214" path="System/Diskcopy" source="19" description="53" />
+    <File crc32="67ff426c" path="C/DiskDoctor" source="28" description="12" />
+    <File crc32="064adbe1" path="c/DiskDoctor" source="6" description="12" />
+    <File crc32="7fc18781" path="c/DiskDoctor" source="5" description="12" />
+    <File crc32="9ac83716" path="c/DiskDoctor" source="14" description="12" />
+    <File crc32="ff1e968f" path="c/DiskDoctor" source="12" description="12" />
+    <File crc32="073d6960" path="Libs/diskfont.library" source="27" description="104" />
+    <File crc32="1a89ee10" path="Libs/diskfont.library" source="24" description="104" />
+    <File crc32="603b4f1b" path="Libs/diskfont.library" source="22" description="104" />
+    <File crc32="69e3cd51" path="Libs/diskfont.library" source="23" description="104" />
+    <File crc32="a4beb604" path="Libs/diskfont.library" source="42" description="104" />
+    <File crc32="fad9487c" path="Libs/diskfont.library" source="34" description="104" />
+    <File crc32="72764ebe" path="libs/diskfont.library" source="19" description="104" />
+    <File crc32="a24b2727" path="libs/diskfont.library" source="1" description="104" />
+    <File crc32="ac5557e8" path="libs/diskfont.library" source="4" description="104" />
+    <File crc32="cebfd8c2" path="libs/diskfont.library" source="12" description="104" />
+    <File crc32="df936e71" path="libs/diskfont.library" source="5" description="104" />
+    <File crc32="e045aa2b" path="libs/diskfont.library" source="2" description="104" />
+    <File crc32="067bfd44" path="Utilities/Display" source="24" description="86" />
+    <File crc32="0b6547fb" path="Utilities/Display" source="34" description="86" />
+    <File crc32="6196341d" path="Utilities/Display" source="23" description="86" />
+    <File crc32="cea49d82" path="Utilities/Display" source="22" description="86" />
+    <File crc32="a42e18a7" path="c/DJMount" source="6" description="141" />
+    <File crc32="86771ed0" path="c/DPFormat" source="6" description="105" />
+    <File crc32="f14bce3f" path="Tools/drive definitions" source="32" description="217" />
+    <File crc32="038e58b2" path="c/Echo" source="1" description="228" />
+    <File crc32="065d49f7" path="c/Echo" source="12" description="228" />
+    <File crc32="3b44e05d" path="c/Echo" source="15" description="228" />
+    <File crc32="7f06a505" path="C/Ed" source="34" description="94" />
+    <File crc32="a78eafde" path="C/Ed" source="23" description="94" />
+    <File crc32="d3746811" path="C/Ed" source="24" description="94" />
+    <File crc32="417b9b95" path="c/Ed" source="1" description="94" />
+    <File crc32="7661ebf6" path="c/Ed" source="5" description="94" />
+    <File crc32="3d373db5" path="C/Edit" source="24" description="93" />
+    <File crc32="76143796" path="C/Edit" source="22" description="93" />
+    <File crc32="c21f95eb" path="C/Edit" source="23" description="93" />
+    <File crc32="609ea615" path="c/Edit" source="12" description="93" />
+    <File crc32="bd7dc48b" path="c/Edit" source="1" description="93" />
+    <File crc32="be32aae8" path="c/Edit" source="5" description="93" />
+    <File crc32="36e19296" path="c/Else" source="1" description="201" />
+    <File crc32="9f161b5a" path="c/Else" source="12" description="201" />
+    <File crc32="15a11f43" path="c/EndCLI" source="12" description="27" />
+    <File crc32="66dd8641" path="c/EndCLI" source="5" description="27" />
+    <File crc32="7c3a55fa" path="c/EndCLI" source="2" description="27" />
+    <File crc32="93664a09" path="c/EndCLI" source="1" description="27" />
+    <File crc32="60b891ea" path="Tools/Enforcer" source="24" description="67" />
+    <File crc32="05b17075" path="C/Eval" source="24" description="98" />
+    <File crc32="0c021ab6" path="C/Eval" source="22" description="98" />
+    <File crc32="7d14bcc5" path="C/Eval" source="23" description="98" />
+    <File crc32="3fde79ac" path="c/Eval" source="14" description="98" />
+    <File crc32="88b46718" path="c/Eval" source="12" description="98" />
+    <File crc32="06fda2e2" path="c/eval" source="20" description="98" />
+    <File crc32="2a6d4da7" path="Tools/Commodities/Exchange" source="35" description="49" />
+    <File crc32="e9f7f4cc" path="Tools/Commodities/Exchange" source="50" description="49" />
+    <File crc32="441afd66" path="Utilities/Exchange" source="25" description="49" />
+    <File crc32="c983f930" path="Utilities/Exchange" source="23" description="49" />
+    <File crc32="ae136aea" path="C/Execute" source="24" description="99" />
+    <File crc32="a1753138" path="c/Execute" source="12" description="99" />
+    <File crc32="e8d90a26" path="c/Execute" source="5" description="99" />
+    <File crc32="f098c38f" path="c/Execute" source="1" description="99" />
+    <File crc32="6d11cbda" path="c/execute" source="20" description="99" />
+    <File crc32="3a888084" path="Libs/explode.library" source="34" description="182" />
+    <File crc32="e5497242" path="C/ExtractKickstart" source="43" description="103" />
+    <File crc32="1364dba1" path="c/FailAt" source="5" description="207" />
+    <File crc32="de4d948e" path="c/FailAt" source="1" description="207" />
+    <File crc32="8ebbca2e" path="c/Failat" source="12" description="207" />
+    <File crc32="02a34136" path="L/FastFileSystem" source="36" description="113" />
+    <File crc32="14adaad1" path="L/FastFileSystem" source="43" description="113" />
+    <File crc32="3fbc5545" path="L/FastFileSystem" source="48" description="113" />
+    <File crc32="70a4d2aa" path="L/FastFileSystem" source="31" description="113" />
+    <File crc32="8d85072c" path="L/FastFileSystem" source="22" description="113" />
+    <File crc32="9dd375e8" path="L/FastFileSystem" source="24" description="113" />
+    <File crc32="086685d0" path="l/FastFileSystem" source="12" description="113" />
+    <File crc32="5cd90d69" path="l/FastFileSystem" source="14" description="113" />
+    <File crc32="7849520b" path="System/FastMemFirst" source="12" description="150" />
+    <File crc32="ef0ad85e" path="System/FastMemFirst" source="14" description="150" />
+    <File crc32="92344477" path="c/Fault" source="12" description="101" />
+    <File crc32="c64801c2" path="c/Fault" source="5" description="101" />
+    <File crc32="c654f881" path="c/Fault" source="2" description="101" />
+    <File crc32="ecda0cd2" path="c/Fault" source="1" description="101" />
+    <File crc32="56435db3" path="Tools/Fed" source="55" description="58" />
+    <File crc32="a9df678c" path="Tools/Fed" source="7" description="58" />
+    <File crc32="35bc5169" path="c/FF" source="12" description="5" />
+    <File crc32="fc9ea2d0" path="c/FF" source="14" description="5" />
+    <File crc32="905c54d6" path="c/FileNote" source="12" description="206" />
+    <File crc32="d7f48834" path="c/FileNote" source="1" description="206" />
+    <File crc32="23863788" path="C/Filenote" source="23" description="206" />
+    <File crc32="2a852b97" path="C/Filenote" source="25" description="206" />
+    <File crc32="362adc11" path="C/Filenote" source="22" description="206" />
+    <File crc32="575a70bf" path="c/filenote" source="20" description="206" />
+    <File crc32="9afdd704" path="C/FindResident" source="48" description="135" />
+    <File crc32="32fb5c47" path="System/FixFonts" source="22" description="191" />
+    <File crc32="57c02304" path="System/FixFonts" source="12" description="191" />
+    <File crc32="72415787" path="System/FixFonts" source="23" description="191" />
+    <File crc32="84f3c7e5" path="System/FixFonts" source="49" description="191" />
+    <File crc32="daa32495" path="System/FixFonts" source="34" description="191" />
+    <File crc32="ef04afce" path="System/FixFonts" source="24" description="191" />
+    <File crc32="0f1e0b72" path="Tools/Commodities/FKey" source="26" description="11" />
+    <File crc32="35ce5b31" path="Tools/Commodities/FKey" source="50" description="11" />
+    <File crc32="fddfdf34" path="Tools/Commodities/FKey" source="35" description="11" />
+    <File crc32="765494f4" path="Prefs/Font" source="22" description="43" />
+    <File crc32="907a007e" path="Prefs/Font" source="23" description="43" />
+    <File crc32="a85471d8" path="Prefs/Font" source="35" description="43" />
+    <File crc32="af1da33e" path="Prefs/Font" source="24" description="43" />
+    <File crc32="b5f8aba2" path="Prefs/Font" source="47" description="43" />
+    <File crc32="f3e69e08" path="Prefs/Font" source="50" description="43" />
+    <File crc32="94b97be9" path="c/Format" source="2" description="121" />
+    <File crc32="9aabd8af" path="c/Format" source="1" description="121" />
+    <File crc32="16d47502" path="System/Format" source="23" description="121" />
+    <File crc32="1b071971" path="System/Format" source="22" description="121" />
+    <File crc32="3ae246ef" path="System/Format" source="19" description="121" />
+    <File crc32="3bce86c4" path="System/Format" source="33" description="121" />
+    <File crc32="44b20475" path="System/Format" source="14" description="121" />
+    <File crc32="6c7f0c28" path="System/Format" source="5" description="121" />
+    <File crc32="793eec58" path="System/Format" source="48" description="121" />
+    <File crc32="97b11e27" path="System/Format" source="42" description="121" />
+    <File crc32="a64d215f" path="System/Format" source="43" description="121" />
+    <File crc32="bdf7adc7" path="System/Format" source="36" description="121" />
+    <File crc32="e29ca6c9" path="System/Format" source="24" description="121" />
+    <File crc32="f3e39fae" path="System/Format" source="12" description="121" />
+    <File crc32="5f4b8c81" path="System/Fountain" source="38" description="59" />
+    <File crc32="a0457b5f" path="System/Fountain" source="26" description="59" />
+    <File crc32="c63d7449" path="System/Fountain" source="34" description="59" />
+    <File crc32="c4196e52" path="Tools/FreeMap" source="7" description="74" />
+    <File crc32="c9387f31" path="Tools/FreeMap" source="55" description="74" />
+    <File crc32="e7ecedaf" path="c/GetEnv" source="12" description="186" />
+    <File crc32="2fd7141f" path="System/GraphicDump" source="5" description="154" />
+    <File crc32="4f1f5536" path="Tools/GraphicDump" source="26" description="154" />
+    <File crc32="da2c0704" path="Utilities/GraphicDump" source="12" description="154" />
+    <File crc32="6686f457" path="utilities/graphicdump" source="20" description="154" />
+    <File crc32="cc5b3c22" path="C/GuessBootDev" source="43" description="69" />
+    <File crc32="95e1cb9b" path="Tools/HDBackup" source="26" description="13" />
+    <File crc32="33e4dc38" path="Tools/HDToolBox" source="54" description="148" />
+    <File crc32="595da418" path="Tools/HDToolbox" source="24" description="148" />
+    <File crc32="c017f464" path="Tools/HdToolBox" source="22" description="148" />
+    <File crc32="2056e985" path="libs/icon.library" source="19" description="134" />
+    <File crc32="452b34b4" path="libs/icon.library" source="2" description="134" />
+    <File crc32="4a0bdd61" path="libs/icon.library" source="5" description="134" />
+    <File crc32="8af4c0f5" path="libs/icon.library" source="12" description="134" />
+    <File crc32="a00c4afe" path="libs/icon.library" source="4" description="134" />
+    <File crc32="d0a2ad92" path="libs/icon.library" source="1" description="134" />
+    <File crc32="7607620b" path="System/IconEd" source="2" description="96" />
+    <File crc32="758eaa8b" path="Tools/IconEd" source="55" description="96" />
+    <File crc32="557d775d" path="Tools/IconEdit" source="50" description="96" />
+    <File crc32="92551e5b" path="Tools/IconEdit" source="35" description="96" />
+    <File crc32="b8abd1a3" path="Tools/IconEdit" source="26" description="96" />
+    <File crc32="db94eff9" path="Tools/IconEdit" source="53" description="96" />
+    <File crc32="f7e075e7" path="Tools/IconEdit" source="47" description="96" />
+    <File crc32="94073be5" path="Tools/IconMerge" source="55" description="28" />
+    <File crc32="94e1f102" path="Tools/IconMerge" source="7" description="28" />
+    <File crc32="05d0aa7b" path="C/IconPos" source="22" description="26" />
+    <File crc32="26c44630" path="C/IconPos" source="43" description="26" />
+    <File crc32="ad93ada7" path="C/IconPos" source="33" description="26" />
+    <File crc32="60bf1d29" path="Prefs/IControl" source="50" description="44" />
+    <File crc32="94f20c50" path="Prefs/IControl" source="24" description="44" />
+    <File crc32="aecbbba6" path="Prefs/IControl" source="35" description="44" />
+    <File crc32="b33c9c10" path="Prefs/IControl" source="47" description="44" />
+    <File crc32="a441134f" path="Prefs/Icontrol" source="22" description="44" />
+    <File crc32="dc3928d5" path="Prefs/Icontrol" source="23" description="44" />
+    <File crc32="021a4f5a" path="C/IconX" source="24" description="198" />
+    <File crc32="098d9bfa" path="C/IconX" source="22" description="198" />
+    <File crc32="31bd19b5" path="C/IconX" source="34" description="198" />
+    <File crc32="6e95d315" path="C/IconX" source="23" description="198" />
+    <File crc32="364eb5bc" path="c/IconX" source="12" description="198" />
+    <File crc32="a9ef5ea6" path="c/iconx" source="20" description="198" />
+    <File crc32="7aba7585" path="c/If" source="1" description="213" />
+    <File crc32="a7c25abf" path="c/If" source="12" description="213" />
+    <File crc32="02ac957c" path="Libs/iffparse.library" source="43" description="147" />
+    <File crc32="0c8ec87a" path="Libs/iffparse.library" source="23" description="147" />
+    <File crc32="252a472c" path="Libs/iffparse.library" source="22" description="147" />
+    <File crc32="306c6379" path="Libs/iffparse.library" source="42" description="147" />
+    <File crc32="4374eee6" path="Libs/iffparse.library" source="24" description="147" />
+    <File crc32="d03e3616" path="Libs/iffparse.library" source="33" description="147" />
+    <File crc32="ec0e5aef" path="Libs/iffparse.library" source="48" description="147" />
+    <File crc32="5c5c2ecb" path="Tools/Commodities/IHelp" source="26" description="172" />
+    <File crc32="0b547b2a" path="Utilities/IHelp" source="23" description="172" />
+    <File crc32="33092ad6" path="utilities/ihelp" source="20" description="172" />
+    <File crc32="28fa90c7" path="C/Info" source="34" description="194" />
+    <File crc32="6ddae24e" path="C/Info" source="23" description="194" />
+    <File crc32="98aad901" path="C/Info" source="22" description="194" />
+    <File crc32="cad636fd" path="C/Info" source="24" description="194" />
+    <File crc32="45de674b" path="c/Info" source="12" description="194" />
+    <File crc32="92927d6b" path="c/Info" source="1" description="194" />
+    <File crc32="a31a61ac" path="c/Info" source="5" description="194" />
+    <File crc32="74347605" path="c/info" source="20" description="194" />
+    <File crc32="0076571a" path="libs/info.library" source="14" description="180" />
+    <File crc32="6af930c3" path="libs/info.library" source="19" description="180" />
+    <File crc32="6df9361e" path="libs/info.library" source="5" description="180" />
+    <File crc32="9b1a4fe7" path="libs/info.library" source="12" description="180" />
+    <File crc32="b111e7e5" path="libs/info.library" source="2" description="180" />
+    <File crc32="c01b3aaf" path="libs/info.library" source="1" description="180" />
+    <File crc32="e4e59a31" path="libs/info.library" source="4" description="180" />
+    <File crc32="d3d574ed" path="System/Initialize" source="1" description="120" />
+    <File crc32="d5a752ed" path="System/Initialize" source="2" description="120" />
+    <File crc32="440639f2" path="System/InitPrinter" source="10" description="122" />
+    <File crc32="840e34f7" path="System/InitPrinter" source="12" description="122" />
+    <File crc32="95f4bcca" path="System/InitPrinter" source="6" description="122" />
+    <File crc32="b8de6f9a" path="System/InitPrinter" source="5" description="122" />
+    <File crc32="66862f83" path="Tools/InitPrinter" source="26" description="122" />
+    <File crc32="944927af" path="Tools/InitPrinter" source="35" description="122" />
+    <File crc32="c5a1ca75" path="system/initprinter" source="20" description="122" />
+    <File crc32="0128974f" path="Prefs/Input" source="47" description="33" />
+    <File crc32="06a6b320" path="Prefs/Input" source="50" description="33" />
+    <File crc32="0d1f2427" path="Prefs/Input" source="35" description="33" />
+    <File crc32="2dfd5abe" path="Prefs/Input" source="23" description="33" />
+    <File crc32="b8bd214d" path="Prefs/Input" source="22" description="33" />
+    <File crc32="dd322ac7" path="Prefs/Input" source="24" description="33" />
+    <File crc32="fadb69d5" path="Prefs/Input" source="40" description="33" />
+    <File crc32="78c1eeee" path="prefs/input" source="20" description="33" />
+    <File crc32="0e43b2e4" path="C/Install" source="34" description="126" />
+    <File crc32="208c7a60" path="C/Install" source="22" description="126" />
+    <File crc32="4f018ced" path="C/Install" source="24" description="126" />
+    <File crc32="578c8d45" path="C/Install" source="23" description="126" />
+    <File crc32="b5959577" path="C/Install" source="28" description="126" />
+    <File crc32="cc3806b2" path="C/Install" source="44" description="126" />
+    <File crc32="87b166b6" path="c/Install" source="12" description="126" />
+    <File crc32="934211e4" path="c/Install" source="1" description="126" />
+    <File crc32="d6e8cb84" path="c/Install" source="5" description="126" />
+    <File crc32="b9801cc2" path="c/install" source="20" description="126" />
+    <File crc32="5beb0af4" path="Utilities/InstallPrinter" source="12" description="123" />
+    <File crc32="a0036de2" path="Utilities/InstallPrinter" source="15" description="123" />
+    <File crc32="10bf4beb" path="System/Intellifont" source="50" description="124" />
+    <File crc32="d73ef605" path="System/Intellifont" source="47" description="124" />
+    <File crc32="7123ed12" path="c/IP" source="19" description="8" />
+    <File crc32="00482796" path="C/IPrefs" source="44" description="10" />
+    <File crc32="23cd3ad8" path="C/IPrefs" source="24" description="10" />
+    <File crc32="45919cf6" path="C/IPrefs" source="34" description="10" />
+    <File crc32="52fc9c78" path="C/IPrefs" source="42" description="10" />
+    <File crc32="9a99a211" path="C/IPrefs" source="23" description="10" />
+    <File crc32="b8471b21" path="C/IPrefs" source="37" description="10" />
+    <File crc32="e3d0a79c" path="C/IPrefs" source="49" description="10" />
+    <File crc32="f9381780" path="C/IPrefs" source="22" description="10" />
+    <File crc32="300b712d" path="devs/jdisk.device" source="6" description="159" />
+    <File crc32="2a76430f" path="C/Join" source="22" description="29" />
+    <File crc32="2b55ea91" path="C/Join" source="23" description="29" />
+    <File crc32="da64f3e0" path="C/Join" source="24" description="29" />
+    <File crc32="1006704f" path="c/Join" source="5" description="29" />
+    <File crc32="e74a4ab7" path="c/Join" source="12" description="29" />
+    <File crc32="fe95b15f" path="c/Join" source="1" description="29" />
+    <File crc32="193d4d3a" path="c/join" source="20" description="29" />
+    <File crc32="fc60491c" path="Tools/KeyShow" source="26" description="79" />
+    <File crc32="a1776fd0" path="Tools/KeyToy" source="9" description="80" />
+    <File crc32="d5d6a65a" path="Tools/KeyToy2000" source="55" description="90" />
+    <File crc32="e4a2546b" path="c/Lab" source="2" description="65" />
+    <File crc32="f0cf4350" path="c/Lab" source="1" description="65" />
+    <File crc32="4c5e091a" path="Tools/Lacer" source="24" description="220" />
+    <File crc32="21ea6a70" path="C/List" source="22" description="129" />
+    <File crc32="26163739" path="C/List" source="23" description="129" />
+    <File crc32="94aacb34" path="C/List" source="24" description="129" />
+    <File crc32="97f0a24c" path="C/List" source="33" description="129" />
+    <File crc32="026f9a56" path="c/List" source="1" description="129" />
+    <File crc32="3cb2f79a" path="c/List" source="12" description="129" />
+    <File crc32="bf475899" path="c/List" source="5" description="129" />
+    <File crc32="a5828b34" path="c/list" source="20" description="129" />
+    <File crc32="ebdb52c2" path="C/LoadResource" source="49" description="132" />
+    <File crc32="1e23c173" path="C/LoadWB" source="33" description="216" />
+    <File crc32="6f5a9c8d" path="C/LoadWB" source="22" description="216" />
+    <File crc32="87f2793d" path="C/LoadWB" source="23" description="216" />
+    <File crc32="d89ac2c8" path="C/LoadWB" source="24" description="216" />
+    <File crc32="1ddc1787" path="c/LoadWB" source="12" description="216" />
+    <File crc32="4174c1ba" path="c/LoadWB" source="14" description="216" />
+    <File crc32="b450f59c" path="c/LoadWB" source="15" description="216" />
+    <File crc32="1efea6f0" path="c/LoadWb" source="2" description="216" />
+    <File crc32="5e27f6f0" path="c/LoadWb" source="5" description="216" />
+    <File crc32="cad8fe9b" path="c/LoadWb" source="1" description="216" />
+    <File crc32="528ebd34" path="c/loadwb" source="20" description="216" />
+    <File crc32="d79e85a2" path="Prefs/Locale" source="35" description="34" />
+    <File crc32="e50303a4" path="Prefs/Locale" source="47" description="34" />
+    <File crc32="34ef6a6a" path="Libs/locale.library" source="48" description="173" />
+    <File crc32="983011ad" path="Libs/locale.library" source="33" description="173" />
+    <File crc32="09f9de65" path="C/Lock" source="23" description="50" />
+    <File crc32="854c13b0" path="C/Lock" source="22" description="50" />
+    <File crc32="c5d01aae" path="C/Lock" source="24" description="50" />
+    <File crc32="cd325c89" path="c/Lock" source="12" description="50" />
+    <File crc32="2b5ae167" path="c/lock" source="20" description="50" />
+    <File crc32="495e7b1a" path="Libs/lowlevel.library" source="49" description="174" />
+    <File crc32="ae9e45c3" path="C/MagTape" source="25" description="187" />
+    <File crc32="7dbb47f0" path="C/MakeDir" source="22" description="60" />
+    <File crc32="91007707" path="C/MakeDir" source="24" description="60" />
+    <File crc32="94606784" path="C/MakeDir" source="23" description="60" />
+    <File crc32="18396114" path="c/MakeDir" source="1" description="60" />
+    <File crc32="ddd1b23b" path="c/Makedir" source="12" description="60" />
+    <File crc32="ddad6d96" path="c/makedir" source="20" description="60" />
+    <File crc32="09ce6325" path="Tools/MakeFiles" source="22" description="18" />
+    <File crc32="718676ff" path="C/MakeLink" source="23" description="57" />
+    <File crc32="7c37620d" path="C/MakeLink" source="22" description="57" />
+    <File crc32="cf05acb0" path="C/MakeLink" source="25" description="57" />
+    <File crc32="7275cf68" path="c/makelink" source="20" description="57" />
+    <File crc32="37f95423" path="Libs/mathieeedoubbas.library" source="23" description="164" />
+    <File crc32="499d1c5c" path="Libs/mathieeedoubbas.library" source="34" description="164" />
+    <File crc32="be651fbd" path="Libs/mathieeedoubbas.library" source="25" description="164" />
+    <File crc32="146aa6e5" path="libs/mathieeedoubbas.library" source="6" description="164" />
+    <File crc32="3f99da8d" path="libs/mathieeedoubbas.library" source="4" description="164" />
+    <File crc32="8ce67010" path="libs/mathieeedoubbas.library" source="20" description="164" />
+    <File crc32="8d961429" path="libs/mathieeedoubbas.library" source="12" description="164" />
+    <File crc32="a4805bf3" path="libs/mathieeedoubbas.library" source="5" description="164" />
+    <File crc32="bac60d25" path="libs/mathieeedoubbas.library" source="2" description="164" />
+    <File crc32="b937a28b" path="Libs/mathieeedoubtrans.library" source="23" description="169" />
+    <File crc32="bf296435" path="Libs/mathieeedoubtrans.library" source="25" description="169" />
+    <File crc32="8d01a83a" path="libs/mathieeedoubtrans.library" source="12" description="169" />
+    <File crc32="3d69001a" path="Libs/mathieeesingtrans.library" source="23" description="178" />
+    <File crc32="67724c5b" path="Libs/mathieeesingtrans.library" source="25" description="178" />
+    <File crc32="3872b2a4" path="Libs/mathtrans.library" source="23" description="185" />
+    <File crc32="547ba777" path="Libs/mathtrans.library" source="25" description="185" />
+    <File crc32="58432ed9" path="libs/mathtrans.library" source="5" description="185" />
+    <File crc32="90f3575e" path="libs/mathtrans.library" source="2" description="185" />
+    <File crc32="9a295f75" path="libs/mathtrans.library" source="1" description="185" />
+    <File crc32="ed92ce95" path="libs/mathtrans.library" source="4" description="185" />
+    <File crc32="fd65e58b" path="libs/mathtrans.library" source="20" description="185" />
+    <File crc32="1e225dda" path="Tools/MEmacs" source="55" description="95" />
+    <File crc32="8348d542" path="Tools/MEmacs" source="26" description="95" />
+    <File crc32="1007c3e3" path="System/MergeMem" source="12" description="139" />
+    <File crc32="5794d44c" path="Devs/mfm.device" source="34" description="175" />
+    <File crc32="cef329e0" path="Devs/mfm.device" source="49" description="175" />
+    <File crc32="94b7b591" path="devs/mfm.device" source="17" description="175" />
+    <File crc32="abf16f99" path="Tools/MicroEmacs" source="7" description="95" />
+    <File crc32="9823cb96" path="Tools/More" source="7" description="89" />
+    <File crc32="06295ea8" path="Utilities/More" source="49" description="89" />
+    <File crc32="2456a2d8" path="Utilities/More" source="52" description="89" />
+    <File crc32="4d884081" path="Utilities/More" source="24" description="89" />
+    <File crc32="8722a7f6" path="Utilities/More" source="34" description="89" />
+    <File crc32="9bf5a429" path="Utilities/More" source="22" description="89" />
+    <File crc32="cb60cddf" path="Utilities/More" source="12" description="89" />
+    <File crc32="ee95d4d6" path="Utilities/More" source="23" description="89" />
+    <File crc32="0b849f38" path="C/Mount" source="33" description="140" />
+    <File crc32="3566b2ac" path="C/Mount" source="49" description="140" />
+    <File crc32="3ee7d92a" path="C/Mount" source="42" description="140" />
+    <File crc32="51b5bc1a" path="C/Mount" source="44" description="140" />
+    <File crc32="96d3714e" path="C/Mount" source="52" description="140" />
+    <File crc32="aca59eab" path="C/Mount" source="24" description="140" />
+    <File crc32="d8b2b1cc" path="C/Mount" source="23" description="140" />
+    <File crc32="fd6ed359" path="C/Mount" source="36" description="140" />
+    <File crc32="2f164f1d" path="c/Mount" source="14" description="140" />
+    <File crc32="9cc79241" path="c/Mount" source="5" description="140" />
+    <File crc32="e4e9d2cb" path="c/Mount" source="6" description="140" />
+    <File crc32="eca4b919" path="c/Mount" source="12" description="140" />
+    <File crc32="fc4df35e" path="c/mount" source="20" description="140" />
+    <File crc32="59f44826" path="Tools/Commodities/MouseBlanker" source="47" description="109" />
+    <File crc32="d9a392fa" path="Tools/Commodities/MouseBlanker" source="50" description="109" />
+    <File crc32="8093d4fd" path="l/MSDOSFileSystem" source="17" description="160" />
+    <File crc32="dc022f6b" path="c/muchmore" source="17" description="88" />
+    <File crc32="545bdeaa" path="Utilities/MultiView" source="44" description="226" />
+    <File crc32="6e99f893" path="Utilities/MultiView" source="49" description="226" />
+    <File crc32="e8b5b2a9" path="Utilities/MultiView" source="42" description="226" />
+    <File crc32="94aa7867" path="Devs/narrator.device" source="25" description="52" />
+    <File crc32="45cff81c" path="devs/narrator.device" source="5" description="52" />
+    <File crc32="46a4339b" path="devs/narrator.device" source="21" description="52" />
+    <File crc32="4c973ec1" path="devs/narrator.device" source="2" description="52" />
+    <File crc32="ac3e1858" path="devs/narrator.device" source="1" description="52" />
+    <File crc32="5403269f" path="C/NClick" source="46" description="218" />
+    <File crc32="d6ab12cc" path="C/net" source="29" description="214" />
+    <File crc32="5f340612" path="L/NETPNET-HANDLER" source="29" description="111" />
+    <File crc32="b93e05b0" path="C/NETPNET-SERVER" source="29" description="205" />
+    <File crc32="1cc00c4b" path="c/NewCLI" source="1" description="144" />
+    <File crc32="6b61dd2a" path="c/NewCLI" source="12" description="144" />
+    <File crc32="aebb4883" path="c/NewCLI" source="5" description="144" />
+    <File crc32="72795c05" path="c/newcli" source="20" description="144" />
+    <File crc32="4262159f" path="l/Newcon-Handler" source="19" description="110" />
+    <File crc32="685b8185" path="l/Newcon-Handler" source="12" description="110" />
+    <File crc32="a47ea821" path="c/NewShell" source="12" description="145" />
+    <File crc32="3d40b0f6" path="c/newshell" source="20" description="145" />
+    <File crc32="87641c03" path="Tools/Commodities/NoCapsLock" source="26" description="70" />
+    <File crc32="8b99ac3f" path="Tools/Commodities/NoCapsLock" source="35" description="70" />
+    <File crc32="3c01c3e4" path="Utilities/NoCapsLock" source="23" description="70" />
+    <File crc32="3be5edb0" path="System/NoFastMem" source="6" description="72" />
+    <File crc32="4694fb32" path="System/NoFastMem" source="12" description="72" />
+    <File crc32="60157185" path="System/NoFastMem" source="14" description="72" />
+    <File crc32="8d164381" path="System/NoFastMem" source="23" description="72" />
+    <File crc32="b2f5eda1" path="System/NoFastMem" source="25" description="72" />
+    <File crc32="e932efec" path="System/NoFastMem" source="34" description="72" />
+    <File crc32="6550e3f9" path="system/nofastmem" source="20" description="72" />
+    <File crc32="abc66da8" path="Libs/nonvolatile.library" source="49" description="137" />
+    <File crc32="e45ef2fe" path="Libs/nonvolatile.library" source="52" description="137" />
+    <File crc32="0e17a7f4" path="Utilities/Notepad" source="6" description="92" />
+    <File crc32="4bac7e62" path="Utilities/Notepad" source="5" description="92" />
+    <File crc32="869bc580" path="Utilities/Notepad" source="2" description="92" />
+    <File crc32="ae2742a2" path="Utilities/Notepad" source="1" description="92" />
+    <File crc32="b47df357" path="Utilities/Notepad" source="12" description="92" />
+    <File crc32="3b61ec96" path="Prefs/Overscan" source="24" description="31" />
+    <File crc32="5196d355" path="Prefs/Overscan" source="23" description="31" />
+    <File crc32="6fe6f028" path="Prefs/Overscan" source="22" description="31" />
+    <File crc32="7adf534f" path="Prefs/Overscan" source="35" description="31" />
+    <File crc32="b524fc6b" path="Prefs/Overscan" source="47" description="31" />
+    <File crc32="d992a35e" path="Prefs/Overscan" source="50" description="31" />
+    <File crc32="01e747f3" path="Prefs/Palette" source="23" description="45" />
+    <File crc32="2c9e7a63" path="Prefs/Palette" source="22" description="45" />
+    <File crc32="a0d6bf66" path="Prefs/Palette" source="35" description="45" />
+    <File crc32="acfe8616" path="Prefs/Palette" source="47" description="45" />
+    <File crc32="e0912404" path="Prefs/Palette" source="50" description="45" />
+    <File crc32="e10f223d" path="Prefs/Palette" source="24" description="45" />
+    <File crc32="93e4bc99" path="Tools/Palette" source="55" description="45" />
+    <File crc32="a29e5777" path="Devs/parallel.device" source="23" description="171" />
+    <File crc32="c2411bdb" path="Devs/parallel.device" source="49" description="171" />
+    <File crc32="fd00187e" path="Devs/parallel.device" source="25" description="171" />
+    <File crc32="02cef7dc" path="devs/parallel.device" source="15" description="171" />
+    <File crc32="0f220297" path="devs/parallel.device" source="12" description="171" />
+    <File crc32="52226673" path="devs/parallel.device" source="1" description="171" />
+    <File crc32="6183f63f" path="devs/parallel.device" source="2" description="171" />
+    <File crc32="7e636751" path="devs/parallel.device" source="21" description="171" />
+    <File crc32="8ad0198a" path="devs/parallel.device" source="5" description="171" />
+    <File crc32="a92dcfc6" path="devs/parallel.device" source="6" description="171" />
+    <File crc32="84e51026" path="Devs/PARNET.DEVICE" source="29" description="221" />
+    <File crc32="41b0ac0a" path="c/Path" source="12" description="82" />
+    <File crc32="8bdcd64e" path="c/Path" source="5" description="82" />
+    <File crc32="e793b0e7" path="Tools/PerfMon" source="55" description="87" />
+    <File crc32="d7a31f78" path="l/Pipe-Handler" source="14" description="166" />
+    <File crc32="db0de579" path="l/Pipe-Handler" source="12" description="166" />
+    <File crc32="0c3555a6" path="L/pipe-handler" source="23" description="166" />
+    <File crc32="9e0bfc00" path="l/pipe-handler" source="20" description="166" />
+    <File crc32="df604a4e" path="Tools/PM" source="7" description="107" />
+    <File crc32="03b67d87" path="Prefs/Pointer" source="25" description="40" />
+    <File crc32="03dc8c61" path="Prefs/Pointer" source="47" description="40" />
+    <File crc32="08d786cd" path="Prefs/Pointer" source="23" description="40" />
+    <File crc32="409e756d" path="Prefs/Pointer" source="22" description="40" />
+    <File crc32="58c18130" path="Prefs/Pointer" source="40" description="40" />
+    <File crc32="5f9cc47f" path="Prefs/Pointer" source="50" description="40" />
+    <File crc32="8e2cd47e" path="Prefs/Pointer" source="35" description="40" />
+    <File crc32="f272d533" path="l/Port-Handler" source="1" description="118" />
+    <File crc32="f7468da8" path="l/Port-Handler" source="5" description="118" />
+    <File crc32="2ab4bb94" path="L/port-handler" source="50" description="118" />
+    <File crc32="1a88c9f5" path="l/port-handler" source="20" description="118" />
+    <File crc32="00bc8c6c" path="Libs/powerpacker.library" source="29" description="64" />
+    <File crc32="80e2a065" path="Libs/powerpacker.library" source="45" description="64" />
+    <File crc32="79bc94b0" path="c/ppmore" source="18" description="85" />
+    <File crc32="5155362d" path="Prefs/Preferences" source="19" description="46" />
+    <File crc32="9b60cdfc" path="Prefs/Preferences" source="15" description="46" />
+    <File crc32="aac6463e" path="Prefs/Preferences" source="12" description="46" />
+    <File crc32="c8b0bbde" path="l/Prefs-handler" source="19" description="170" />
+    <File crc32="e60f4fe4" path="C/Prep" source="22" description="152" />
+    <File crc32="ab4900da" path="Tools/PrepCard" source="30" description="151" />
+    <File crc32="e51bd47e" path="Tools/PrepCard" source="50" description="151" />
+    <File crc32="052434f1" path="Prefs/Printer" source="47" description="38" />
+    <File crc32="196e1d1e" path="Prefs/Printer" source="25" description="38" />
+    <File crc32="1aa7249c" path="Prefs/Printer" source="23" description="38" />
+    <File crc32="b87550b1" path="Prefs/Printer" source="22" description="38" />
+    <File crc32="c3bcfccd" path="Prefs/Printer" source="50" description="38" />
+    <File crc32="c43cf390" path="Prefs/Printer" source="35" description="38" />
+    <File crc32="1cbfa27c" path="Devs/printer.device" source="42" description="223" />
+    <File crc32="6c125848" path="Devs/printer.device" source="25" description="223" />
+    <File crc32="735acf91" path="Devs/printer.device" source="37" description="223" />
+    <File crc32="b6c9aafd" path="Devs/printer.device" source="34" description="223" />
+    <File crc32="c3a86fc8" path="Devs/printer.device" source="23" description="223" />
+    <File crc32="148c36fe" path="devs/printer.device" source="14" description="223" />
+    <File crc32="59a018a8" path="devs/printer.device" source="5" description="223" />
+    <File crc32="62c975aa" path="devs/printer.device" source="6" description="223" />
+    <File crc32="6565cb5f" path="devs/printer.device" source="21" description="223" />
+    <File crc32="a792f2dd" path="devs/printer.device" source="2" description="223" />
+    <File crc32="aa25b1f2" path="devs/printer.device" source="3" description="223" />
+    <File crc32="aa500674" path="devs/printer.device" source="15" description="223" />
+    <File crc32="bb4cb30a" path="devs/printer.device" source="12" description="223" />
+    <File crc32="c672b4db" path="devs/printer.device" source="1" description="223" />
+    <File crc32="5f408926" path="Prefs/PrinterGfx" source="25" description="32" />
+    <File crc32="75abf566" path="Prefs/PrinterGfx" source="23" description="32" />
+    <File crc32="90bfa02b" path="Prefs/PrinterGfx" source="47" description="32" />
+    <File crc32="c4e645d9" path="Prefs/PrinterGfx" source="22" description="32" />
+    <File crc32="e7124229" path="Prefs/PrinterGfx" source="35" description="32" />
+    <File crc32="5e36ead9" path="Prefs/PrinterPS" source="47" description="35" />
+    <File crc32="a5778eb9" path="Prefs/PrinterPS" source="35" description="35" />
+    <File crc32="b3753e52" path="Prefs/PrinterPS" source="40" description="35" />
+    <File crc32="dabf3baa" path="Prefs/PrinterPS" source="50" description="35" />
+    <File crc32="7752e35b" path="Tools/PrintFiles" source="26" description="153" />
+    <File crc32="c8d15d5b" path="Tools/PrintFiles" source="7" description="153" />
+    <File crc32="8d83330e" path="Utilities/PrintFiles" source="12" description="153" />
+    <File crc32="204bb805" path="utilities/printfiles" source="20" description="153" />
+    <File crc32="27a55ed5" path="C/Prod_Prep" source="33" description="149" />
+    <File crc32="9a8ff132" path="C/Prod_Prep" source="48" description="149" />
+    <File crc32="9dbe5c56" path="C/Prod_Prep" source="43" description="149" />
+    <File crc32="ada1900b" path="c/Prompt" source="1" description="25" />
+    <File crc32="d06abc07" path="c/Prompt" source="5" description="25" />
+    <File crc32="e1c0c709" path="c/Prompt" source="12" description="25" />
+    <File crc32="3adc5415" path="C/Protect" source="22" description="81" />
+    <File crc32="c5a104aa" path="C/Protect" source="24" description="81" />
+    <File crc32="e918d54a" path="C/Protect" source="49" description="81" />
+    <File crc32="faf6a1f4" path="C/Protect" source="23" description="81" />
+    <File crc32="01c1326d" path="c/Protect" source="5" description="81" />
+    <File crc32="969d899e" path="c/Protect" source="1" description="81" />
+    <File crc32="fd8aa006" path="c/Protect" source="12" description="81" />
+    <File crc32="ef0e897a" path="c/protect" source="20" description="81" />
+    <File crc32="7d5d7a9e" path="L/queue-handler" source="24" description="115" />
+    <File crc32="1fe872d3" path="c/Quit" source="1" description="100" />
+    <File crc32="237ce5f9" path="c/Quit" source="5" description="100" />
+    <File crc32="f5e5bd07" path="c/Quit" source="12" description="100" />
+    <File crc32="1e081551" path="l/Ram-Handler" source="5" description="119" />
+    <File crc32="52e8d2a5" path="l/Ram-Handler" source="6" description="119" />
+    <File crc32="5d5804d7" path="l/Ram-Handler" source="2" description="119" />
+    <File crc32="dd94c271" path="l/Ram-Handler" source="12" description="119" />
+    <File crc32="eeafb1e6" path="l/Ram-Handler" source="1" description="119" />
+    <File crc32="9d9d1f6a" path="devs/ramdrive.device" source="12" description="117" />
+    <File crc32="6cc09f64" path="Libs/realtime.library" source="49" description="219" />
+    <File crc32="e1840e79" path="C/Reboot" source="43" description="197" />
+    <File crc32="02ff3550" path="C/Relabel" source="23" description="20" />
+    <File crc32="1bc572b2" path="C/Relabel" source="24" description="20" />
+    <File crc32="5082005f" path="C/Relabel" source="22" description="20" />
+    <File crc32="3ce2d217" path="c/Relabel" source="12" description="20" />
+    <File crc32="7c643cb6" path="c/Relabel" source="2" description="20" />
+    <File crc32="a8087e39" path="c/Relabel" source="1" description="20" />
+    <File crc32="a6f169f0" path="c/relabel" source="20" description="20" />
+    <File crc32="81572d00" path="C/RemRAD" source="23" description="189" />
+    <File crc32="87871d44" path="C/RemRAD" source="24" description="189" />
+    <File crc32="98b90514" path="C/RemRAD" source="22" description="189" />
+    <File crc32="91313777" path="c/RemRAD" source="12" description="189" />
+    <File crc32="abfc0fde" path="c/remrad" source="20" description="189" />
+    <File crc32="4eb10625" path="C/Rename" source="24" description="190" />
+    <File crc32="53390a82" path="C/Rename" source="22" description="190" />
+    <File crc32="d4e72c97" path="C/Rename" source="23" description="190" />
+    <File crc32="6d575006" path="c/Rename" source="1" description="190" />
+    <File crc32="f7a08afc" path="c/Rename" source="12" description="190" />
+    <File crc32="c3c4300c" path="c/rename" source="20" description="190" />
+    <File crc32="f7347e67" path="Libs/req.library" source="34" description="183" />
+    <File crc32="39037e4c" path="Libs/reqtools.library" source="46" description="168" />
+    <File crc32="8176f7d6" path="Libs/reqtools.library" source="34" description="168" />
+    <File crc32="835ea348" path="C/RequestChoice" source="42" description="75" />
+    <File crc32="ba65faac" path="C/RequestChoice" source="44" description="75" />
+    <File crc32="6ab88b3e" path="C/RequestFile" source="42" description="76" />
+    <File crc32="822c48a0" path="Tools/ReselectOff" source="24" description="71" />
+    <File crc32="0f125fc5" path="Tools/ReselectOn" source="24" description="97" />
+    <File crc32="b0d0222f" path="c/Resident" source="12" description="133" />
+    <File crc32="2bce8898" path="System/RexxMast" source="25" description="215" />
+    <File crc32="816e7a45" path="System/RexxMast" source="22" description="215" />
+    <File crc32="dccb0b36" path="System/RexxMast" source="23" description="215" />
+    <File crc32="30c57133" path="Libs/rexxsupport.library" source="22" description="4" />
+    <File crc32="8e1b44e1" path="Libs/rexxsupport.library" source="23" description="4" />
+    <File crc32="48d297d4" path="Libs/rexxsyslib.library" source="25" description="116" />
+    <File crc32="5fc24c35" path="Libs/rexxsyslib.library" source="23" description="116" />
+    <File crc32="c82d5ef2" path="Libs/rexxsyslib.library" source="22" description="116" />
+    <File crc32="32c370ef" path="c/Run" source="12" description="211" />
+    <File crc32="886193cd" path="c/Run" source="5" description="211" />
+    <File crc32="f7cbd262" path="c/Run" source="1" description="211" />
+    <File crc32="f50076a2" path="c/runback" source="10" description="212" />
+    <File crc32="84897b3c" path="c/Say" source="2" description="210" />
+    <File crc32="d7e59871" path="System/Say" source="5" description="210" />
+    <File crc32="3e0ca871" path="Utilities/Say" source="12" description="210" />
+    <File crc32="a21ff475" path="Utilities/Say" source="23" description="210" />
+    <File crc32="c7e5d375" path="Utilities/Say" source="25" description="210" />
+    <File crc32="0d440011" path="Prefs/ScreenMode" source="22" description="203" />
+    <File crc32="1e6a58d1" path="Prefs/ScreenMode" source="23" description="203" />
+    <File crc32="244d50be" path="Prefs/ScreenMode" source="50" description="203" />
+    <File crc32="707a6b11" path="Prefs/ScreenMode" source="24" description="203" />
+    <File crc32="b180fd9d" path="Prefs/ScreenMode" source="35" description="203" />
+    <File crc32="cff4ba1d" path="Prefs/ScreenMode" source="47" description="203" />
+    <File crc32="478fd04e" path="C/Search" source="23" description="199" />
+    <File crc32="48050e7d" path="C/Search" source="22" description="199" />
+    <File crc32="5f6a0334" path="C/Search" source="24" description="199" />
+    <File crc32="b5065a6b" path="C/Search" source="49" description="199" />
+    <File crc32="09c9b9ac" path="c/Search" source="1" description="199" />
+    <File crc32="8fb98bb7" path="c/Search" source="5" description="199" />
+    <File crc32="dd8efcf7" path="c/Search" source="12" description="199" />
+    <File crc32="abc93fa9" path="c/search" source="20" description="199" />
+    <File crc32="4bb9e919" path="Prefs/Serial" source="35" description="39" />
+    <File crc32="66f020a1" path="Prefs/Serial" source="25" description="39" />
+    <File crc32="7d10edd2" path="Prefs/Serial" source="22" description="39" />
+    <File crc32="8cb42f99" path="Prefs/Serial" source="23" description="39" />
+    <File crc32="bf291db8" path="Prefs/Serial" source="47" description="39" />
+    <File crc32="9ff79b4f" path="Devs/serial.device" source="23" description="163" />
+    <File crc32="c999709f" path="Devs/serial.device" source="25" description="163" />
+    <File crc32="1ae7fa85" path="devs/serial.device" source="12" description="163" />
+    <File crc32="733ccd55" path="devs/serial.device" source="14" description="163" />
+    <File crc32="855bc356" path="devs/serial.device" source="1" description="163" />
+    <File crc32="a2d3b160" path="devs/serial.device" source="2" description="163" />
+    <File crc32="fb176686" path="devs/serial.device" source="5" description="163" />
+    <File crc32="21da0d2b" path="C/SetClock" source="24" description="222" />
+    <File crc32="663e2371" path="C/SetClock" source="23" description="222" />
+    <File crc32="ce899080" path="C/SetClock" source="22" description="222" />
+    <File crc32="24ddb538" path="c/SetClock" source="6" description="222" />
+    <File crc32="26da2394" path="c/SetClock" source="12" description="222" />
+    <File crc32="45a6efc8" path="c/SetClock" source="14" description="222" />
+    <File crc32="fe77bcc1" path="c/SetCPU" source="19" description="36" />
+    <File crc32="07bc8e69" path="C/SetDate" source="24" description="22" />
+    <File crc32="33e6b049" path="C/SetDate" source="22" description="22" />
+    <File crc32="eb17c077" path="C/SetDate" source="23" description="22" />
+    <File crc32="5d79070d" path="c/SetDate" source="5" description="22" />
+    <File crc32="b62b75b3" path="c/SetDate" source="12" description="22" />
+    <File crc32="c223e0c6" path="c/setdate" source="20" description="22" />
+    <File crc32="7f15978f" path="c/SetEnv" source="12" description="61" />
+    <File crc32="0a6abbb2" path="C/SetFont" source="42" description="23" />
+    <File crc32="1ee18100" path="C/SetFont" source="24" description="23" />
+    <File crc32="27882a58" path="C/SetFont" source="23" description="23" />
+    <File crc32="37850f98" path="C/SetFont" source="34" description="23" />
+    <File crc32="b217d483" path="C/SetFont" source="22" description="23" />
+    <File crc32="1511e023" path="C/SetKeyboard" source="34" description="202" />
+    <File crc32="5c06c954" path="System/SetMap" source="12" description="200" />
+    <File crc32="94a8cb75" path="System/SetMap" source="5" description="200" />
+    <File crc32="9f74703f" path="System/SetMap" source="14" description="200" />
+    <File crc32="15ad0e8c" path="System/Setmap" source="22" description="200" />
+    <File crc32="a44dc6c6" path="System/Setmap" source="24" description="200" />
+    <File crc32="d72e8748" path="system/setmap" source="20" description="200" />
+    <File crc32="4965025f" path="C/SetPatch" source="43" description="6" />
+    <File crc32="563f3833" path="C/SetPatch" source="42" description="6" />
+    <File crc32="8000677c" path="C/SetPatch" source="41" description="6" />
+    <File crc32="a3225978" path="C/SetPatch" source="28" description="6" />
+    <File crc32="bc361437" path="C/SetPatch" source="24" description="6" />
+    <File crc32="c6207985" path="C/SetPatch" source="51" description="6" />
+    <File crc32="db333661" path="C/SetPatch" source="48" description="6" />
+    <File crc32="ffac5dc0" path="C/SetPatch" source="33" description="6" />
+    <File crc32="b003677e" path="c/SetPatch" source="15" description="6" />
+    <File crc32="f5f78b75" path="c/SetPatch" source="14" description="6" />
+    <File crc32="ff383d8a" path="c/SetPatch" source="12" description="6" />
+    <File crc32="0e5a87fe" path="C/setpatch" source="22" description="6" />
+    <File crc32="512799ec" path="l/Shell-Seg" source="12" description="48" />
+    <File crc32="1c87f5e5" path="Tools/ShowConfig" source="35" description="192" />
+    <File crc32="9b8face2" path="Tools/ShowConfig" source="24" description="192" />
+    <File crc32="cedab731" path="Tools/ShowConfig" source="47" description="192" />
+    <File crc32="f79dff00" path="Tools/ShowConfig" source="53" description="192" />
+    <File crc32="2e238fcd" path="c/Skip" source="1" description="128" />
+    <File crc32="99318cf4" path="c/Skip" source="12" description="128" />
+    <File crc32="b032e51a" path="c/Skip" source="5" description="128" />
+    <File crc32="da296493" path="System/SlowMemLast" source="8" description="142" />
+    <File crc32="14d36d0e" path="C/Sort" source="24" description="209" />
+    <File crc32="516fc8ba" path="C/Sort" source="23" description="209" />
+    <File crc32="f037f42f" path="C/Sort" source="22" description="209" />
+    <File crc32="22c325dc" path="c/Sort" source="12" description="209" />
+    <File crc32="a1cd186d" path="c/Sort" source="5" description="209" />
+    <File crc32="e23b03a6" path="c/Sort" source="1" description="209" />
+    <File crc32="401ec5ba" path="c/sort" source="20" description="209" />
+    <File crc32="09dc5355" path="Prefs/Sound" source="47" description="37" />
+    <File crc32="420f6adf" path="Prefs/Sound" source="50" description="37" />
+    <File crc32="75bdce79" path="Prefs/Sound" source="35" description="37" />
+    <File crc32="10ed515c" path="l/Speak-Handler" source="12" description="112" />
+    <File crc32="27f835e7" path="l/Speak-Handler" source="14" description="112" />
+    <File crc32="c88c2d59" path="L/speak-handler" source="25" description="112" />
+    <File crc32="2113fcda" path="l/speak-handler" source="20" description="112" />
+    <File crc32="324ce791" path="c/Stack" source="12" description="83" />
+    <File crc32="515ac64f" path="c/Stack" source="5" description="83" />
+    <File crc32="efff7197" path="c/Stack" source="1" description="83" />
+    <File crc32="650a66d1" path="Devs/static.device" source="34" description="155" />
+    <File crc32="8232865b" path="C/Status" source="22" description="131" />
+    <File crc32="ce96268f" path="C/Status" source="23" description="131" />
+    <File crc32="cf3f1626" path="C/Status" source="24" description="131" />
+    <File crc32="1cb4a12e" path="c/Status" source="5" description="131" />
+    <File crc32="63b3eca2" path="c/Status" source="12" description="131" />
+    <File crc32="b4ea2175" path="c/Status" source="1" description="131" />
+    <File crc32="c2c4352d" path="c/status" source="20" description="131" />
+    <File crc32="c4868f2f" path="c/TDPatch13" source="17" description="9" />
+    <File crc32="bc677d8d" path="Tools/Terminal" source="16" description="157" />
+    <File crc32="11dfc791" path="Prefs/Time" source="22" description="208" />
+    <File crc32="19af53e2" path="Prefs/Time" source="35" description="208" />
+    <File crc32="359c75d4" path="Prefs/Time" source="47" description="208" />
+    <File crc32="59ce1ff3" path="Prefs/Time" source="24" description="208" />
+    <File crc32="6e76d32a" path="Prefs/Time" source="23" description="208" />
+    <File crc32="92665d2b" path="Prefs/Time" source="40" description="208" />
+    <File crc32="eb96bf54" path="Libs/translator.library" source="25" description="51" />
+    <File crc32="07381419" path="libs/translator.library" source="15" description="51" />
+    <File crc32="217e3649" path="libs/translator.library" source="5" description="51" />
+    <File crc32="763ef73b" path="libs/translator.library" source="2" description="51" />
+    <File crc32="b0f68f4a" path="libs/translator.library" source="1" description="51" />
+    <File crc32="cf383ce1" path="libs/translator.library" source="4" description="51" />
+    <File crc32="827463b2" path="C/Type" source="24" description="91" />
+    <File crc32="865b5bc5" path="C/Type" source="22" description="91" />
+    <File crc32="946eb724" path="C/Type" source="23" description="91" />
+    <File crc32="04799d9e" path="c/Type" source="1" description="91" />
+    <File crc32="df4ac612" path="c/Type" source="12" description="91" />
+    <File crc32="e50901f4" path="c/Type" source="5" description="91" />
+    <File crc32="988b06a8" path="c/type" source="20" description="91" />
+    <File crc32="4447d9df" path="Tools/Update1.3" source="22" description="127" />
+    <File crc32="f6adf7af" path="Tools/Update2.x" source="22" description="108" />
+    <File crc32="4c9e7cf2" path="C/UpdateWBFiles" source="48" description="56" />
+    <File crc32="781a87ac" path="C/UpdateWBFiles" source="43" description="56" />
+    <File crc32="292f11cc" path="C/Version" source="43" description="196" />
+    <File crc32="47bed6fb" path="C/Version" source="48" description="196" />
+    <File crc32="60576c13" path="C/Version" source="22" description="196" />
+    <File crc32="b36536a3" path="C/Version" source="23" description="196" />
+    <File crc32="cc90baaa" path="C/Version" source="24" description="196" />
+    <File crc32="f064c464" path="C/Version" source="33" description="196" />
+    <File crc32="b82a0f1d" path="c/Version" source="12" description="196" />
+    <File crc32="fb0b6aa1" path="c/Version" source="5" description="196" />
+    <File crc32="0fb48110" path="c/version" source="20" description="196" />
+    <File crc32="1b75f9be" path="Libs/version.library" source="43" description="47" />
+    <File crc32="23eabcae" path="Libs/version.library" source="28" description="47" />
+    <File crc32="26b42e56" path="Libs/version.library" source="22" description="47" />
+    <File crc32="2e889aee" path="Libs/version.library" source="36" description="47" />
+    <File crc32="31641a1c" path="Libs/version.library" source="42" description="47" />
+    <File crc32="33d14c7e" path="Libs/version.library" source="51" description="47" />
+    <File crc32="39d3e2a4" path="Libs/version.library" source="33" description="47" />
+    <File crc32="68ad0372" path="Libs/version.library" source="31" description="47" />
+    <File crc32="69a3cffb" path="Libs/version.library" source="24" description="47" />
+    <File crc32="725f67e9" path="Libs/version.library" source="23" description="47" />
+    <File crc32="bd29d2a4" path="Libs/version.library" source="48" description="47" />
+    <File crc32="c67cc5ae" path="Libs/version.library" source="41" description="47" />
+    <File crc32="00fbafe9" path="libs/version.library" source="14" description="47" />
+    <File crc32="112abb68" path="libs/version.library" source="20" description="47" />
+    <File crc32="1d0d4314" path="libs/version.library" source="19" description="47" />
+    <File crc32="22e7a7a9" path="libs/version.library" source="13" description="47" />
+    <File crc32="4fbf8af1" path="libs/version.library" source="6" description="47" />
+    <File crc32="7109d72c" path="libs/version.library" source="4" description="47" />
+    <File crc32="9b77c35f" path="libs/version.library" source="2" description="47" />
+    <File crc32="d5ffa5cd" path="libs/version.library" source="12" description="47" />
+    <File crc32="f0a2c67b" path="libs/version.library" source="15" description="47" />
+    <File crc32="fc9f9815" path="libs/version.library" source="5" description="47" />
+    <File crc32="28401263" path="C/Wait" source="24" description="227" />
+    <File crc32="807cd083" path="C/Wait" source="23" description="227" />
+    <File crc32="bb09cb09" path="C/Wait" source="22" description="227" />
+    <File crc32="73cc46df" path="c/Wait" source="1" description="227" />
+    <File crc32="73db9439" path="c/Wait" source="5" description="227" />
+    <File crc32="81231642" path="c/Wait" source="12" description="227" />
+    <File crc32="c9d08dc4" path="c/wait" source="20" description="227" />
+    <File crc32="64adccce" path="Prefs/WBConfig" source="23" description="42" />
+    <File crc32="dcda141f" path="Prefs/WBConfig" source="22" description="42" />
+    <File crc32="09037f0e" path="Prefs/WBPattern" source="40" description="41" />
+    <File crc32="20686abc" path="Prefs/WBPattern" source="47" description="41" />
+    <File crc32="41b7245c" path="Prefs/WBPattern" source="23" description="41" />
+    <File crc32="6780e3c2" path="Prefs/WBPattern" source="35" description="41" />
+    <File crc32="bbc328b1" path="Prefs/WBPattern" source="22" description="41" />
+    <File crc32="bf571dd6" path="Prefs/WBPattern" source="50" description="41" />
+    <File crc32="d5c4c52a" path="Prefs/WBPattern" source="25" description="41" />
+    <File crc32="63177f51" path="C/Which" source="22" description="136" />
+    <File crc32="688baed9" path="C/Which" source="24" description="136" />
+    <File crc32="7a13beb6" path="C/Which" source="23" description="136" />
+    <File crc32="6380937b" path="c/Which" source="12" description="136" />
+    <File crc32="7fd78315" path="c/which" source="20" description="136" />
+    <File crc32="2a7a61a3" path="c/Why" source="1" description="102" />
+    <File crc32="b5297efd" path="c/Why" source="12" description="102" />
+    <File crc32="fdae11ef" path="libs/workbench.library" source="19" description="184" />
+  </Entries>
+</KnownFiles>

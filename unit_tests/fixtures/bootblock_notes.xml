@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bootblocks>
+  <Bootblock>
+    <Name>Hansweihe Antivirus Bootblock</Name>
+    <Recog></Recog>
+    <Class>u</Class>
+    <KS>KS1.3</KS>
+    <Bootable>True</Bootable>
+    <CRC>1929D0B4</CRC>
+  </Bootblock>
+  <Bootblock>
+    <Name>Happy New Year 98 Virus</Name>
+    <Recog>217,0,314,34,689,130,717,0,739,0,386,96,698,0</Recog>
+    <Class>v</Class>
+    <Notes>Virus Info here:
+https://www.vht-dk.dk/amiga/desc/txt/hny-98.htm</Notes>
+    <KS>KS2.0</KS>
+    <Bootable>True</Bootable>
+    <CRC>AA4811F9</CRC>
+  </Bootblock>
+  <Bootblock>
+    <Name>Havne Bosse Boot 1.0</Name>
+    <Recog></Recog>
+    <Class>u</Class>
+    <KS>KS1.3</KS>
+    <Bootable>True</Bootable>
+    <CRC>AA4811F9</CRC>
+  </Bootblock>
+  <Bootblock>
+    <Name>Megaforce Presents Scroller</Name>
+    <Recog></Recog>
+    <Class>sc</Class>
+    <KS>KS1.3</KS>
+    <Bootable>True</Bootable>
+    <CRC>00000000</CRC>
+  </Bootblock>
+  <Bootblock>
+    <Name>Haze Memory Protector 1.0</Name>
+    <Recog></Recog>
+    <Class>u</Class>
+    <Notes>Works in 1.2, 1.3 and 2.0.
+Also switches LED (Audio Filter).</Notes>
+    <KS>KS1.3</KS>
+    <Bootable>True</Bootable>
+    <CRC>0EAE5864</CRC>
+  </Bootblock>
+  <Bootblock>
+    <Name>Metallians Presents Heavy Stuff Text</Name>
+    <Recog></Recog>
+    <Class>sc</Class>
+    <KS>KS1.3</KS>
+    <Bootable>True</Bootable>
+    <CRC>00000000</CRC>
+  </Bootblock>
+</Bootblocks>

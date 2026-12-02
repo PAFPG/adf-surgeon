@@ -1,0 +1,4 @@
+/* PLACEHOLDER. MEMWATCH 2.71 by Johan Lindh is not redistributed here. It is needed only for build.ps1 -BuildType memwatch. Download memwatch.c from the original project (https://github.com/linkdata/memwatch) and replace this file. */
+#ifdef MEMWATCH
+#error "memwatch.c is a placeholder. MEMWATCH 2.71 by Johan Lindh is not redistributed here. It is needed only for build.ps1 -BuildType memwatch. Download memwatch.c from the original project (https://github.com/linkdata/memwatch) and replace this file."
+#endif

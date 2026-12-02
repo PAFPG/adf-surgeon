@@ -1,0 +1,15 @@
+Usage:
+  as recover orphans <adf> [output_dir]
+
+Description:
+  Extract orphaned files (files without headers and/or incomplete blocks) from ADF
+
+Params:
+  adf = path to the ADF file
+  output_dir = directory where to save file(s) (directory tree will be created if needed)
+
+Examples:
+  recover orphans disk.adf - extract orphans from disk.adf to current directory
+  recover orphans disk.adf my_dir\disk1 - extract orphans from disk.adf to my_dir\disk1 directory
+--- 
+ERRORLEVEL 9000 

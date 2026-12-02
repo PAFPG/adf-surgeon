@@ -1,0 +1,35 @@
+Usage:
+  as fs dir <adf_pattern> [amiga_path_pattern] [--sectors] [--crc32] [--id] [--entropy] [--date] [--protection] [--version] [--comment] [--integrity] [--header] [--parent] [--first-data] [--chain] [--deleted] [--orphans] [--ranges] [--path] [--all] [--from-rootblock] [--amiga-path-regex=<regex>]
+
+Description:
+  List directory of ADF file
+
+Params:
+  adf_pattern = path to ADF file or directory (*? wildcard allowed), e.g. game-disk*.adf or c:\amiga\games or work\utils-10?.adf
+  amiga_path_pattern = full path to file/directory (*? wildcard allowed) in ADF, e.g. file*, or file0??.iff
+  --sectors = show occupied sectors
+  --crc32 = show crc32 checksum of files
+  --id = identify files by crc32 using databases/files.xml
+  --entropy = show entropy of files (0..8, data randomness, low for repeating bytes, high for compressed/random)
+  --date = show dates
+  --protection = show protection bits
+  --version = show detected Amiga executable/library version
+  --comment = show comments
+  --integrity = show file and directory integrity status
+  --header = show file/dir header sector number
+  --parent = show file/dir parent sector number
+  --first-data = show file's first data sector number
+  --chain = show next chain sector number (file/dir with same hash in chain)
+  --all = show all above
+  --path = show full amiga path
+  --deleted = show deleted entries (entries not present in hash tables)
+  --orphans = show orphaned sectors (data sectors with missing file header)
+  --ranges = used together with --sectors, displays sectors as ranges, e.g. 100-103 instead of 100,101,102,103
+  --from-rootblock = use OS standard method for getting directory (rootblock) instead of sweeping all sectors
+  --amiga-path-regex=<regex> = filter full Amiga paths using a regular expression (mutually exclusive with amiga_path_pattern)
+Examples:
+  fs dir disk1.adf --date --crc32 = show directory of disk1.adf wit additional date and crc32 columns
+  fs dir disk1.adf data* = show directory entries starting with "data"
+  fs dir disk1.adf --deleted --orphans = show directory entries including deleted + list of orphans
+--- 
+ERRORLEVEL 9000 

@@ -1,0 +1,16 @@
+Usage:
+  as sector import <adf> <input_file> <starting_sector>
+
+Description:
+  Import sector(s) from file
+
+Params:
+  adf = path to the ADF file
+  input_file = local file path
+  sector = sector number in ADF [0..1759]
+
+Examples:
+  sector import disk.adf sector.dat 100 = import sector from file to sector 100 in disk.adf
+  sector import disk.adf sectors.dat 200 = import multiple sectors from file starting at sector 200 in disk.adf
+--- 
+ERRORLEVEL 9000 

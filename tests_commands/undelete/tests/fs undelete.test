@@ -1,0 +1,19 @@
+Usage:
+  as fs undelete <adf> [amiga_path_pattern] [--header=XXX] [--dir-name=NAME] [--dir-header=XXX]
+
+Description:
+  Undelete file/dir in ADF, if possible
+
+Params:
+  adf = path to the ADF file
+  amiga_path_pattern = full path to file/directory (*? wildcard allowed) in ADF, e.g. file*, or file0??.iff
+  --header=XXX = file or directory header sector, used when a wiped parent prevents path lookup
+  --dir-name=NAME = name of recreated lost-dir@sector directory (default: lost-dir-XXX)
+  --dir-header=XXX = directory header or rootblock sector number (where the file will be restored, needed if original parent is lost)
+Examples:
+  fs undelete disk.adf s/startup-sequence - undeletes s/startup-sequence
+  fs undelete disk.adf fonts - undeletes fonts directory
+  fs undelete disk.adf --header=884 --dir-header=880 - recovers header 884 under rootblock 880
+  fs undelete disk.adf lost-dir@883 --dir-name=C --dir-header=882 - recreates directory C in sector 883 under sector 882
+--- 
+ERRORLEVEL 9000 

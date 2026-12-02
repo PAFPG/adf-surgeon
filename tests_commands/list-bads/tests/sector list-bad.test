@@ -1,0 +1,15 @@
+Usage:
+  as sector list-bad <adf> [--tracks]
+
+Description:
+  List bad sectors on disk (Greaseweazle bad sector marker)
+
+Params:
+  adf = path to the ADF file
+  --tracks = display tracks instead of sector numbers
+
+Examples:
+  sector list-bad disk.adf = show bad sectors
+  sector list-bad disk.adf --tracks = show bad tracks
+--- 
+ERRORLEVEL 9000 

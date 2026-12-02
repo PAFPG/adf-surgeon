@@ -1,0 +1,11 @@
+Sector  880 | Rootblock | Used | checksum OK
+Sector  881 | Block Allocation Map | Used | checksum OK
+Sector  882 | Directory | c | Used | checksum OK
+Sector  883 | File Header | c/Dir | Used | checksum OK
+Sector  884 | OFS Data | c/Dir | Used | checksum OK
+Sector  885 | OFS Data | c/Dir | Used | checksum OK
+
+Displayed 6 sector(s)
+No damaged sectors found.
+--- 
+ERRORLEVEL 0 

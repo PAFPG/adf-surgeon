@@ -1,0 +1,28 @@
+Usage:
+  as block show <adf> <sector> [--type=X]
+
+Description:
+  Show detailed AmigaDOS blocks fields description
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+  --type=X = override block type :
+    (b) Boot Block
+    (R) Root Block
+    (B) Block Allocation Map
+    (G) Block Allocation Map Extension
+    (d) Data Block
+    (F) File Header
+    (E) File Extension
+    (D) Directory Header
+    (C) Directory Cache
+    (H) Hard Link (dir)
+    (h) Hard Link (file)
+    (S) Soft Link
+
+Examples:
+  block show disk.adf 880 = show Rootblock details
+  block show disk.adf 1045 = show block 1045 details
+--- 
+ERRORLEVEL 9000 

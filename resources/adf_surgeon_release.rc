@@ -1,0 +1,34 @@
+#include "adf_surgeon_release_version.rcinc"
+
+IDI_ADF_SURGEON_APP ICON "icon.ico"
+
+1 VERSIONINFO
+ FILEVERSION ADF_SURGEON_RC_FILEVERSION
+ PRODUCTVERSION ADF_SURGEON_RC_FILEVERSION
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904E4"
+        BEGIN
+            VALUE "CompanyName",      "Polish Amiga Floppy Preservation Group\0"
+            VALUE "FileDescription",  "ADF Surgeon - Inspect, repair, and preserve Amiga disk images\0"
+            VALUE "FileVersion",      ADF_SURGEON_RC_VERSION_STRING "\0"
+            VALUE "InternalName",     "ADF Surgeon\0"
+            VALUE "OriginalFilename", ADF_SURGEON_RC_ORIGINAL_FILENAME "\0"
+            VALUE "ProductName",      "ADF Surgeon\0"
+            VALUE "ProductVersion",   ADF_SURGEON_RC_VERSION_STRING "\0"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Polish Amiga Floppy Preservation Group\0"
+            VALUE "Comments",         "https://github.com/PAFPG/adf-surgeon\0"
+            VALUE "LegalTrademarks",  "https://www.pafpg.pl\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1252
+    END
+END

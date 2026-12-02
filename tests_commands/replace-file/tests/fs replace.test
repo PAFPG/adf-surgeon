@@ -1,0 +1,21 @@
+Usage:
+  as fs replace <adf> <amiga_file_path> <input_file> [--file-header=XXXX] [--parent=XXX] [--exclude-sectors=XXX] [--prefer-sectors=XXX] [--force-sectors=XXX] [--update-rootblock]
+
+Description:
+  Replace file in ADF with input file. Input file does not need to be exact size as file in ADF.
+
+Params:
+  adf = path to the ADF file
+  amiga_file_path = full path to file in ADF, e.g. s/startup-sequence
+  input_file = local file path
+  --file-header = number of sector where FileHeader is located
+  --parent=XXX          = parent dir sector
+  --exclude-sectors=XXX = exclude given sectors when allocating new blocks
+  --prefer-sectors=XXX  = try to use these sectors first (exclusive with --force-sectors)
+  --force-sectors=XXX   = force the use of these sectors (exclusive with --prefer-sectors)
+  --update-rootblock   = advance rootblock dates to the replaced entry date
+
+Examples:
+  fs replace disk.adf s/startup-sequence startup-sequence - replace startup-sequence in s directory in ADF with startup-sequence file from current directory
+--- 
+ERRORLEVEL 9000 

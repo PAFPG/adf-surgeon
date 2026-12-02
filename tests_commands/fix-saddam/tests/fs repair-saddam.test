@@ -1,0 +1,13 @@
+Usage:
+  as fs repair-saddam <adf_pattern>
+
+Description:
+  Repair Saddam virus damages. Decrypt encrypted sectors and correct BAM entries in rootblock
+
+Params:
+  adf_pattern = path to ADF file or directory (*? wildcard allowed), e.g. game-disk*.adf or c:\amiga\games or work\utils-10?.adf
+
+Examples:
+  fs repair-saddam disk.adf - repair disk.adf damaged by Saddam virus
+--- 
+ERRORLEVEL 9000 

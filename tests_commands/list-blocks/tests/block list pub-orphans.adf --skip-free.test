@@ -1,0 +1,101 @@
+Sector  880 | Rootblock | Used | checksum OK
+Sector  881 | Block Allocation Map | Used | checksum OK
+Sector  882 | Directory | c | Used | checksum OK
+Sector  883 | File Header | c/Dir | Used | checksum OK
+Sector  884 | OFS Data | c/Dir | Used | checksum OK
+Sector  885 | OFS Data | c/Dir | Used | checksum OK
+Sector  886 | OFS Data | c/Dir | Used | checksum OK
+Sector  887 | OFS Data | c/Dir | Used | checksum OK
+Sector  888 | OFS Data | c/Dir | Used | checksum OK
+Sector  889 | File Header | c/Echo | Used | checksum OK
+Sector  890 | OFS Data | c/Echo | Used | checksum OK
+Sector  891 | OFS Data | c/Echo | Used | checksum OK
+Sector  892 | OFS Data | c/Echo | Used | checksum OK
+Sector  893 | File Header | c/Wait | Used | checksum OK
+Sector  894 | OFS Data | c/Wait | Used | checksum OK
+Sector  895 | OFS Data | c/Wait | Used | checksum OK
+Sector  896 | Directory | devs | Used | checksum OK
+Sector  897 | File Header | devs/system-configuration | Used | checksum OK
+Sector  898 | OFS Data | devs/system-configuration | Used | checksum OK
+Sector  899 | Zero Filled (0x00) | Used
+Sector  900 | File Header | Used | checksum OK
+Sector  901 | OFS Data | Used | checksum OK
+Sector  902 | OFS Data | Used | checksum OK
+Sector  903 | OFS Data | Used | checksum OK
+Sector  904 | OFS Data | Used | checksum OK
+Sector  905 | OFS Data | Used | checksum OK
+Sector  906 | File Header | Used | checksum OK
+Sector  907 | OFS Data | Used | checksum OK
+Sector  908 | File Header | Used | checksum OK
+Sector  909 | OFS Data | Used | checksum OK
+Sector  910 | File Header | Used | checksum OK
+Sector  911 | OFS Data | Used | checksum OK
+Sector  912 | File Header | Used | checksum OK
+Sector  913 | OFS Data | Used | checksum OK
+Sector  914 | File Header | Used | checksum OK
+Sector  915 | OFS Data | Used | checksum OK
+Sector  916 | Directory | fonts | Used | checksum OK
+Sector  917 | File Header | fonts/readme.font | Used | checksum OK
+Sector  918 | OFS Data | fonts/readme.font | Used | checksum OK
+Sector  919 | File Header | hidden_script | Used | checksum OK
+Sector  920 | OFS Data | hidden_script | Used | checksum OK
+Sector  921 | File Header | INTRO | Used | checksum OK
+Sector  922 | OFS Data | INTRO | Used | checksum OK
+Sector  923 | OFS Data | INTRO | Used | checksum OK
+Sector  924 | OFS Data | INTRO | Used | checksum OK
+Sector  925 | File Header | IRAK | Used | checksum OK
+Sector  926 | OFS Data | IRAK | Used | checksum OK
+Sector  927 | OFS Data | IRAK | Used | checksum OK
+Sector  928 | Directory | l | Used | checksum OK
+Sector  929 | File Header | l/Disk-Validator | Used | checksum OK
+Sector  930 | OFS Data | l/Disk-Validator | Used | checksum OK
+Sector  931 | OFS Data | l/Disk-Validator | Used | checksum OK
+Sector  932 | OFS Data | l/Disk-Validator | Used | checksum OK
+Sector  933 | OFS Data | l/Disk-Validator | Used | checksum OK
+Sector  934 | Directory | libs | Used | checksum OK
+Sector  935 | File Header | libs/other.library | Used | checksum OK
+Sector  936 | OFS Data | libs/other.library | Used | checksum OK
+Sector  937 | OFS Data | libs/other.library | Used | checksum OK
+Sector  938 | File Header | libs/test.library | Used | checksum OK
+Sector  939 | OFS Data | libs/test.library | Used | checksum OK
+Sector  940 | OFS Data | libs/test.library | Used | checksum OK
+Sector  941 | OFS Data | libs/test.library | Used | checksum OK
+Sector  942 | OFS Data | libs/test.library | Used | checksum OK
+Sector  943 | OFS Data | libs/test.library | Used | checksum OK
+Sector  944 | OFS Data | libs/test.library | Used | checksum OK
+Sector  945 | OFS Data | libs/test.library | Used | checksum OK
+Sector  946 | OFS Data | libs/test.library | Used | checksum OK
+Sector  947 | OFS Data | libs/test.library | Used | checksum OK
+Sector  948 | OFS Data | libs/test.library | Used | checksum OK
+Sector  949 | OFS Data | libs/test.library | Used | checksum OK
+Sector  950 | File Header | PARADOX_intro | Used | checksum OK
+Sector  951 | OFS Data | PARADOX_intro | Used | checksum OK
+Sector  952 | OFS Data | PARADOX_intro | Used | checksum OK
+Sector  953 | File Header | Poems.txt | Used | checksum OK
+Sector  954 | OFS Data | Poems.txt | Used | checksum OK
+Sector  955 | File Header | Portrait.txt | Used | checksum OK
+Sector  956 | OFS Data | Portrait.txt | Used | checksum OK
+Sector  957 | Directory | s | Used | checksum OK
+Sector  958 | File Header | s/startup-sequence | Used | checksum OK
+Sector  959 | OFS Data | s/startup-sequence | Used | checksum OK
+Sector  960 | File Header | sample_game | Used | checksum OK
+Sector  961 | OFS Data | sample_game | Used | checksum OK
+Sector  962 | OFS Data | sample_game | Used | checksum OK
+Sector  963 | OFS Data | sample_game | Used | checksum OK
+Sector  964 | OFS Data | sample_game | Used | checksum OK
+Sector  965 | OFS Data | sample_game | Used | checksum OK
+Sector  966 | OFS Data | sample_game | Used | checksum OK
+Sector  967 | OFS Data | sample_game | Used | checksum OK
+Sector  968 | OFS Data | sample_game | Used | checksum OK
+Sector  969 | OFS Data | sample_game | Used | checksum OK
+Sector  970 | OFS Data | sample_game | Used | checksum OK
+Sector  971 | OFS Data | sample_game | Used | checksum OK
+Sector  972 | OFS Data | sample_game | Used | checksum OK
+Sector  973 | OFS Data | sample_game | Used | checksum OK
+Sector  974 | File Header | xxx | Used | checksum OK
+Sector  975 | OFS Data | xxx | Used | checksum OK
+
+Displayed 96 sector(s)
+No damaged sectors found.
+--- 
+ERRORLEVEL 0 

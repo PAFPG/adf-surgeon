@@ -1,0 +1,38 @@
+            Disk Label : PUB1                          
+             Disk Type : AmigaDOS, OFS         
+                BAM at : 881                   
+
+name                   | size   | sectors
+-----------------------+--------+--------
+c                      |  <DIR> | 
+  Dir                  |   2300 | 884-888
+  Echo                 |   1400 | 890-892
+  Wait                 |    700 | 894-895
+devs                   |  <DIR> | 
+  system-configuration |    232 | 898
+docs                   |  <DIR> | 
+  changes.txt          |   2010 | 901-905
+  latin2.txt           |     19 | 907
+  loader.txt           |     47 | 909
+  readme.txt           |     67 | 911
+  utf8.txt             |     18 | 913
+  VirEx_notes          |     55 | 915
+fonts                  |  <DIR> | 
+  readme.font          |     40 | 918
+l                      |  <DIR> | 
+  Disk-Validator       |   1850 | 930-933
+libs                   |  <DIR> | 
+  other.library        |    900 | 936-937
+  test.library         |   5200 | 939-949
+s                      |  <DIR> | 
+  startup-sequence     |     69 | 959
+hidden_script          |     21 | 920
+INTRO                  |   1100 | 922-924
+IRAK                   |    632 | 926-927
+PARADOX_intro          |    919 | 951-952
+Poems.txt              |     31 | 954
+Portrait.txt           |     32 | 956
+sample_game            |   6100 | 961-973
+xxx                    |    300 | 975
+--- 
+ERRORLEVEL 0 

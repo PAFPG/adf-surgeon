@@ -1,0 +1,17 @@
+Sector  882: [Directory] field parent points to sector 880
+Sector  896: [Directory] field parent points to sector 880
+Sector  899: [Directory] field parent points to sector 880
+Sector  916: [Directory] field parent points to sector 880
+Sector  919: [File Header] field parent points to sector 880
+Sector  921: [File Header] field parent points to sector 880
+Sector  925: [File Header] field parent points to sector 880
+Sector  928: [Directory] field parent points to sector 880
+Sector  934: [Directory] field parent points to sector 880
+Sector  950: [File Header] field parent points to sector 880
+Sector  953: [File Header] field parent points to sector 880
+Sector  955: [File Header] field parent points to sector 880
+Sector  957: [Directory] field parent points to sector 880
+Sector  960: [File Header] field parent points to sector 880
+Sector  974: [File Header] field parent points to sector 880
+--- 
+ERRORLEVEL 0 

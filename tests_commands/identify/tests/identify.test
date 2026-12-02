@@ -1,0 +1,21 @@
+Usage:
+  as identify <adf_pattern> [--tosec] [--adfw] [--crc32|--md5|--sha1] [--rename] [--rebuild-cache]
+
+Description:
+  Try to identify disk (.adf, .dms, .ipf) using TOSEC or ADF-W databases
+
+Params:
+  adf_pattern = path to ADF file or directory (*? wildcard allowed), e.g. game-disk*.adf or c:\amiga\games or work\utils-10?.adf
+  --rebuild-cache - rebuild cache from scratch
+  --tosec - search in TOSEC database (default; first with --adfw)
+  --crc32 - recognize by CRC32 (only with --tosec, default)
+  --md5 - recognize by MD5 (only with --tosec)
+  --sha1 - recognize by SHA1 (only with --tosec)
+  --rename - rename file if a TOSEC or ADF-W match is found
+  --adfw - search in ADF-W database (after TOSEC miss when combined)
+Examples:
+  identify disk.adf --tosec = identify disk.adf using TOSEC database and CRC32 checksum
+  identify "disks/*.adf" --tosec --md5 --rename = identify all .adf files in disks folder using TOSEC and MD5 checksum, rename if match found
+  identify "disks/*.adf" --tosec --adfw = identify with TOSEC first, then ADF-W if TOSEC has no match
+--- 
+ERRORLEVEL 9000 

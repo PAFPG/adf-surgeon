@@ -1,0 +1,41 @@
+Usage:
+  as block list <adf> [sectors] [--only-bad] [--only-unrecognized] [--skip-unrecognized] [--skip-ok] [--skip-checksumless] [--skip-empty] [--skip-used] [--only-free] [--skip-free] [--only-used] [--skip-zero] [--type=X] [--tracks]
+
+Description:
+  List all blocks on disk and their types
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+  --type=X = block type :
+    (b) Boot Block
+    (R) Root Block
+    (B) Block Allocation Map
+    (G) Block Allocation Map Extension
+    (d) Data Block
+    (F) File Header
+    (E) File Extension
+    (D) Directory Header
+    (C) Directory Cache
+    (H) Hard Link (dir)
+    (h) Hard Link (file)
+    (S) Soft Link
+  --only-bad = show only bad sectors and wrong checksum sectors
+  --only-unrecognized = show not recognized sectors (not AmigaDOS blocks, not empty, not bad, etc.)
+  --skip-unrecognized = skip not recognized sectors
+  --skip-ok = show only sectors with correct checksum
+  --skip-checksumless = skip sectors without checksum
+  --skip-empty = skip "empty" sectors
+  --only-used = show sectors marked as used in BAM
+  --skip-used = skip sectors marked as used in BAM
+  --only-free = show sectors marked as free in BAM
+  --skip-free = skip sectors marked as free in BAM
+  --skip-zero = skip sectors filled with zeroes 0x00
+  --tracks = display tracks instead of sector numbers
+
+Examples:
+  block list disk.adf = list all disk sectors
+  block list disk.adf --skip-ok --skip-free = list used sectors with checksum problems
+  block list disk.adf --only-unrecognized = list only unrecognized sectors
+--- 
+ERRORLEVEL 9000 

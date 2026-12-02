@@ -1,0 +1,37 @@
+       Issue : Sector 0 - rootblock could not be located (points to 0)
+    Repaired : Sector 0 - Bootblock: checksum, metadata
+    Repaired : Sector 2 - Block Allocation Map: checksum, metadata
+    Repaired : Sector 880 - Rootblock: date, checksum, metadata
+    Repaired : Sector 882 - Directory: date, checksum
+    Repaired : Sector 883 - File Header: date, checksum
+    Repaired : Sector 889 - File Header: date, checksum
+    Repaired : Sector 893 - File Header: date, checksum
+    Repaired : Sector 896 - Directory: date, checksum
+    Repaired : Sector 897 - File Header: date, checksum
+    Repaired : Sector 899 - Directory: date, checksum
+    Repaired : Sector 900 - File Header: date, checksum
+    Repaired : Sector 906 - File Header: date, checksum
+    Repaired : Sector 908 - File Header: date, checksum
+    Repaired : Sector 910 - File Header: date, checksum
+    Repaired : Sector 912 - File Header: date, checksum
+    Repaired : Sector 914 - File Header: date, checksum
+    Repaired : Sector 916 - Directory: date, checksum
+    Repaired : Sector 917 - File Header: date, checksum
+    Repaired : Sector 919 - File Header: date, checksum
+    Repaired : Sector 921 - File Header: date, checksum
+    Repaired : Sector 925 - File Header: date, checksum
+    Repaired : Sector 928 - Directory: date, checksum
+    Repaired : Sector 929 - File Header: date, checksum
+    Repaired : Sector 934 - Directory: date, checksum
+    Repaired : Sector 935 - File Header: date, checksum
+    Repaired : Sector 938 - File Header: date, checksum
+    Repaired : Sector 950 - File Header: date, checksum
+    Repaired : Sector 953 - File Header: date, checksum
+    Repaired : Sector 955 - File Header: date, checksum
+    Repaired : Sector 957 - Directory: date, checksum
+    Repaired : Sector 958 - File Header: date, checksum
+    Repaired : Sector 960 - File Header: date, checksum
+    Repaired : Sector 974 - File Header: date, checksum
+Repair complete: bootblock=repaired, rootblock=repaired, BAM=repaired, entries=0, allocated=2
+--- 
+ERRORLEVEL 0 

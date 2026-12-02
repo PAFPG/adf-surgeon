@@ -1,0 +1,26 @@
+Usage:
+  as archive <show|list|extract> <archive>
+
+Description:
+  Show, list, or extract supported archive contents
+
+Params:
+  show = display archive information or its entries
+  list = list archive entries
+  extract = convert a DMS or IPF image to ADF, or extract archive entries
+  archive = path to a supported archive or disk image; formats from 7z.dll and optional plugins are accepted
+
+Examples:
+  archive show disk.dms     - show DMS file details
+  archive extract disk.dms  - convert disk.dms file to disk.adf
+  archive extract disk.ipf  - convert disk.ipf file to disk.adf
+  archive list file.pp      - list contents of PowerPacker archive
+
+Supported archives/containers:
+  Native: .adf, .eadf, .dms, .ipf, .lzx, .pp
+  Archives: .7z, .arj, .lha, .lzh, .rar, .r00, .tar, .zip
+  Compressed ADF/archive: .adz, .gz, .gzip, .tgz
+  Optical images: .bin, .ccd, .cdi, .cso, .img, .iso, .isz, .mdf, .nrg, .udf
+  Add extensions explicitly with --archive-exts=<list>
+--- 
+ERRORLEVEL 9000 

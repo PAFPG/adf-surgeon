@@ -1,0 +1,33 @@
+Directory: c - incorrect date: 22.10.2026 11:44:22.00
+File: c/Dir - incorrect date: 22.10.2026 11:44:22.36
+File: c/Echo - incorrect date: 22.10.2026 11:44:22.36
+File: c/Wait - incorrect date: 22.10.2026 11:44:22.36
+Directory: devs - incorrect date: 22.10.2026 11:44:22.00
+File: devs/system-configuration - incorrect date: 22.10.2026 11:44:22.36
+Directory: docs - incorrect date: 22.10.2026 11:44:22.00
+File: docs/changes.txt - incorrect date: 22.10.2026 11:44:22.36
+File: docs/latin2.txt - incorrect date: 22.10.2026 11:44:22.36
+File: docs/loader.txt - incorrect date: 22.10.2026 11:44:22.36
+File: docs/readme.txt - incorrect date: 22.10.2026 11:44:22.36
+File: docs/utf8.txt - incorrect date: 22.10.2026 11:44:22.36
+File: docs/VirEx_notes - incorrect date: 22.10.2026 11:44:22.36
+Directory: fonts - incorrect date: 22.10.2026 11:44:22.00
+File: fonts/readme.font - incorrect date: 22.10.2026 11:44:22.36
+File: hidden_script - incorrect date: 22.10.2026 11:44:22.38
+File: INTRO - incorrect date: 22.10.2026 11:44:22.38
+File: IRAK - incorrect date: 01.01.2098 00:00:00.00
+Directory: l - incorrect date: 22.10.2026 11:44:22.00
+File: l/Disk-Validator - incorrect date: 22.10.2026 11:44:22.36
+Directory: libs - incorrect date: 22.10.2026 11:44:22.00
+File: libs/other.library - incorrect date: 22.10.2026 11:44:22.36
+File: libs/test.library - incorrect date: 22.10.2026 11:44:22.36
+File: PARADOX_intro - incorrect date: 22.10.2026 11:44:22.38
+File: Poems.txt - incorrect date: 22.10.2026 11:44:22.36
+File: Portrait.txt - incorrect date: 22.10.2026 11:44:22.36
+Directory: s - incorrect date: 22.10.2026 11:44:22.00
+File: s/startup-sequence - incorrect date: 22.10.2026 11:44:22.36
+File: sample_game - incorrect date: 01.01.2099 00:00:00.00
+File: xxx - incorrect date: 22.10.2026 11:44:22.38
+Incorrect dates fixed.
+--- 
+ERRORLEVEL 0 

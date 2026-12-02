@@ -1,0 +1,50 @@
+ ___  _   ___ ___  ___
+| _ \/_\ | __| _ \/ __|
+|  _/ _ \| _||  _/ (_ |
+|_|/_/ \_\_| |_|  \___|.pl proudly presents
+
+ADF Surgeon v1.0 build 6590 (16.09.2026), debug compilation [TCC; x64; default], MIT License
+Vibe-coded by ZeeWolf (zeewolf16@gmail.com) of Polish Amiga Floppy Preservation Group
+
+Inspect, repair, and preserve Amiga disk images.
+
+Usage: as <command> <arguments> [switches]
+
+Available commands (run 'as <command>' to see help for each command):
+
+  show <8svx | font | icon | keymap | system-configuration | version>
+  fs <bam | comment | compare | copy-dates | date | delete | dir | extract | extract-all | hash-chain | import | info | mkdir | normalize-dates | protect | rename | repair | repair-saddam | replace | type | undelete>
+  sector <compare | convert-position | copy | dump | duplicates | export | fill | import | list-bad | patch | restore-bad | wipe | wipe-matching>
+  image <create | date | format | label>
+  dev <db-add | name-hash | wipe-by-header-key>
+  recover <files | orphans>
+  block <checksum-recalculate | install-bb | list | references | show>
+  clean <deleted | orphans>
+  archive, fingerprint, identify, report, search
+
+Aliases:
+
+  dir => fs dir
+
+Switches:
+
+  --help, -h,        - show description of commands
+  --help2, -h2       - show params of commands
+  --test-run, --dry-run, -t - do not save anything to disk - all changes are done in memory only
+  --color=[auto|no|force] - colorize output (default: auto)
+  --quiet, -q        - quiet mode, do not output anything to stdout
+  --verbose, -v      - display more informations on some commands
+  --debug            - show debug informations (examined sector details, etc)
+  --list-libs        - list optional external DLLs and 7-Zip formats
+  --list-db          - list available ABR, TOSEC, and ADF-W database entries
+  --raw, -r          - output just raw values in separate lines (sector numbers, etc), useful for further processing
+  --raw2, -r2        - output just raw values, comma separated (sector numbers, etc), useful for further processing
+  --stats, -s        - display statistics summary (processed files, time, etc.)
+  --no-backup, -nb   - do not create modified file backup (WARNING: ADF will be overwritten with changes!)
+  --out=<adf>, -o=   - save output to given file instead of creating backup
+  --bam=<sector>     - assume Block Allocation Map at given sector
+  --pl=[amigapl|xjp|mazovia|latin2|biw] - convert Polish characters for displaying/exporting files using given encoding
+  --save-log         - save output to log files (as.log for info messages, and as.err for warnings, errors and debug)
+  --utf8=[auto|no|force] - use UTF-8 output and icons (default: auto)
+--- 
+ERRORLEVEL 9004 

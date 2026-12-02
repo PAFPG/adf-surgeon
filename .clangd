@@ -1,0 +1,10 @@
+# clangd configuration for adf-surgeon.
+#
+# The project relies on umbrella headers (notably common.h, which pulls in the
+# memwatch malloc/free tracking macros) whose "use" is via macro substitution
+# rather than a directly-referenced symbol. clangd's include-cleaner cannot see
+# that as usage and reports "included header is not used directly" false
+# positives, so the Missing/Unused include diagnostics are disabled.
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None

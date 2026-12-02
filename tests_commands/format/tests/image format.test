@@ -1,0 +1,15 @@
+Usage:
+  as image format <adf> [--fs=ofs|ffs] [--bootable]
+
+Description:
+  Format disk (wipe all sectors, create minimal Bootblock, Rootblock and BAM)
+
+Params:
+  adf = path to the ADF file
+  --fs        = filesystem: ofs (DOS0, default) or ffs (DOS1)
+  --bootable  = create a minimal bootable bootblock
+
+Examples:
+  image format disk.adf     - format disk.adf
+--- 
+ERRORLEVEL 9000 

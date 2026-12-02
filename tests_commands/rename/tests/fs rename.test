@@ -1,0 +1,17 @@
+Usage:
+  as fs rename <adf> <amiga_path> <amiga_name> [--header=XXXX]
+
+Description:
+  Rename file or directory in ADF
+
+Params:
+  adf = path to the ADF file
+  amiga_path = full path to file/directory in ADF
+  amiga_name = name (without path) of file/directory in ADF, e.g. devs or Assign
+  --header = number of sector where FileHeader or DirectoryHeader is located
+
+Examples:
+  fs rename disk.adf s/startup-sequence startup-sequence.old - rename startup-sequence in s direectory to startup-sequence.old
+  fs rename disk.adf devs devices                            - rename devs directory to devices
+--- 
+ERRORLEVEL 9000 

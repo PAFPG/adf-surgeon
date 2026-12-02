@@ -1,0 +1,42 @@
+Wiping deleted entry: Echo, header_key 889
+Sector 889: [File Header Block] header key match -> wiping
+Sector 890: [OFS Data Block] header key match -> wiping
+Sector 891: [OFS Data Block] header key match -> wiping
+Sector 892: [OFS Data Block] header key match -> wiping
+All sectors related to Echo wiped
+
+Wiping deleted entry: test.library, header_key 938
+Sector 938: [File Header Block] header key match -> wiping
+Sector 939: [OFS Data Block] header key match -> wiping
+Sector 940: [OFS Data Block] header key match -> wiping
+Sector 941: [OFS Data Block] header key match -> wiping
+Sector 942: [OFS Data Block] header key match -> wiping
+Sector 943: [OFS Data Block] header key match -> wiping
+Sector 944: [OFS Data Block] header key match -> wiping
+Sector 945: [OFS Data Block] header key match -> wiping
+Sector 946: [OFS Data Block] header key match -> wiping
+Sector 947: [OFS Data Block] header key match -> wiping
+Sector 948: [OFS Data Block] header key match -> wiping
+Sector 949: [OFS Data Block] header key match -> wiping
+All sectors related to test.library wiped
+
+Wiping deleted entry: sample_game, header_key 960
+Sector 960: [File Header Block] header key match -> wiping
+Sector 961: [OFS Data Block] header key match -> wiping
+Sector 962: [OFS Data Block] header key match -> wiping
+Sector 963: [OFS Data Block] header key match -> wiping
+Sector 964: [OFS Data Block] header key match -> wiping
+Sector 965: [OFS Data Block] header key match -> wiping
+Sector 966: [OFS Data Block] header key match -> wiping
+Sector 967: [OFS Data Block] header key match -> wiping
+Sector 968: [OFS Data Block] header key match -> wiping
+Sector 969: [OFS Data Block] header key match -> wiping
+Sector 970: [OFS Data Block] header key match -> wiping
+Sector 971: [OFS Data Block] header key match -> wiping
+Sector 972: [OFS Data Block] header key match -> wiping
+Sector 973: [OFS Data Block] header key match -> wiping
+All sectors related to sample_game wiped
+
+Deleted file sectors wiped.
+--- 
+ERRORLEVEL 0 

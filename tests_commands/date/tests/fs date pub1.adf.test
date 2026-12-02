@@ -1,0 +1,15 @@
+Usage:
+  as fs date <adf> <amiga_path> [new_date]
+
+Description:
+  Get/set date of file/directory in ADF
+
+Params:
+  adf = path to the ADF file
+  amiga_path = full path to file/directory in ADF
+  date = date in format "DD.MM.YYYY HH:MM:SS.XX" or "29.02.2024 12:34:56" or "29.02.2024"
+Examples:
+  fs date disk.adf s/startup-sequence - display date of s/startup-sequence
+  fs date disk.adf fonts "20.02.2024 12:34:56.78" - set date of fonts directory
+--- 
+ERRORLEVEL 9000 

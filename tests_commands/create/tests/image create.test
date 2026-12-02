@@ -1,0 +1,21 @@
+Usage:
+  as image create <adf> [--blank|--hd] [--from-dir=<directory>] [--from-file=<file>] [--ss[=<content>]] [--fs=ofs|ffs] [--bootable]
+
+Description:
+  Create ADF image
+
+Params:
+  adf = path to the ADF file
+  --blank = create an empty image (the default)
+  --hd = create HD ADF image (3760 sectors, 1.71MB)
+  --from-dir = import a local directory tree recursively
+  --from-file = import one local file into the root directory
+  --ss = create s/startup-sequence; without a value, use the imported filename
+  --fs = filesystem: ofs (default) or ffs
+  --bootable = create a minimal bootable bootblock
+Examples:
+  image create disk.adf - created new empty disk.adf ADF file
+  image create disk.adf --from-file=Startup --ss - import Startup and use its name as startup content
+  image create disk.adf --ss="echo hello<NL>echo world" - create a startup-sequence with two lines
+--- 
+ERRORLEVEL 9000 

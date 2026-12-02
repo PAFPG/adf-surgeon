@@ -1,0 +1,96 @@
+           DMS version : 1.12 (evaluation)     
+               Created : Thu Oct 22 11:44:22 2026
+          Lowest track : 0                     
+         Highest track : 79                    
+           Packed size : 24992                 
+         Unpacked size : 901120                
+  Disk type of archive : AmigaOS 1.0 OFS
+      Compression mode : HEAVY2
+          General info : NoZero
+       Info Header CRC : 0CB1
+
+ Track   Plength  Ulength  Cmode   USUM  HCRC  DCRC Cflag
+ ------  -------  -------  ------  ----  ----  ---- -----
+    0       176    11264   HEAVY2  00E6  1580  3664    7
+    1         2    11264   HEAVY2  0000  7F4A  5C29    5
+    2         1    11264   HEAVY2  0000  2465  D801    5
+    3         1    11264   HEAVY2  0000  24A4  D801    5
+    4         1    11264   HEAVY2  0000  26E3  D801    5
+    5         4    11264   HEAVY2  0000  2001  9C61    7
+    6         1    11264   HEAVY2  0000  E7FA  0000    5
+    7         1    11264   HEAVY2  0000  E73B  0000    5
+    8         1    11264   HEAVY2  0000  E374  0000    5
+    9         1    11264   HEAVY2  0000  E3B5  0000    5
+   10         4    11264   HEAVY2  0000  244E  9C61    7
+   11         1    11264   HEAVY2  0000  E237  0000    5
+   12         1    11264   HEAVY2  0000  E070  0000    5
+   13         1    11264   HEAVY2  0000  E0B1  0000    5
+   14         1    11264   HEAVY2  0000  E1F2  0000    5
+   15         4    11264   HEAVY2  0000  278B  9C61    7
+   16         1    11264   HEAVY2  0000  E96C  0000    5
+   17         1    11264   HEAVY2  0000  E9AD  0000    5
+   18         1    11264   HEAVY2  0000  E8EE  0000    5
+   19         1    11264   HEAVY2  0000  E82F  0000    5
+   20         4    11264   HEAVY2  0000  2CD0  9C61    7
+   21         1    11264   HEAVY2  0000  EAA9  0000    5
+   22         1    11264   HEAVY2  0000  EBEA  0000    5
+   23         1    11264   HEAVY2  0000  EB2B  0000    5
+   24         1    11264   HEAVY2  0000  EF64  0000    5
+   25         4    11264   HEAVY2  0000  291D  9C61    7
+   26         1    11264   HEAVY2  0000  EEE6  0000    5
+   27         1    11264   HEAVY2  0000  EE27  0000    5
+   28         1    11264   HEAVY2  0000  EC60  0000    5
+   29         1    11264   HEAVY2  0000  ECA1  0000    5
+   30         4    11264   HEAVY2  0000  2B5A  9C61    7
+   31         1    11264   HEAVY2  0000  ED23  0000    5
+   32         1    11264   HEAVY2  0000  FD5C  0000    5
+   33         1    11264   HEAVY2  0000  FD9D  0000    5
+   34         1    11264   HEAVY2  0000  FCDE  0000    5
+   35         4    11264   HEAVY2  0000  3AA7  9C61    7
+   36         1    11264   HEAVY2  0000  FE58  0000    5
+   37         1    11264   HEAVY2  0000  FE99  0000    5
+   38         1    11264   HEAVY2  0000  FFDA  0000    5
+   39         1    11264   HEAVY2  0000  FF1B  0000    5
+   40      5569    11264   HEAVY2  34AE  F439  77BA    7
+   41      1779    11264   HEAVY2  EC30  87FD  B94A    5
+   42      7368    11264   HEAVY2  1B4C  CD44  8135    5
+   43      6690    11264   HEAVY2  9290  F5C7  19AE    5
+   44      3124    11264   HEAVY2  DD89  E80C  61B8    5
+   45       173    11264   HEAVY2  0000  59B1  2EBC    7
+   46         1    11264   HEAVY2  0000  3957  F001    5
+   47         1    11264   HEAVY2  0000  3996  F001    5
+   48         1    11264   HEAVY2  0000  31C9  F001    5
+   49         1    11264   HEAVY2  0000  3108  F001    5
+   50         4    11264   HEAVY2  0000  3676  9C61    7
+   51         1    11264   HEAVY2  0000  F00F  0000    5
+   52         1    11264   HEAVY2  0000  F248  0000    5
+   53         1    11264   HEAVY2  0000  F289  0000    5
+   54         1    11264   HEAVY2  0000  F3CA  0000    5
+   55         4    11264   HEAVY2  0000  35B3  9C61    7
+   56         1    11264   HEAVY2  0000  F744  0000    5
+   57         1    11264   HEAVY2  0000  F785  0000    5
+   58         1    11264   HEAVY2  0000  F6C6  0000    5
+   59         1    11264   HEAVY2  0000  F607  0000    5
+   60         4    11264   HEAVY2  0000  32F8  9C61    7
+   61         1    11264   HEAVY2  0000  F481  0000    5
+   62         1    11264   HEAVY2  0000  F5C2  0000    5
+   63         1    11264   HEAVY2  0000  F503  0000    5
+   64         1    11264   HEAVY2  0000  D53C  0000    5
+   65         4    11264   HEAVY2  0000  1345  9C61    7
+   66         1    11264   HEAVY2  0000  D4BE  0000    5
+   67         1    11264   HEAVY2  0000  D47F  0000    5
+   68         1    11264   HEAVY2  0000  D638  0000    5
+   69         1    11264   HEAVY2  0000  D6F9  0000    5
+   70         4    11264   HEAVY2  0000  1102  9C61    7
+   71         1    11264   HEAVY2  0000  D77B  0000    5
+   72         1    11264   HEAVY2  0000  D334  0000    5
+   73         1    11264   HEAVY2  0000  D3F5  0000    5
+   74         1    11264   HEAVY2  0000  D2B6  0000    5
+   75         4    11264   HEAVY2  0000  14CF  9C61    7
+   76         1    11264   HEAVY2  0000  D030  0000    5
+   77         1    11264   HEAVY2  0000  D0F1  0000    5
+   78         1    11264   HEAVY2  0000  D1B2  0000    5
+   79         1    11264   HEAVY2  0000  D173  0000    5
+
+--- 
+ERRORLEVEL 0 

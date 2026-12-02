@@ -1,0 +1,7 @@
+Sector [0;95m 882[0m: [[0;94mDirectory[0m] hash table [0;90mht[0m[[0;90m39[0m] points to sector [0;95m889[0m
+Sector [0;95m 889[0m: [[0;94mFile Header[0m] field [0;90mheader_key[0m points to sector [0;95m889[0m
+Sector [0;95m 890[0m: [[0;94mOFS Data[0m] field [0;90mheader_key[0m points to sector [0;95m889[0m
+Sector [0;95m 891[0m: [[0;94mOFS Data[0m] field [0;90mheader_key[0m points to sector [0;95m889[0m
+Sector [0;95m 892[0m: [[0;94mOFS Data[0m] field [0;90mheader_key[0m points to sector [0;95m889[0m
+--- 
+ERRORLEVEL 0 

@@ -1,0 +1,33 @@
+
+FILE: File Header (lost) 900 (384), orphaned blocks 5 (of 5), estimated file size 2010
+  - Sector  901: wiped and marked as free in BAM
+  - Sector  902: wiped and marked as free in BAM
+  - Sector  903: wiped and marked as free in BAM
+  - Sector  904: wiped and marked as free in BAM
+  - Sector  905: wiped and marked as free in BAM
+
+FILE: File Header (lost) 906 (38a), orphaned blocks 1 (of 1), estimated file size 19
+  - Sector  907: wiped and marked as free in BAM
+
+FILE: File Header (lost) 908 (38c), orphaned blocks 1 (of 1), estimated file size 47
+  - Sector  909: wiped and marked as free in BAM
+
+FILE: File Header (lost) 910 (38e), orphaned blocks 1 (of 1), estimated file size 67
+  - Sector  911: wiped and marked as free in BAM
+
+FILE: File Header (lost) 912 (390), orphaned blocks 1 (of 1), estimated file size 18
+  - Sector  913: wiped and marked as free in BAM
+
+FILE: File Header (lost) 914 (392), orphaned blocks 1 (of 1), estimated file size 55
+  - Sector  915: wiped and marked as free in BAM
+
+Orphaned non-empty non-OFS-data sectors:
+  - Sector  900: wiped and marked as free in BAM
+  - Sector  906: wiped and marked as free in BAM
+  - Sector  908: wiped and marked as free in BAM
+  - Sector  910: wiped and marked as free in BAM
+  - Sector  912: wiped and marked as free in BAM
+  - Sector  914: wiped and marked as free in BAM
+Orphaned sectors wiped.
+--- 
+ERRORLEVEL 0 

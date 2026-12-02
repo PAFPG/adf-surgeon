@@ -1,0 +1,14 @@
+Usage:
+  as block references <adf> <sectors>
+
+Description:
+  Find references to given sector number(s) in blocks
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+
+Examples:
+  block references disk.adf 1370     - find blocks mentioning sector 1370
+--- 
+ERRORLEVEL 9000 

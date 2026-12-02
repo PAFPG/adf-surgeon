@@ -1,0 +1,8 @@
+; sample startup
+echo DF0: SYSTEM disk
+path c: add
+c/dir DF0:
+endcli
+
+--- 
+ERRORLEVEL 0 

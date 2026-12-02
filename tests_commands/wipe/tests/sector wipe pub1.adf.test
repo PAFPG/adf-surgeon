@@ -1,0 +1,15 @@
+Usage:
+  as sector wipe <adf> <sectors> [--update-bam]
+
+Description:
+  Wipe sectors (with zeroes)
+
+Params:
+  adf = path to the ADF file
+  sectors = sector(s) number in ADF [0..1759], e.g. 5,10-20
+  --update-bam = set wiped sectors as free in Block Allocation Map
+
+Examples:
+  sector wipe disk.adf 1000,1010 --update-bam = wipe sectors 1000 and 1010 and mark them as free in BAM
+--- 
+ERRORLEVEL 9000 

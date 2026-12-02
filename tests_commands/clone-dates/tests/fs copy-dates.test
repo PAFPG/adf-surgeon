@@ -1,0 +1,14 @@
+Usage:
+  as fs copy-dates <source_adf> <dest_adf>
+
+Description:
+  Clone dates of same files/dirs from source ADF to dest ADF
+
+Params:
+  source_adf = path to the source ADF file
+  dest_adf = path to the destination (modified) ADF file
+
+Examples:
+  fs copy-dates source.adf dest.adf - clones dates from source.adf to dest.adf
+--- 
+ERRORLEVEL 9000 

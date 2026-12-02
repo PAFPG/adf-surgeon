@@ -1,0 +1,14 @@
+Available commands (run 'as <command>' to see help for each command):
+
+  show <8svx | font | icon | keymap | system-configuration | version>
+  fs <bam | comment | compare | copy-dates | date | delete | dir | extract | extract-all | hash-chain | import | info | mkdir | normalize-dates | protect | rename | repair | repair-saddam | replace | type | undelete>
+  sector <compare | convert-position | copy | dump | duplicates | export | fill | import | list-bad | patch | restore-bad | wipe | wipe-matching>
+  image <create | date | format | label>
+  dev <db-add | name-hash | wipe-by-header-key>
+  recover <files | orphans>
+  block <checksum-recalculate | install-bb | list | references | show>
+  clean <deleted | orphans>
+  archive, fingerprint, identify, report, search
+Unknown command: unknown
+--- 
+ERRORLEVEL 9003 
